@@ -9,6 +9,7 @@
   const BOOKS = ["keyword", "item", "youdidit"];
   const ROUTES = ["home", ...BOOKS];
   const LANGS = ["ko", "en", "id", "th"];
+  const VERSION = "20261126"; // 고칠 때마다 index.html의 ?v= 와 같이 바꾼다 (브라우저 캐시 무시)
   const LOADING_MS = 800;
   const TOAST_MS = 2000;
   const TITLE_MIN = 3;
@@ -242,7 +243,7 @@
 
   async function loadJSON(name) {
     if (!state.data[name]) {
-      state.data[name] = fetch(`data/${name}.json`).then((r) => {
+      state.data[name] = fetch(`data/${name}.json?v=${VERSION}`).then((r) => {
         if (!r.ok) throw new Error(`${name}.json ${r.status}`);
         return r.json();
       });
