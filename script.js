@@ -1,14 +1,14 @@
 /* =========================================================
    Save The File ★1 — script.js
    프레임워크 없이: 해시 라우터(#/home …) + data/*.json 렌더링
-   언어: ko(한국어) · en(English) · id(Bahasa Indonesia)
+   언어: ko(한국어) · en(English) · id(Bahasa Indonesia) · th(ภาษาไทย)
    ========================================================= */
 (function () {
   "use strict";
 
   const BOOKS = ["keyword", "item", "youdidit"];
   const ROUTES = ["home", ...BOOKS];
-  const LANGS = ["ko", "en", "id"];
+  const LANGS = ["ko", "en", "id", "th"];
   const LOADING_MS = 800;
   const TOAST_MS = 2000;
   const TITLE_MIN = 3;
@@ -46,7 +46,7 @@
       over: "OVER!!",
       // KEYWORD HUNT
       searchLabel: "단어 검색",
-      searchPh: "단어 검색 (한글 · EN · ID)",
+      searchPh: "단어 검색 (한글 · EN · ID · TH)",
       noResult: "찾는 단어가 없어요",
       meaning: "의미",
       reveal: "속뜻 보기",
@@ -87,7 +87,7 @@
       related: "Combo",
       over: "OVER!!",
       searchLabel: "Search words",
-      searchPh: "Search (KO · EN · ID)",
+      searchPh: "Search (KO · EN · ID · TH)",
       noResult: "No words found",
       meaning: "Meaning",
       reveal: "Show hidden meaning",
@@ -128,7 +128,7 @@
       related: "Kombo",
       over: "OVER!!",
       searchLabel: "Cari kata",
-      searchPh: "Cari kata (KO · EN · ID)",
+      searchPh: "Cari kata (KO · EN · ID · TH)",
       noResult: "Kata tidak ditemukan",
       meaning: "Makna",
       reveal: "Lihat makna tersembunyi",
@@ -141,6 +141,47 @@
       prev: "Kata sebelumnya",
       next: "Kata berikutnya",
       swipeHint: "Geser kiri / kanan untuk kata lain",
+    },
+    th: {
+      cartHint: "ปัดเพื่อเลือก แตะเพื่อเริ่มเล่น",
+      cartGo: "เล่น",
+      introMissing: "บทนำภาษาไทยยังไม่พร้อม — ตอนนี้แสดงข้อความภาษาเกาหลีไปก่อน",
+      entries: "28 รายการ",
+      navLabel: "เมนู",
+      close: "ปิด",
+      progress: "ความคืบหน้า",
+      achieve: "เราก็ทำได้!",
+      achieved: "ปลดล็อกแล้ว",
+      undo: "ยกเลิก",
+      locked: "ล็อกอยู่",
+      unlocked: "ปลดล็อกความสำเร็จ",
+      reward: "รางวัล",
+      titleCard: "ฉายาของคุณ",
+      titleLocked: (n) => `ปลดล็อกอีก ${n} ความสำเร็จเพื่อเปิดการ์ดฉายา`,
+      titlePick: "เลือกฉายา",
+      nameLabel: "ชื่อของคุณ",
+      namePh: "พิมพ์ชื่อของคุณ",
+      share: "บันทึก · แชร์รูป",
+      making: "กำลังสร้างรูป…",
+      saved: "บันทึกรูปแล้ว",
+      stats: "สเตตัส",
+      side: "ผลข้างเคียง",
+      related: "คอมโบ",
+      over: "OVER!!",
+      searchLabel: "ค้นหาคำ",
+      searchPh: "ค้นหาคำ (KO · EN · ID · TH)",
+      noResult: "ไม่พบคำที่ค้นหา",
+      meaning: "ความหมาย",
+      reveal: "ดูความหมายแฝง",
+      conceal: "ซ่อน",
+      hidden: "ความหมายแฝง",
+      synonyms: "คำที่คล้ายกัน",
+      symbols: "ใช้คู่กับ",
+      caution: "คำเตือน",
+      examples: "ตัวอย่าง",
+      prev: "คำก่อนหน้า",
+      next: "คำถัดไป",
+      swipeHint: "ปัดซ้าย / ขวาเพื่อดูคำอื่น",
     },
   };
 
@@ -176,6 +217,7 @@
     const nav = (navigator.language || "ko").toLowerCase();
     if (nav.startsWith("ko")) return "ko";
     if (nav.startsWith("id") || nav.startsWith("in") || nav.startsWith("ms")) return "id";
+    if (nav.startsWith("th")) return "th";
     return "en";
   }
 
@@ -743,12 +785,14 @@
     const ctx = cv.getContext("2d");
     const css = getComputedStyle(document.documentElement);
     const c = (v) => css.getPropertyValue(v).trim();
-    const PIXEL = '"Galmuri11", "DotGothic16", monospace';
+    const PIXEL = '"Galmuri11", "DotGothic16", "Chakra Petch", monospace';
 
     await Promise.all([
       document.fonts.load(`700 80px Galmuri11`, title + name),
       document.fonts.load(`400 40px Galmuri11`, "가A"),
       document.fonts.load(`400 40px DotGothic16`, "A"),
+      document.fonts.load(`700 80px "Chakra Petch"`, "ก" + title + name),
+      document.fonts.load(`400 40px "Chakra Petch"`, "ก"),
     ]).catch(() => null);
     const [logo, starImg, stripe, char] = await Promise.all(
       ["assets/PNG/2.png", "assets/PNG/6.png", "assets/PNG/1.png", "assets/PNG/5.png"].map(loadImage));

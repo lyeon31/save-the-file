@@ -37,8 +37,8 @@
   --c-youdidit: #f69bc6;
   --c-youdidit-d: #e2589b;
 
-  --pixel: "DotGothic16", "Galmuri11", ui-monospace, monospace;
-  --pixel-ko: "Galmuri11", "DotGothic16", ui-monospace, monospace;
+  --pixel: "DotGothic16", "Galmuri11", "Chakra Petch", ui-monospace, monospace;
+  --pixel-ko: "Galmuri11", "DotGothic16", "Chakra Petch", ui-monospace, monospace;
   --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR",
           "Malgun Gothic", "Segoe UI", sans-serif;
 
@@ -1594,7 +1594,7 @@ html:not(.unlocked) .window { display: none; }
   line-height: 1.6;
   word-break: keep-all;
 }
-.gate-body p[lang="en"], .gate-body p[lang="id"] { font-size: 15px; color: var(--ink-2); }
+.gate-body p[lang="en"], .gate-body p[lang="id"], .gate-body p[lang="th"] { font-size: 15px; color: var(--ink-2); }
 .gate-sys {
   margin: 14px 0 0;
   font-family: var(--pixel);

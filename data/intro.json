@@ -22,6 +22,13 @@
       "『Save The File』 adalah buku tentang pengalaman tahun pertamaku sebagai freelancer.",
       "Kata-kata yang jadi sering kupakai, item dan skill yang makin akrab di tangan, dan pencapaian yang kuraih tanpa sengaja, semuanya kukumpulkan seperti ensiklopedia game.",
       "Ini bukan kunci jawaban, melainkan catatan main \"beginilah caraku menamatkannya\" yang sudah aku SAVE."
+    ],
+    "th": [
+      "เราออกแบบเป็น แต่ไม่เคยมีใครบอกเลยว่าชีวิตฟรีแลนซ์จริงๆ มันเป็นยังไง",
+      "เหมือนเกมพกพาที่เราชอบ มีแค่บทสอนสั้นๆ แล้วที่เหลือต้องเล่นเนื้อเรื่องให้จบเอง",
+      "『Save The File』 คือหนังสือที่บันทึกปีแรกของการเป็นฟรีแลนซ์",
+      "รวบรวมคำที่เราใช้บ่อย ไอเทมและสกิลที่เริ่มคุ้นมือ และความสำเร็จที่ได้มาแบบไม่ทันตั้งตัว ไว้เหมือนสารานุกรมเกม",
+      "นี่ไม่ใช่คู่มือที่มีคำตอบถูกต้อง แต่เป็นบันทึกการเล่นแบบ \"เราผ่านด่านมาแบบนี้\" ที่กด SAVE เก็บไว้"
     ]
   },
   "short": {
@@ -30,7 +37,8 @@
       "자주 쓰는 말, 손에 익은 아이템, 얼떨결에 얻은 업적을 모은 프리랜서 게임 도감."
     ],
     "en": null,
-    "id": null
+    "id": null,
+    "th": null
   },
   "books": [
     {
@@ -40,17 +48,20 @@
       "localTitle": {
         "ko": "KEYWORD HUNT",
         "en": "KEYWORD HUNT",
-        "id": "KEYWORD HUNT"
+        "id": "KEYWORD HUNT",
+        "th": "KEYWORD HUNT"
       },
       "subtitle": {
         "ko": "자주 사용하게 되는 말들",
         "en": "Freelancer Word Dictionary",
-        "id": "Kamus Kata Freelancer"
+        "id": "Kamus Kata Freelancer",
+        "th": "พจนานุกรมคำศัพท์ฟรีแลนซ์"
       },
       "desc": {
         "ko": "프리랜서로 일하며 자주 쓰게 된 말과 그 안에 숨은 뜻 (28개)",
         "en": null,
-        "id": null
+        "id": null,
+        "th": null
       },
       "color": "하늘색"
     },
@@ -61,17 +72,20 @@
       "localTitle": {
         "ko": "ITEM GET!",
         "en": "ITEM GET!",
-        "id": "ITEM DIDAPATKAN!"
+        "id": "ITEM DIDAPATKAN!",
+        "th": "ITEM GET!"
       },
       "subtitle": {
         "ko": "프리랜서 스킬·아이템",
         "en": "Freelancer Skill & Item Dictionary",
-        "id": "Kamus Skill & Item Freelancer"
+        "id": "Kamus Skill & Item Freelancer",
+        "th": "พจนานุกรมสกิลและไอเทมฟรีแลนซ์"
       },
       "desc": {
         "ko": "프리랜서가 쓰는 장비, 소모품, 스킬, 상태 효과, 서포트의 효과와 부작용 (28개)",
         "en": null,
-        "id": null
+        "id": null,
+        "th": null
       },
       "color": "민트"
     },
@@ -82,17 +96,20 @@
       "localTitle": {
         "ko": "YOU DID IT!",
         "en": "YOU DID IT!",
-        "id": "KAMU BERHASIL! (YOU DID IT!)"
+        "id": "KAMU BERHASIL! (YOU DID IT!)",
+        "th": "YOU DID IT!"
       },
       "subtitle": {
         "ko": "업적을 달성해보자",
         "en": "Freelancer Achievement Dictionary",
-        "id": "Kamus Pencapaian Freelancer"
+        "id": "Kamus Pencapaian Freelancer",
+        "th": "พจนานุกรมความสำเร็จฟรีแลนซ์"
       },
       "desc": {
         "ko": "1년 동안 얻은 칭호와 업적 보상 (28개)",
         "en": null,
-        "id": null
+        "id": null,
+        "th": null
       },
       "color": "핑크"
     }
@@ -112,6 +129,11 @@
       "※ Huruf pertama ketiga buku: K · I · Y",
       "Ukuran: 74 × 74 mm, 3 jilid",
       "Casing: berbentuk konsol game genggam (cetak 3D)"
+    ],
+    "th": [
+      "※ ตัวอักษรแรกของหนังสือทั้งสามเล่ม: K · I · Y",
+      "ขนาด: 74 × 74 มม. 3 เล่ม",
+      "กล่อง: ทรงเครื่องเล่นเกมพกพา (พิมพ์ 3 มิติ)"
     ]
   }
 }

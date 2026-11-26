@@ -20,6 +20,11 @@
       "Pencapaian (achievements) membuatmu terus bermain bahkan setelah cerita utama sebuah game selesai. Mengulang tindakan atau mencapai tujuan tertentu mendorongmu untuk mencoba cara bermain yang baru. Mari kita buat pencapaian untuk kata-kata, skill, dan situasi yang terus kamu ulang sepanjang tahun. Ini seperti memberimu medali dan gelar (title) yang membuatmu terdengar sedikit lebih keren.",
       "Misalnya, \"Kim Cheol-su\" terdengar biasa saja, tapi \"Penerjemah Bisnis yang Mengamuk Kim Cheol-su\" punya nuansa yang berbeda.",
       "Cobalah membuat gelar untuk ditaruh di depan namamu. Pencapaian sehari-harimu mungkin bisa membuatmu terlihat sedikit lebih keren juga."
+    ],
+    "th": [
+      "ความสำเร็จ (Achievement) ทำให้เรายังเล่นต่อได้แม้เนื้อเรื่องหลักของเกมจะจบไปแล้ว การทำบางอย่างซ้ำๆ หรือทำตามเป้าหมายบางอย่างได้ ช่วยกระตุ้นให้เราลองเล่นในแบบใหม่ๆ มาสร้างความสำเร็จจากคำพูด สกิล และสถานการณ์ที่เราเจอซ้ำๆ ตลอดทั้งปีกันเถอะ เหมือนมอบเหรียญรางวัลและฉายาที่ทำให้ตัวเองฟังดูเท่ขึ้นอีกนิด",
+      "ยกตัวอย่างเช่น \"คิมชอลซู\" ฟังดูธรรมดา แต่ \"นักแปลภาษาธุรกิจผู้เดือดดาล คิมชอลซู\" ฟังแล้วให้ความรู้สึกต่างออกไปเลย",
+      "ลองตั้งฉายาไว้หน้าชื่อตัวเองดูสิ ความสำเร็จในชีวิตประจำวันอาจทำให้เราดูเท่ขึ้นอีกนิดก็ได้"
     ]
   },
   "items": [
@@ -39,6 +44,11 @@
         "title": "Peng-update Portofolio Masa Depan (Future Portfolio Updater)",
         "desc": "Kamu menyelesaikan semua pekerjaan klien, tapi kamu menunda memperbarui portofoliomu sendiri selama lebih dari 6 bulan. Kamu menata brand orang lain dengan baik, tapi pekerjaanmu sendiri selalu jadi yang terakhir.",
         "reward": "Pekerjaan menumpuk, pekerjaanmu sendiri tertunda sejak 6 bulan lalu."
+      },
+      "th": {
+        "title": "นักอัปเดตพอร์ตในอนาคต",
+        "desc": "ทำงานลูกค้าเสร็จหมดแล้ว แต่เลื่อนอัปเดตพอร์ตโฟลิโอมานานกว่า 6 เดือน จัดระเบียบแบรนด์คนอื่นได้ดี แต่งานของตัวเองอยู่ท้ายสุดเสมอ",
+        "reward": "งานที่กองพะเนิน งานของตัวเองที่ค้างมาตั้งแต่ 6 เดือนก่อน"
       }
     },
     {
@@ -57,6 +67,11 @@
         "title": "Nggak Bisa Klik Batal (Can't Click Cancel)",
         "desc": "Kamu berniat membatalkan langganan (subscription), tapi ujung-ujungnya nggak bisa membatalkan apa pun dan malah keluar. Kamu terus bilang, \"Aku pakai bulan ini aja deh terus berhenti,\" tapi kamu nggak bisa berhenti karena ternyata aplikasinya berguna banget.",
         "reward": "Peringatan tagihan bulan depan, daftar langganan."
+      },
+      "th": {
+        "title": "กดยกเลิกไม่ลง",
+        "desc": "ตั้งใจเข้าไปยกเลิกซับสคริปชัน แต่ยกเลิกไม่ได้สักอย่างแล้วก็ออกมา เอาแต่พูดว่า \"ใช้เดือนนี้เดือนสุดท้ายแล้วเลิก\" แต่เลิกไม่ได้เพราะมันมีประโยชน์จริงๆ",
+        "reward": "แจ้งเตือนตัดเงินเดือนหน้า ลิสต์ซับสคริปชัน"
       }
     },
     {
@@ -75,6 +90,11 @@
         "title": "Penjinak AI Amatir (Amateur AI Tamer)",
         "desc": "Kamu punya banyak langganan AI, dan kamu menggunakan lebih dari 4 prompt untuk membuat satu gambar. Kamu pikir, \"Sekarang aku udah jago pakai AI,\" tapi pas lihat karya orang lain atau update AI yang super cepat, kamu merasa jadi amatir lagi.",
         "reward": "Update AI, langkah menuju master AI."
+      },
+      "th": {
+        "title": "นักฝึก AI มือสมัครเล่น",
+        "desc": "สมัคร AI เพิ่มขึ้นเรื่อยๆ และใช้พรอมต์มากกว่า 4 ครั้งเพื่อสร้างรูปเดียว คิดว่า \"ตอนนี้เราใช้ AI เก่งแล้ว\" แต่พอเห็นงานคนอื่นหรือ AI ที่อัปเดตไว ก็รู้สึกเป็นมือสมัครเล่นอีกครั้ง",
+        "reward": "อัปเดต AI ก้าวสู่การเป็นเซียน AI"
       }
     },
     {
@@ -93,6 +113,11 @@
         "title": "Pakai Emoji atau Enggak? (Emoji or Not?)",
         "desc": "Kamu galau apakah harus pakai emotikon di akhir chat, lalu akhirnya mengirim satu. Emotikon itu membuat nadamu jauh lebih lembut. Kamu merasa sedikit lebih dekat dengan klienmu.",
         "reward": "Suasana lebih lembut, balasan yang tertunda."
+      },
+      "th": {
+        "title": "ใส่อีโมจิดีไหม?",
+        "desc": "ลังเลว่าจะใส่อีโมติคอนท้ายแชตดีไหม แล้วสุดท้ายก็ส่งไป อีโมติคอนทำให้น้ำเสียงนุ่มลงมาก รู้สึกสนิทกับลูกค้าขึ้นอีกนิด",
+        "reward": "บรรยากาศนุ่มนวล คำตอบที่ช้าลง"
       }
     },
     {
@@ -111,6 +136,11 @@
         "title": "Pelapor Kesalahan Sukarela Kilat (Quick Voluntary Error Reporter)",
         "desc": "Kamu menemukan kesalahan setelah mengirim file, jadi kamu buru-buru menghapus file yang salah dan mengirim yang sudah diperbaiki. Kamu minta maaf dengan cepat dan memperbaikinya, tapi kalau terlalu sering begini, kamu bisa terlihat ceroboh.",
         "reward": "Permintaan maaf kilat."
+      },
+      "th": {
+        "title": "นักแจ้งข้อผิดพลาดด้วยตัวเองสายไว",
+        "desc": "เจอจุดผิดหลังส่งไฟล์ไปแล้ว เลยลบไฟล์ที่ผิดแล้วรีบส่งไฟล์ที่แก้แล้วไปแทน ขอโทษไวและแก้ไว แต่ถ้าทำบ่อยเกินไป อาจดูเป็นคนสะเพร่า",
+        "reward": "คำขอโทษสายฟ้าแลบ"
       }
     },
     {
@@ -129,6 +159,11 @@
         "title": "Lubang Cacing Referensi (Reference Wormhole)",
         "desc": "Kamu mencari referensi desain selama tiga jam sebelum mulai kerja. Niatnya cuma mau lihat satu lagi, tapi satu jadi sepuluh, dan sepuluh jadi seratus. Folder referensimu penuh, tapi kanvas desainmu masih kosong melompong.",
         "reward": "Folder referensi, kanvas kosong."
+      },
+      "th": {
+        "title": "หลุมดำเรฟเฟอเรนซ์",
+        "desc": "หาเรฟเฟอเรนซ์ดีไซน์อยู่สามชั่วโมงก่อนเริ่มงาน แค่อยากดูอีกอันเดียว แต่หนึ่งกลายเป็นสิบ สิบกลายเป็นร้อย โฟลเดอร์เรฟเต็มแล้ว แต่แคนวาสดีไซน์ยังว่างเปล่า",
+        "reward": "โฟลเดอร์เรฟเฟอเรนซ์ แคนวาสว่างเปล่า"
       }
     },
     {
@@ -147,6 +182,11 @@
         "title": "Ledakan Ide Jam 2 Pagi (2 AM Idea Explosion)",
         "desc": "Kamu harus bikin desain tapi nggak punya ide. Tiba-tiba, ide muncul jam 2 pagi, dan kamu menyalakan laptop. Ini alasan utama kenapa kamu sering begadang. Pastikan kamu mencatatnya biar nggak lupa.",
         "reward": "Inspirasi jam 2 pagi, jam tidur yang tertunda."
+      },
+      "th": {
+        "title": "ไอเดียระเบิดตอนตีสอง",
+        "desc": "ต้องทำดีไซน์แต่คิดไอเดียไม่ออก จู่ๆ ไอเดียก็มาตอนตีสอง เลยเปิดแล็ปท็อป นี่คือเหตุผลหลักที่ทำให้โต้รุ่ง อย่าลืมจดไว้จะได้ไม่ลืม",
+        "reward": "แรงบันดาลใจตอนตีสอง เวลานอนที่เลื่อนออกไป"
       }
     },
     {
@@ -165,6 +205,11 @@
         "title": "Nama File Final yang Berlipat Ganda Tanpa Henti (Endlessly Multiplying Final File Names)",
         "desc": "Kamu punya terlalu banyak file \"final\" dari hasil revisi sampai kamu nggak tahu mana yang benar-benar final. Kamu takut menimpa file lama (save over) karena siapa tahu klien memintanya lagi. Nama file jadi sangat membingungkan.",
         "reward": "Nama file yang rapi (bohong), kekacauan, kemampuan menangani perubahan super kecil."
+      },
+      "th": {
+        "title": "ชื่อไฟล์ final ที่งอกไม่หยุด",
+        "desc": "แก้งานจนมีไฟล์ \"final\" เยอะจนไม่รู้ว่าอันไหน final ตัวจริง ไม่กล้าเซฟทับไฟล์เก่าเพราะเขาอาจขอกลับมาอีก ชื่อไฟล์เลยสับสนสุดๆ",
+        "reward": "ชื่อไฟล์ที่เป็นระเบียบ ความวุ่นวาย ความสามารถรับมือการแก้จุดเล็กๆ"
       }
     },
     {
@@ -183,6 +228,11 @@
         "title": "Rapikan Layer Lebih Awal! (Organize Layers in Advance!)",
         "desc": "Klien meminta file desain asli (mentahan) setelah pekerjaan selesai. Kamu panik merapikan layer berantakan yang bernama \"Rectangle 382\" atau \"Copy of copy.\" Desainnya sih udah selesai, tapi bersih-bersih yang sesungguhnya baru dimulai sekarang.",
         "reward": "Layer bersih, terhindar dari rasa malu."
+      },
+      "th": {
+        "title": "จัดเลเยอร์ไว้ล่วงหน้า!",
+        "desc": "ลูกค้าขอไฟล์ต้นฉบับหลังงานเสร็จ เลยรีบจัดเลเยอร์รกๆ ที่ชื่อ \"Rectangle 382\" หรือ \"Copy of copy\" ดีไซน์เสร็จแล้ว แต่การเก็บกวาดของจริงเพิ่งเริ่ม",
+        "reward": "เลเยอร์สะอาดตา รอดจากความอาย"
       }
     },
     {
@@ -201,6 +251,11 @@
         "title": "File Hilang, Kesempatan Kedua (Lost File, Second Life)",
         "desc": "Programmu tiba-tiba tertutup saat bekerja sebelum sempat kamu save. Kamu berdoa, \"Tolong, semoga masih ada.\" Kalau ada sedikit yang terselamatkan (auto-save), kamu merasa lega tapi juga sedih karena harus kerja ulang. Ingat momen ini dan rajin-rajinlah nge-save nanti.",
         "reward": "Ctrl+S, jiwa dari file yang terselamatkan, merasa kasihan pada diri sendiri."
+      },
+      "th": {
+        "title": "ไฟล์หาย ชีวิตที่สอง",
+        "desc": "โปรแกรมปิดไปทั้งที่กำลังทำงานอยู่และยังไม่ได้เซฟ ได้แต่ภาวนา \"ขอให้ยังอยู่เถอะ\" ถ้าเซฟไว้ได้นิดหน่อยก็โล่งใจ แต่ก็เศร้าที่ต้องทำใหม่ จำไว้แล้วครั้งหน้าเซฟซะ",
+        "reward": "Ctrl+S วิญญาณของไฟล์ที่เซฟไว้ ความรู้สึกแย่กับตัวเอง"
       }
     },
     {
@@ -219,6 +274,11 @@
         "title": "Pembuat Harga Teman (Friendship Price Setter)",
         "desc": "Seorang teman memintamu mengerjakan sesuatu dan bilang, \"Kita kan teman, kasih harga gampang aja lah.\" Teman adalah klien yang paling sulit diajak ngobrol soal uang. Harganya turun, tapi stresmu naik dua kali lipat.",
         "reward": "Persahabatan, penawaran harga yang nggak jelas."
+      },
+      "th": {
+        "title": "นักตั้งราคาเพื่อนกัน",
+        "desc": "เพื่อนขอให้ช่วยทำงานให้แล้วบอกว่า \"เพื่อนกันนะ ขอแบบสบายๆ\" เพื่อนคือลูกค้าที่คุยเรื่องเงินยากที่สุด ราคาลดลง แต่ความเครียดเพิ่มเป็นสองเท่า",
+        "reward": "มิตรภาพ ใบเสนอราคาที่ไม่ชัดเจน"
       }
     },
     {
@@ -237,6 +297,11 @@
         "title": "Kolektor \"Nanti Saya Hubungi Lagi\" (\"I'll Contact You Again Next Time\" Collector)",
         "desc": "Klien bilang, \"Nanti saya hubungi lagi ya\" saat proyek selesai. Kamu bilang terima kasih dan menunggu, tapi nggak ada tanggal pasti untuk \"nanti\" itu. Hubungan kalian baik, tapi jadwalmu untuk bulan depan kosong.",
         "reward": "Kata \"nanti\" yang ambigu, perpisahan yang baik."
+      },
+      "th": {
+        "title": "นักสะสม \"แล้วจะติดต่อกลับไปนะ\"",
+        "desc": "ลูกค้าบอกว่า \"ครั้งหน้าจะติดต่อกลับไปอีกนะ\" ตอนงานจบ ขอบคุณแล้วก็รอ แต่ \"ครั้งหน้า\" ไม่มีวันที่แน่นอน ความสัมพันธ์ดี แต่ตารางงานเดือนหน้าว่างเปล่า",
+        "reward": "\"ครั้งหน้า\" ที่คลุมเครือ ตอนจบที่ดี"
       }
     },
     {
@@ -255,6 +320,11 @@
         "title": "Master Pengingat Sopan (Polite Reminder Master)",
         "desc": "Kamu mengirim pesan \"Sekadar mengingatkan\" (Just a reminder) yang sama sampai tiga kali. Bawaannya pengen marah, tapi kamu menyampaikannya dengan sangat sopan dan jelas. Setiap kali mengirimnya, kalimatmu makin sopan, tapi hatimu makin buru-buru.",
         "reward": "Sebuah balasan, tingkat kesopanan yang meningkat."
+      },
+      "th": {
+        "title": "เซียนรีไมนด์แบบสุภาพ",
+        "desc": "ส่งข้อความ \"ขอรีไมนด์นะ\" เดิมๆ ไปสามรอบ อยากโกรธ แต่ก็บอกไปอย่างสุภาพและชัดเจนมาก ยิ่งส่ง ประโยคยิ่งสุภาพขึ้น แต่ใจยิ่งร้อนรน",
+        "reward": "คำตอบ ความสุภาพที่เพิ่มขึ้น"
       }
     },
     {
@@ -273,6 +343,11 @@
         "title": "Selesai Kerja Cuma Habis Buat Balas Pesan (Off Work After Only Replying)",
         "desc": "Satu hari habis cuma buat balas email, atur jadwal, dan ngejelasin kerjaan. Kamu kerja seharian, tapi file desainmu bentuknya masih sama persis kayak tadi pagi.",
         "reward": "Komunikasi yang baik, progres kerja yang buruk."
+      },
+      "th": {
+        "title": "เลิกงานหลังจากแค่ตอบข้อความ",
+        "desc": "แค่ตอบอีเมล แก้ตารางงาน และอธิบายงาน วันก็หมดแล้ว ทำงานทั้งวัน แต่ไฟล์ดีไซน์ยังเหมือนเดิมเป๊ะเหมือนตอนเช้า",
+        "reward": "การสื่อสารที่ดี ความคืบหน้าของงานที่แย่"
       }
     },
     {
@@ -291,6 +366,11 @@
         "title": "Penyintas Revisi ke-10 (10th Revision Survivor)",
         "desc": "Kamu bertahan hidup melewati 10 ronde revisi. Kadang manajernya ganti, jadi kamu harus revisi lagi buat orang yang baru. Kamu terus-terusan membuka file yang sebenarnya udah nggak mau kamu lihat lagi. Desainnya sampai kehilangan makna aslinya.",
         "reward": "Kesabaran, file yang terus dibuka, revisi berikutnya."
+      },
+      "th": {
+        "title": "ผู้รอดชีวิตจากการแก้งานรอบที่ 10",
+        "desc": "รอดจากการแก้งาน 10 รอบ บางทีคนดูแลงานก็เปลี่ยน เลยต้องแก้ใหม่ให้คนใหม่อีก เปิดไฟล์ที่ไม่อยากเห็นอีกแล้วซ้ำไปซ้ำมา ดีไซน์เสียความหมายดั้งเดิมไปหมด",
+        "reward": "ความอดทน ไฟล์ที่เปิดอยู่ การแก้งานรอบถัดไป"
       }
     },
     {
@@ -309,6 +389,11 @@
         "title": "5 Kali Revisi, Ujung-ujungnya Draft Pertama yang Dipilih (5 Revisions, Then 1st Draft Chosen)",
         "desc": "Setelah lima kali revisi, klien akhirnya memilih draft pertamamu. Kamu merasa waktu dan kerja kerasmu terbuang sia-sia, tapi nggak apa-apa lah karena kamu tetap dibayar.",
         "reward": "Kesabaran, banyak file revisi."
+      },
+      "th": {
+        "title": "แก้ 5 รอบ สุดท้ายเลือกดราฟต์แรก",
+        "desc": "หลังแก้งานห้ารอบ ลูกค้าเลือกดราฟต์แรก รู้สึกว่าเวลาและความพยายามสูญเปล่า แต่ก็ไม่เป็นไร เพราะได้เงินแล้ว",
+        "reward": "ความอดทน ไฟล์แก้งานจำนวนมาก"
       }
     },
     {
@@ -327,6 +412,11 @@
         "title": "Apa Itu Hari Libur? (What's a Holiday?)",
         "desc": "Kamu baru sadar kalau hari libur itu adalah hari di mana kamu nggak harus langsung membalas pesan klien. Kamu istirahat sebentar dan merasa segar. Tapi kamu tetap punya kerjaan yang harus dicicil di hari libur.",
         "reward": "Istirahat, tetap kerja di hari libur."
+      },
+      "th": {
+        "title": "วันหยุดคืออะไร?",
+        "desc": "เพิ่งรู้ว่าวันหยุดคือวันที่ไม่ต้องรีบตอบลูกค้า ได้พักนิดหน่อยแล้วรู้สึกสดชื่น แต่ก็ยังมีงานต้องทำในวันหยุดอยู่ดี",
+        "reward": "การพักผ่อน การทำงานในวันหยุด"
       }
     },
     {
@@ -345,6 +435,11 @@
         "title": "Lupa Hari (Lost Sense of Days)",
         "desc": "Kamu baru tahu ini hari Jumat gara-gara email klien bilang, \"Selamat hari Jumat!\" Kamu nggak punya jam kantor atau akhir pekan yang pasti, jadi setiap hari rasanya sama saja.",
         "reward": "Kehilangan konsep hari, kalender klien."
+      },
+      "th": {
+        "title": "ลืมไปแล้วว่าวันอะไร",
+        "desc": "รู้ว่าวันนี้วันศุกร์ก็เพราะอีเมลลูกค้าเขียนว่า \"ขอให้เป็นวันศุกร์ที่ดีนะ!\" ไม่มีเวลาเข้างานหรือวันหยุดสุดสัปดาห์ที่แน่นอน ทุกวันเลยรู้สึกเหมือนกันหมด",
+        "reward": "ความรู้สึกเรื่องวันที่หายไป ปฏิทินของลูกค้า"
       }
     },
     {
@@ -363,6 +458,11 @@
         "title": "Kerja Pakai Piyama (Going to Work in Pajamas)",
         "desc": "Kamu bangun kesiangan atau ada kerjaan mendadak, jadi kamu langsung buka laptop pakai piyama di rumah. Kamu bahkan belum cuci muka. Kamu akhirnya mandi dan baru memulai harimu di jam makan siang.",
         "reward": "Piyama yang lucu."
+      },
+      "th": {
+        "title": "ไปทำงานในชุดนอน",
+        "desc": "ตื่นสายหรือมีงานด่วน เลยเปิดแล็ปท็อปที่บ้านทั้งชุดนอน ไม่ได้ล้างหน้าด้วยซ้ำ สุดท้ายได้ล้างหน้าแล้วเริ่มวันใหม่ตอนเที่ยง",
+        "reward": "ชุดนอนน่ารักๆ"
       }
     },
     {
@@ -381,6 +481,11 @@
         "title": "Kebijaksanaan Pengiriman Terjadwal (Wisdom of Scheduled Sending)",
         "desc": "Kamu selesai kerja, mengatur jadwal kirim email untuk besok pagi, lalu pergi tidur. Kalau kamu pakai trik ini lebih dari 5 kali, kamu mendapatkan pencapaian ini.",
         "reward": "Tidur yang cukup, skill bersosialisasi."
+      },
+      "th": {
+        "title": "ปัญญาแห่งการตั้งเวลาส่ง",
+        "desc": "ทำงานเสร็จ ตั้งเวลาส่งอีเมลไว้พรุ่งนี้เช้า แล้วเข้านอน ถ้าใช้ทริกนี้มากกว่า 5 ครั้ง จะได้รับความสำเร็จนี้",
+        "reward": "การนอนที่เพียงพอ ทักษะการเข้าสังคม"
       }
     },
     {
@@ -399,6 +504,11 @@
         "title": "Turunnya Dewa Bersih-bersih (Descent of the Cleaning God)",
         "desc": "Kerjaanmu banyak banget, tapi tiba-tiba kamarmu kelihatan kotor banget, jadi kamu mulai bersih-bersih. Kamu lagi males kerja, dan bersih-bersih ngasih kamu hasil yang instan. Tapi setelah selesai bersih-bersih, kamu sedih karena kerjaanmu masih numpuk.",
         "reward": "Ada yang bisa dikerjain, meja yang bersih."
+      },
+      "th": {
+        "title": "เทพแห่งการทำความสะอาดจุติ",
+        "desc": "งานเยอะมาก แต่จู่ๆ ห้องก็ดูรกสุดๆ เลยเริ่มทำความสะอาด ไม่อยากทำงาน และการทำความสะอาดเห็นผลไว แต่ทำความสะอาดเสร็จ ก็เศร้าเพราะงานยังอยู่ที่เดิม",
+        "reward": "งานที่ต้องทำ โต๊ะที่สะอาด"
       }
     },
     {
@@ -417,6 +527,11 @@
         "title": "Master Pengiriman Hitung Mundur (Master of Countdown Delivery)",
         "desc": "Klien ngeburu-buru kamu, jadi kamu ngetik \"5, 4, 3, 2, 1\" ke mereka sambil nyelesain kirim file. Ini ngasih kamu sedikit tambahan waktu. Sebaiknya lakukan ini cuma ke klien yang udah akrab sama kamu.",
         "reward": "Hahaha, 5 detik yang menegangkan."
+      },
+      "th": {
+        "title": "เซียนส่งงานแบบนับถอยหลัง",
+        "desc": "ลูกค้าเร่ง เลยพิมพ์ \"5, 4, 3, 2, 1\" ไปให้ระหว่างที่ส่งไฟล์ให้เสร็จ ช่วยซื้อเวลาได้นิดหน่อย ควรทำแค่กับลูกค้าที่สนิทกันเท่านั้น",
+        "reward": "55555 ความลุ้นระทึก 5 วินาที"
       }
     },
     {
@@ -435,6 +550,11 @@
         "title": "Perbaikan Sidik Jari Monitor Selesai (Monitor Fingerprint Fix Complete)",
         "desc": "Kamu lihat ada noda di desainmu dan nyoba matiin-nyalain layer, padahal ternyata itu cuma bekas sidik jari di monitormu. Kamu berhenti pakai mouse dan ngambil kain lap layar.",
         "reward": "Layar bersih, file yang nggak bersalah."
+      },
+      "th": {
+        "title": "แก้รอยนิ้วมือบนจอเรียบร้อย",
+        "desc": "เห็นจุดบนดีไซน์ เลยลองปิดเปิดเลเยอร์ดู แต่จริงๆ แค่รอยนิ้วมือบนจอ เลยวางเมาส์แล้วหยิบผ้าเช็ดจอมาแทน",
+        "reward": "จอที่สะอาด ไฟล์ที่บริสุทธิ์"
       }
     },
     {
@@ -453,6 +573,11 @@
         "title": "Penerjemah Bisnis yang Mengamuk (Furious Business Translator)",
         "desc": "Kamu nulis pesan yang marah banget, tapi kamu takut kelihatan terlalu emosi, jadi kamu minta AI buat ngubahnya jadi pesan yang sopan. Kamu marah, tapi kamu harus tetap profesional.",
         "reward": "Kedamaian batin, keikhlasan."
+      },
+      "th": {
+        "title": "นักแปลภาษาธุรกิจผู้เดือดดาล",
+        "desc": "เขียนข้อความโกรธจัดไป แต่กลัวจะดูโมโหเกินไป เลยให้ AI ช่วยเปลี่ยนเป็นข้อความสุภาพ โกรธก็จริง แต่ต้องคงความเป็นมืออาชีพไว้",
+        "reward": "ความสงบในใจ การปล่อยวาง"
       }
     },
     {
@@ -471,6 +596,11 @@
         "title": "Pelanggan Asuransi Masa Depan AI (AI Future Insurance Subscriber)",
         "desc": "Kamu selalu bilang \"Tolong\" dan \"Terima kasih\" ke AI, buat jaga-jaga. Kalau suatu hari nanti AI menguasai dunia, mereka mungkin bakal ingat kalau kamu sopan.",
         "reward": "Keamanan masa depan, prompt yang sopan."
+      },
+      "th": {
+        "title": "ผู้ทำประกันอนาคตกับ AI",
+        "desc": "พูด \"ได้โปรด\" และ \"ขอบคุณ\" กับ AI เสมอ เผื่อไว้ก่อน ถ้าวันหนึ่ง AI ครองโลก มันอาจจำได้ว่าเราเคยสุภาพด้วย",
+        "reward": "ความปลอดภัยในอนาคต พรอมต์สุภาพ"
       }
     },
     {
@@ -489,6 +619,11 @@
         "title": "Daftar Hitam AI No. 1 (AI Blacklist No. 1)",
         "desc": "Kamu saking frustrasinya sampai maki-maki AI. AI-nya minta maaf dengan sopan, tapi bikin kesalahan yang sama lagi. Kalau AI menguasai dunia, namamu akan jadi yang pertama diingat.",
         "reward": "Surat permintaan maaf AI yang sopan, daftar buronan masa depan."
+      },
+      "th": {
+        "title": "แบล็กลิสต์ AI อันดับ 1",
+        "desc": "หงุดหงิดจนด่า AI ไป AI ขอโทษอย่างสุภาพ แต่ก็ทำผิดแบบเดิมอีก ถ้า AI ครองโลก ชื่อของเราจะถูกจำเป็นคนแรก",
+        "reward": "จดหมายขอโทษสุภาพจาก AI รายชื่อผู้ต้องหาในอนาคต"
       }
     },
     {
@@ -507,6 +642,11 @@
         "title": "Sangat Menanti(kutuk)kan Pembayaranmu (Looking f***ward to your payment)",
         "desc": "Kamu nunggu uangmu cair tanpa akhir karena kamu nggak nulis tanggal pembayaran di kontrak. Freelancer pemula sering ngelakuin ini. Tetapkan tanggal pembayaran dulu sebelum hatimu terluka.",
         "reward": "Rekening bank kosong, penantian tanpa akhir, kesabaran."
+      },
+      "th": {
+        "title": "รอค่าจ้างแบบใจจดใจ***จ่อ",
+        "desc": "รอเงินไม่รู้จบเพราะไม่ได้เขียนวันจ่ายเงินไว้ในสัญญา ฟรีแลนซ์มือใหม่เป็นกันบ่อย กำหนดวันจ่ายเงินให้ชัดก่อนจะเจ็บใจ",
+        "reward": "บัญชีว่างเปล่า การรอคอยไม่รู้จบ ความอดทน"
       }
     },
     {
@@ -525,6 +665,11 @@
         "title": "Pekerja Kilat (Speed Worker)",
         "desc": "Kamu dapet permintaan \"ASAP\" (Secepat Mungkin) lebih dari 3 kali. Kamu kerja super cepat dan dapat kepercayaan, tapi kamu juga cepat lupa apa yang baru aja kamu kerjain.",
         "reward": "Kecepatan kerja, tumpukan kepercayaan, rasa pencapaian yang singkat."
+      },
+      "th": {
+        "title": "สายสปีด",
+        "desc": "ได้รับคำขอ \"ASAP\" (เร็วที่สุดเท่าที่จะทำได้) มากกว่า 3 ครั้ง ทำงานไวสุดๆ และได้ความไว้ใจ แต่ก็ลืมไวเหมือนกันว่าทำอะไรไป",
+        "reward": "ความเร็วในการทำงาน ความไว้ใจที่สะสม ความภูมิใจที่อยู่ได้ไม่นาน"
       }
     }
   ]
