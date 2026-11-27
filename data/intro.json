@@ -29,6 +29,13 @@
       "『Save The File』 คือหนังสือที่บันทึกปีแรกของการเป็นฟรีแลนซ์",
       "รวบรวมคำที่เราใช้บ่อย ไอเทมและสกิลที่เริ่มคุ้นมือ และความสำเร็จที่ได้มาแบบไม่ทันตั้งตัว ไว้เหมือนสารานุกรมเกม",
       "นี่ไม่ใช่คู่มือที่มีคำตอบถูกต้อง แต่เป็นบันทึกการเล่นแบบ \"เราผ่านด่านมาแบบนี้\" ที่กด SAVE เก็บไว้"
+    ],
+    "zh-Hant": [
+      "我會做設計，但從來沒有人告訴我，自由工作者到底是怎麼運作的。",
+      "就像我最愛的掌上型遊戲，只有短短的新手教學，剩下的故事都得自己破關。",
+      "『Save The File』是一本記錄我當自由工作者第一年的書。",
+      "它像遊戲圖鑑一樣，收集了我常說的話、越用越順手的道具和技能，還有不小心解鎖的成就。",
+      "這不是一本有標準答案的攻略，而是一份「我是這樣破關的」遊玩紀錄，我按下了 SAVE。"
     ]
   },
   "short": {
@@ -38,7 +45,8 @@
     ],
     "en": null,
     "id": null,
-    "th": null
+    "th": null,
+    "zh-Hant": null
   },
   "books": [
     {
@@ -49,19 +57,22 @@
         "ko": "KEYWORD HUNT",
         "en": "KEYWORD HUNT",
         "id": "KEYWORD HUNT",
-        "th": "KEYWORD HUNT"
+        "th": "KEYWORD HUNT",
+        "zh-Hant": "KEYWORD HUNT"
       },
       "subtitle": {
         "ko": "자주 사용하게 되는 말들",
         "en": "Freelancer Word Dictionary",
         "id": "Kamus Kata Freelancer",
-        "th": "พจนานุกรมคำศัพท์ฟรีแลนซ์"
+        "th": "พจนานุกรมคำศัพท์ฟรีแลนซ์",
+        "zh-Hant": "自由工作者用語辭典"
       },
       "desc": {
         "ko": "프리랜서로 일하며 자주 쓰게 된 말과 그 안에 숨은 뜻 (28개)",
         "en": null,
         "id": null,
-        "th": null
+        "th": null,
+        "zh-Hant": null
       },
       "color": "하늘색"
     },
@@ -73,19 +84,22 @@
         "ko": "ITEM GET!",
         "en": "ITEM GET!",
         "id": "ITEM DIDAPATKAN!",
-        "th": "ITEM GET!"
+        "th": "ITEM GET!",
+        "zh-Hant": "ITEM GET!"
       },
       "subtitle": {
         "ko": "프리랜서 스킬·아이템",
         "en": "Freelancer Skill & Item Dictionary",
         "id": "Kamus Skill & Item Freelancer",
-        "th": "พจนานุกรมสกิลและไอเทมฟรีแลนซ์"
+        "th": "พจนานุกรมสกิลและไอเทมฟรีแลนซ์",
+        "zh-Hant": "自由工作者技能＆道具辭典"
       },
       "desc": {
         "ko": "프리랜서가 쓰는 장비, 소모품, 스킬, 상태 효과, 서포트의 효과와 부작용 (28개)",
         "en": null,
         "id": null,
-        "th": null
+        "th": null,
+        "zh-Hant": null
       },
       "color": "민트"
     },
@@ -97,19 +111,22 @@
         "ko": "YOU DID IT!",
         "en": "YOU DID IT!",
         "id": "KAMU BERHASIL! (YOU DID IT!)",
-        "th": "YOU DID IT!"
+        "th": "YOU DID IT!",
+        "zh-Hant": "YOU DID IT!"
       },
       "subtitle": {
         "ko": "업적을 달성해보자",
         "en": "Freelancer Achievement Dictionary",
         "id": "Kamus Pencapaian Freelancer",
-        "th": "พจนานุกรมความสำเร็จฟรีแลนซ์"
+        "th": "พจนานุกรมความสำเร็จฟรีแลนซ์",
+        "zh-Hant": "自由工作者成就辭典"
       },
       "desc": {
         "ko": "1년 동안 얻은 칭호와 업적 보상 (28개)",
         "en": null,
         "id": null,
-        "th": null
+        "th": null,
+        "zh-Hant": null
       },
       "color": "핑크"
     }
@@ -134,6 +151,11 @@
       "※ ตัวอักษรแรกของหนังสือทั้งสามเล่ม: K · I · Y",
       "ขนาด: 74 × 74 มม. 3 เล่ม",
       "กล่อง: ทรงเครื่องเล่นเกมพกพา (พิมพ์ 3 มิติ)"
+    ],
+    "zh-Hant": [
+      "※ 三本書的第一個字母：K · I · Y",
+      "尺寸：74 × 74 mm，共 3 冊",
+      "外盒：掌上型遊戲機造型外盒（3D 列印）"
     ]
   }
 }

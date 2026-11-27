@@ -1,15 +1,15 @@
 /* =========================================================
    Save The File ★1 — script.js
    프레임워크 없이: 해시 라우터(#/home …) + data/*.json 렌더링
-   언어: ko(한국어) · en(English) · id(Bahasa Indonesia) · th(ภาษาไทย)
+   언어: ko(한국어) · en(English) · id(Bahasa Indonesia) · th(ภาษาไทย) · zh-Hant(繁體中文)
    ========================================================= */
 (function () {
   "use strict";
 
   const BOOKS = ["keyword", "item", "youdidit"];
   const ROUTES = ["home", ...BOOKS];
-  const LANGS = ["ko", "en", "id", "th"];
-  const VERSION = "20261126"; // 고칠 때마다 index.html의 ?v= 와 같이 바꾼다 (브라우저 캐시 무시)
+  const LANGS = ["ko", "en", "id", "th", "zh-Hant"];
+  const VERSION = "20261127"; // 고칠 때마다 index.html의 ?v= 와 같이 바꾼다 (브라우저 캐시 무시)
   const LOADING_MS = 800;
   const TOAST_MS = 2000;
   const TITLE_MIN = 3;
@@ -47,7 +47,7 @@
       over: "OVER!!",
       // KEYWORD HUNT
       searchLabel: "단어 검색",
-      searchPh: "단어 검색 (한글 · EN · ID · TH)",
+      searchPh: "단어 검색 (한글 · EN · ID · TH · 中)",
       noResult: "찾는 단어가 없어요",
       meaning: "의미",
       reveal: "속뜻 보기",
@@ -88,7 +88,7 @@
       related: "Combo",
       over: "OVER!!",
       searchLabel: "Search words",
-      searchPh: "Search (KO · EN · ID · TH)",
+      searchPh: "Search (KO · EN · ID · TH · 中)",
       noResult: "No words found",
       meaning: "Meaning",
       reveal: "Show hidden meaning",
@@ -129,7 +129,7 @@
       related: "Kombo",
       over: "OVER!!",
       searchLabel: "Cari kata",
-      searchPh: "Cari kata (KO · EN · ID · TH)",
+      searchPh: "Cari kata (KO · EN · ID · TH · 中)",
       noResult: "Kata tidak ditemukan",
       meaning: "Makna",
       reveal: "Lihat makna tersembunyi",
@@ -170,7 +170,7 @@
       related: "คอมโบ",
       over: "OVER!!",
       searchLabel: "ค้นหาคำ",
-      searchPh: "ค้นหาคำ (KO · EN · ID · TH)",
+      searchPh: "ค้นหาคำ (KO · EN · ID · TH · 中)",
       noResult: "ไม่พบคำที่ค้นหา",
       meaning: "ความหมาย",
       reveal: "ดูความหมายแฝง",
@@ -183,6 +183,47 @@
       prev: "คำก่อนหน้า",
       next: "คำถัดไป",
       swipeHint: "ปัดซ้าย / ขวาเพื่อดูคำอื่น",
+    },
+    "zh-Hant": {
+      cartHint: "左右滑動選擇，點一下開始",
+      cartGo: "開始",
+      introMissing: "中文前言即將推出，目前先顯示韓文內容。",
+      entries: "28 個條目",
+      navLabel: "選單",
+      close: "關閉",
+      progress: "達成率",
+      achieve: "我也達成了！",
+      achieved: "已解鎖",
+      undo: "取消達成",
+      locked: "未解鎖",
+      unlocked: "成就解鎖",
+      reward: "獎勵",
+      titleCard: "你的稱號",
+      titleLocked: (n) => `再解鎖 ${n} 個成就，就能打開稱號卡`,
+      titlePick: "選擇稱號",
+      nameLabel: "你的名字",
+      namePh: "輸入你的名字",
+      share: "儲存 · 分享圖片",
+      making: "圖片製作中…",
+      saved: "圖片已儲存",
+      stats: "屬性",
+      side: "副作用",
+      related: "組合",
+      over: "OVER!!",
+      searchLabel: "搜尋詞語",
+      searchPh: "搜尋詞語（KO · EN · ID · TH · 中）",
+      noResult: "找不到這個詞",
+      meaning: "意思",
+      reveal: "查看言外之意",
+      conceal: "收起",
+      hidden: "言外之意",
+      synonyms: "近義詞",
+      symbols: "常搭配的符號",
+      caution: "注意",
+      examples: "例句",
+      prev: "上一個詞",
+      next: "下一個詞",
+      swipeHint: "左右滑動查看其他詞語",
     },
   };
 
@@ -219,6 +260,7 @@
     if (nav.startsWith("ko")) return "ko";
     if (nav.startsWith("id") || nav.startsWith("in") || nav.startsWith("ms")) return "id";
     if (nav.startsWith("th")) return "th";
+    if (nav.startsWith("zh")) return "zh-Hant";  // 대만 · 홍콩 · 마카오 (중국어는 번체판 하나)
     return "en";
   }
 
@@ -786,7 +828,7 @@
     const ctx = cv.getContext("2d");
     const css = getComputedStyle(document.documentElement);
     const c = (v) => css.getPropertyValue(v).trim();
-    const PIXEL = '"Galmuri11", "DotGothic16", "Chakra Petch", monospace';
+    const PIXEL = '"Galmuri11", "DotGothic16", "Chakra Petch", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", monospace';
 
     await Promise.all([
       document.fonts.load(`700 80px Galmuri11`, title + name),

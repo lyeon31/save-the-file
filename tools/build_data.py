@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""content txt → data/*.json 변환기 (한국어 ko · 영어 en · 인도네시아어 id · 태국어 th).
+"""content txt → data/*.json 변환기 (한국어 ko · 영어 en · 인도네시아어 id · 태국어 th · 중국어 번체 zh-Hant).
 
 원문 텍스트는 한 글자도 고치지 않는다. 줄 단위로 잘라 필드에 나눠 담기만 한다.
 (¹ ² ① ② 같은 목록 기호만 떼어내고, 화면에서 다시 붙여서 보여준다.)
@@ -27,9 +27,13 @@ SRC = {
     "keyword_th": ROOT / "01_KEYWORD HUNT" / "KEYWORD HUNT_태국어.txt",
     "item_th": ROOT / "02_ITEM GET" / "ITEM GET_태국어.txt",
     "ydi_th": ROOT / "03_YOU DID IT" / "YOU DID IT_태국어.txt",
+    "keyword_zh-Hant": ROOT / "01_KEYWORD HUNT" / "KEYWORD HUNT_중국어번체.txt",
+    "item_zh-Hant": ROOT / "02_ITEM GET" / "ITEM GET_중국어번체.txt",
+    "ydi_zh-Hant": ROOT / "03_YOU DID IT" / "YOU DID IT_중국어번체.txt",
 }
-LANGS = ("ko", "en", "id", "th")
-INTRO_KEY = {"ko": "서문", "en": "Intro", "id": "Intro", "th": "บทนำ"}
+LANGS = ("ko", "en", "id", "th", "zh-Hant")
+FOREIGN = LANGS[1:]  # 한글 원문을 뺀 번역판
+INTRO_KEY = {"ko": "서문", "en": "Intro", "id": "Intro", "th": "บทนำ", "zh-Hant": "前言"}
 
 SUP = "¹²³⁴⁵⁶⁷⁸⁹"
 CIRCLED = "①②③④⑤⑥⑦⑧⑨"
@@ -85,12 +89,12 @@ def strip_marker(ln, markers):
 
 # ---------------------------------------------------------------- KEYWORD
 KW_HEAD = {
-    "의미": "meaning", "Meaning": "meaning", "Makna": "meaning", "ความหมาย": "meaning",
-    "속뜻": "hidden", "Hidden Meanings": "hidden", "Makna Tersembunyi": "hidden", "ความหมายแฝง": "hidden",
+    "의미": "meaning", "Meaning": "meaning", "Makna": "meaning", "ความหมาย": "meaning", "意思": "meaning",
+    "속뜻": "hidden", "Hidden Meanings": "hidden", "Makna Tersembunyi": "hidden", "ความหมายแฝง": "hidden", "言外之意": "hidden",
     "유의어": "synonyms",
     "같이 쓰는 기호": "symbols",
-    "주의": "caution", "Warning": "caution", "Peringatan": "caution", "คำเตือน": "caution",
-    "예시": "examples", "EX.": "examples", "ตัวอย่าง": "examples",
+    "주의": "caution", "Warning": "caution", "Peringatan": "caution", "คำเตือน": "caution", "注意": "caution",
+    "예시": "examples", "EX.": "examples", "ตัวอย่าง": "examples", "例句": "examples",
 }
 
 
@@ -127,7 +131,7 @@ def build_keyword():
     for lang in LANGS:
         sec = sections(read_lines(SRC[f"keyword_{lang}"]))
         intro_key = INTRO_KEY[lang]
-        entry_key = next(k for k in sec if k.startswith(("항목", "Entries", "รายการ")))
+        entry_key = next(k for k in sec if k.startswith(("항목", "Entries", "รายการ", "條目")))
         langs[lang] = {
             "intro": paragraph(sec[intro_key]),
             "items": {n: parse_keyword_entry(h, b) for n, h, b in entries(sec[entry_key])},
@@ -141,7 +145,7 @@ def build_keyword():
             if a["list"] and not a["hidden"] and any(b["hidden"] for m, b in per.items() if m != l):
                 a["hidden"], a["list"] = a["list"], []
         per["ko"]["roman"] = per["ko"].pop("paren")  # 넵 (Nep!) → 로마자 표기
-        for l in ("en", "id", "th"):
+        for l in FOREIGN:
             per[l]["original"] = per[l].pop("paren")  # Yep (넵!) → 한글 원어
         items.append({"no": n, **per})
     out["items"] = items
@@ -151,9 +155,10 @@ def build_keyword():
 # ---------------------------------------------------------------- ITEM
 CAT = {"장비": "gear", "소모품": "consumable", "스킬": "skill", "상태 효과": "status", "서포트": "support",
        "Gear": "gear", "Consumable": "consumable", "Skill": "skill", "Status": "status", "Support": "support",
-       "อุปกรณ์": "gear", "ของใช้สิ้นเปลือง": "consumable", "สกิล": "skill", "สถานะ": "status", "ซัพพอร์ต": "support"}
-SIDE_HEAD = ("부작용", "Side Effect", "Efek Samping", "ผลข้างเคียง")
-COMBO_HEAD = ("같이 쓰는 아이템:", "같이 있음 좋은 친구:", "Combo:", "Kombo:", "คอมโบ:")
+       "อุปกรณ์": "gear", "ของใช้สิ้นเปลือง": "consumable", "สกิล": "skill", "สถานะ": "status", "ซัพพอร์ต": "support",
+       "裝備": "gear", "消耗品": "consumable", "技能": "skill", "狀態": "status", "輔助": "support"}
+SIDE_HEAD = ("부작용", "Side Effect", "Efek Samping", "ผลข้างเคียง", "副作用")
+COMBO_HEAD = ("같이 쓰는 아이템:", "같이 있음 좋은 친구:", "Combo:", "Kombo:", "คอมโบ:", "組合:")
 CAT_ORDER = ["gear", "consumable", "skill", "status", "support"]
 
 
@@ -238,6 +243,7 @@ def build_item():
         "en": {"gear": "Gear", "consumable": "Consumable", "skill": "Skill", "status": "Status", "support": "Support"},
         "id": {"gear": "Gear", "consumable": "Consumable", "skill": "Skill", "status": "Status", "support": "Support"},
         "th": {"gear": "อุปกรณ์", "consumable": "ของใช้สิ้นเปลือง", "skill": "สกิล", "status": "สถานะ", "support": "ซัพพอร์ต"},
+        "zh-Hant": {"gear": "裝備", "consumable": "消耗品", "skill": "技能", "status": "狀態", "support": "輔助"},
     }}
     langs = {}
     for lang in LANGS:
@@ -280,13 +286,13 @@ def build_ydi():
     for lang in LANGS:
         sec = sections(read_lines(SRC[f"ydi_{lang}"]))
         intro_key = INTRO_KEY[lang]
-        entry_key = next(k for k in sec if k.startswith(("업적", "Achievements", "Pencapaian", "ความสำเร็จ")))
+        entry_key = next(k for k in sec if k.startswith(("업적", "Achievements", "Pencapaian", "ความสำเร็จ", "成就")))
         items = {}
         for n, head, body in entries(sec[entry_key]):
             desc, reward = [], ""
             for ln in body:
                 s = ln.strip()
-                if s.startswith(("업적 보상:", "Reward:", "Hadiah:", "รางวัล:")):
+                if s.startswith(("업적 보상:", "Reward:", "Hadiah:", "รางวัล:", "獎勵:")):
                     reward = s.split(":", 1)[1].strip()
                 else:
                     desc.append(s)
@@ -331,8 +337,8 @@ def build_intro():
             books.append({"no": int(m.group(1)), "title": m.group(2), "subtitle": m.group(3),
                           "desc": blines[i + 1].strip(), "color": blines[i + 2].strip().replace("색: ", "")})
     ids = ["keyword", "item", "youdidit"]
-    sub, local = {"en": {}, "id": {}, "th": {}}, {"en": {}, "id": {}, "th": {}}
-    for lang in ("en", "id", "th"):
+    sub, local = {l: {} for l in FOREIGN}, {l: {} for l in FOREIGN}
+    for lang in FOREIGN:
         for key, bid in (("keyword", "keyword"), ("item", "item"), ("ydi", "youdidit")):
             # 첫째 줄: 책 제목, 둘째 줄: "Save The File ★1 · Freelancer Word Dictionary"
             ls = read_lines(SRC[f"{key}_{lang}"])
@@ -343,14 +349,14 @@ def build_intro():
     return {
         "title": lines[0].split(" · ")[0],
         "author": lines[1].strip(),
-        "intro": {"ko": five, "en": five_of("Book Intro (English)"), "id": five_of("Book Intro (Indonesian)"), "th": five_of("Book Intro (Thai)")},
-        "short": {"ko": short, "en": None, "id": None, "th": None},
+        "intro": {"ko": five, "en": five_of("Book Intro (English)"), "id": five_of("Book Intro (Indonesian)"), "th": five_of("Book Intro (Thai)"), "zh-Hant": five_of("Book Intro (Traditional Chinese)")},
+        "short": {"ko": short, **{l: None for l in FOREIGN}},
         "books": [{"id": ids[b["no"] - 1], "no": b["no"], "title": b["title"],
-                   "localTitle": {"ko": b["title"], **{l: local[l][ids[b["no"] - 1]] for l in ("en", "id", "th")}},
-                   "subtitle": {"ko": b["subtitle"], **{l: sub[l][ids[b["no"] - 1]] for l in ("en", "id", "th")}},
-                   "desc": {"ko": b["desc"], "en": None, "id": None, "th": None},
+                   "localTitle": {"ko": b["title"], **{l: local[l][ids[b["no"] - 1]] for l in FOREIGN}},
+                   "subtitle": {"ko": b["subtitle"], **{l: sub[l][ids[b["no"] - 1]] for l in FOREIGN}},
+                   "desc": {"ko": b["desc"], **{l: None for l in FOREIGN}},
                    "color": b["color"]} for b in books],
-        "meta": {"ko": meta, "en": block_of("Book Intro (English)", "[info]"), "id": block_of("Book Intro (Indonesian)", "[info]"), "th": block_of("Book Intro (Thai)", "[info]")},
+        "meta": {"ko": meta, "en": block_of("Book Intro (English)", "[info]"), "id": block_of("Book Intro (Indonesian)", "[info]"), "th": block_of("Book Intro (Thai)", "[info]"), "zh-Hant": block_of("Book Intro (Traditional Chinese)", "[info]")},
     }
 
 

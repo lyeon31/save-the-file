@@ -181,6 +181,13 @@ button { font: inherit; color: inherit; }
   background: var(--gloss), linear-gradient(180deg, #fff, #ffd2e7);
   box-shadow: 0 1px 0 rgba(0,0,0,.25);
 }
+/* 언어 버튼 5개: 좁은 휴대폰에서는 버튼 폭과 제목 글씨를 조금 줄인다 (높이 44px는 유지) */
+@media (max-width: 380px) {
+  .lang-btn { width: 38px; }
+}
+@media (max-width: 340px) {
+  .tb-title { font-size: 14px; }
+}
 
 /* 1.png 줄무늬 띠 — 가로 폭에 맞춰 늘림 */
 .stripe {
@@ -1594,7 +1601,7 @@ html:not(.unlocked) .window { display: none; }
   line-height: 1.6;
   word-break: keep-all;
 }
-.gate-body p[lang="en"], .gate-body p[lang="id"], .gate-body p[lang="th"] { font-size: 15px; color: var(--ink-2); }
+.gate-body p[lang="en"], .gate-body p[lang="id"], .gate-body p[lang="th"], .gate-body p[lang="zh-Hant"] { font-size: 15px; color: var(--ink-2); }
 .gate-sys {
   margin: 14px 0 0;
   font-family: var(--pixel);
