@@ -22,14 +22,22 @@
       "Cobalah membuat gelar untuk ditaruh di depan namamu. Pencapaian sehari-harimu mungkin bisa membuatmu terlihat sedikit lebih keren juga."
     ],
     "th": [
-      "ความสำเร็จ (Achievement) ทำให้เรายังเล่นต่อได้แม้เนื้อเรื่องหลักของเกมจะจบไปแล้ว การทำบางอย่างซ้ำๆ หรือทำตามเป้าหมายบางอย่างได้ ช่วยกระตุ้นให้เราลองเล่นในแบบใหม่ๆ มาสร้างความสำเร็จจากคำพูด สกิล และสถานการณ์ที่เราเจอซ้ำๆ ตลอดทั้งปีกันเถอะ เหมือนมอบเหรียญรางวัลและฉายาที่ทำให้ตัวเองฟังดูเท่ขึ้นอีกนิด",
-      "ยกตัวอย่างเช่น \"คิมชอลซู\" ฟังดูธรรมดา แต่ \"นักแปลภาษาธุรกิจผู้เดือดดาล คิมชอลซู\" ฟังแล้วให้ความรู้สึกต่างออกไปเลย",
-      "ลองตั้งฉายาไว้หน้าชื่อตัวเองดูสิ ความสำเร็จในชีวิตประจำวันอาจทำให้เราดูเท่ขึ้นอีกนิดก็ได้"
+      "ความสำเร็จ (Achievement) ในเกมทำให้เราอยากเล่นนานขึ้น",
+      "พอทำอะไรซ้ำๆ หรือทำเงื่อนไขบางอย่างได้ครบ เราก็จะลองเล่นในแบบใหม่ๆ เป็นความสนุกอีกแบบหนึ่ง",
+      "เราเลยลองติดความสำเร็จให้คำพูด สกิล และสถานการณ์ที่เจอซ้ำๆ ตลอดหนึ่งปี เหมือนทำเหรียญตราให้ตัวเอง",
+      "เพราะถ้ามีฉายาแบบนี้ติดตัวสักอัน ก็จะดูเท่ขึ้นมาแบบไม่มีเหตุผล",
+      "ยกตัวอย่างเช่น คิมชอลซู ถ้าเป็นคิมชอลซูเฉยๆ ก็ธรรมดา แต่ \"นักแปลภาษาธุรกิจผู้เดือดดาล\" คิมชอลซู ดูเท่ขึ้นมาทันที",
+      "จะลองสร้างความสำเร็จไว้หน้าชื่อตัวเองก็น่าสนุกดี",
+      "ถ้าได้ติดความสำเร็จแบบนี้สักอัน เราอาจจะดูเท่ขึ้นอีกนิดก็ได้นะ?"
     ],
     "zh-Hant": [
-      "成就系統讓人在遊戲主線結束後，還是想繼續玩下去。重複某些行動或達成特定目標，會鼓勵你嘗試新的玩法。讓我們把一年來不斷重複的話語、技能和情況，都做成成就吧。就像頒給自己一面獎牌，再加上一個讓自己聽起來更帥一點的稱號。",
-      "比如說，「金哲洙」聽起來很普通，但「憤怒的商務翻譯官 金哲洙」聽起來就完全不一樣了。",
-      "試著為自己的名字前面加上一個稱號吧。日常中的成就，說不定也能讓你看起來更帥一點。"
+      "遊戲裡的成就，會讓人想玩得更久。",
+      "重複同樣的行動、達成特定條件時，也會試著用新的方式來玩。這是另一種樂趣。",
+      "我把這一年來反覆說的話、用的技能、一再遇到的情況，都做成了成就。等於自己幫自己做了勳章。",
+      "因為身上掛著一個這樣的稱號，就會莫名看起來更帥。",
+      "比如說有個人叫金哲洙。普通的金哲洙很平凡，但「憤怒的商務翻譯官」金哲洙，聽起來就有點帥。",
+      "自己做一個放在名字前面的成就，好像也不錯。",
+      "掛上一個這樣的成就，說不定我也會看起來更帥一點？"
     ]
   },
   "items": [
@@ -42,23 +50,23 @@
       },
       "en": {
         "title": "Future Portfolio Updater",
-        "desc": "You finished all your client work, but you delayed updating your portfolio for more than 6 months. You organize other brands well, but your own work is always last.",
+        "desc": "You finished all your client work, but you delayed updating your portfolio for more than 6 months. You organize other brands well, but your own work is always last. The work to update keeps piling up, but the time to organize it never does.",
         "reward": "Piled up work, your own work delayed from 6 months ago."
       },
       "id": {
         "title": "Peng-update Portofolio Masa Depan (Future Portfolio Updater)",
-        "desc": "Kamu menyelesaikan semua pekerjaan klien, tapi kamu menunda memperbarui portofoliomu sendiri selama lebih dari 6 bulan. Kamu menata brand orang lain dengan baik, tapi pekerjaanmu sendiri selalu jadi yang terakhir.",
+        "desc": "Kamu menyelesaikan semua pekerjaan klien, tapi kamu menunda memperbarui portofoliomu sendiri selama lebih dari 6 bulan. Kamu menata brand orang lain dengan baik, tapi pekerjaanmu sendiri selalu jadi yang terakhir. Kerjaan yang harus di-update terus menumpuk, tapi waktu buat merapikannya nggak pernah bertambah.",
         "reward": "Pekerjaan menumpuk, pekerjaanmu sendiri tertunda sejak 6 bulan lalu."
       },
       "th": {
-        "title": "นักอัปเดตพอร์ตในอนาคต",
-        "desc": "ทำงานลูกค้าเสร็จหมดแล้ว แต่เลื่อนอัปเดตพอร์ตโฟลิโอมานานกว่า 6 เดือน จัดระเบียบแบรนด์คนอื่นได้ดี แต่งานของตัวเองอยู่ท้ายสุดเสมอ",
-        "reward": "งานที่กองพะเนิน งานของตัวเองที่ค้างมาตั้งแต่ 6 เดือนก่อน"
+        "title": "ผู้มีแผนจะอัปเดตพอร์ต",
+        "desc": "ปลดล็อกเมื่องานลูกค้าเสร็จหมดแล้ว แต่เลื่อนอัปเดตพอร์ตโฟลิโอมานานกว่า 6 เดือน แบรนด์ของคนอื่นตั้งใจจัดระเบียบอย่างดี แต่งานของตัวเองอยู่อันดับรองเสมอ งานที่ต้องอัปเดตกองขึ้นเรื่อยๆ แต่เวลาจัดการไม่เคยเพิ่มขึ้นเลย",
+        "reward": "ผลงานที่กองไว้ งานของตัวเองที่เลื่อนมาตั้งแต่ 6 เดือนก่อน"
       },
       "zh-Hant": {
-        "title": "未來的作品集更新者",
-        "desc": "客戶的案子全都做完了，卻把更新作品集這件事拖了超過 6 個月。幫別的品牌整理得很好，自己的作品卻永遠排在最後。",
-        "reward": "堆積如山的工作、6 個月前就延宕至今的自己的作品"
+        "title": "作品集預計更新者",
+        "desc": "客戶的案子都做完了，作品集卻拖了 6 個月以上沒更新時達成。別人的品牌整理得很認真，自己的作品卻永遠排在後面。要更新的作品越堆越多，整理的時間卻沒有變多。",
+        "reward": "堆積的作品、6 個月前就一直拖著的自己的作品"
       }
     },
     {
@@ -79,13 +87,13 @@
         "reward": "Peringatan tagihan bulan depan, daftar langganan."
       },
       "th": {
-        "title": "กดยกเลิกไม่ลง",
-        "desc": "ตั้งใจเข้าไปยกเลิกซับสคริปชัน แต่ยกเลิกไม่ได้สักอย่างแล้วก็ออกมา เอาแต่พูดว่า \"ใช้เดือนนี้เดือนสุดท้ายแล้วเลิก\" แต่เลิกไม่ได้เพราะมันมีประโยชน์จริงๆ",
-        "reward": "แจ้งเตือนตัดเงินเดือนหน้า ลิสต์ซับสคริปชัน"
+        "title": "ลังเลหน้าปุ่มยกเลิก",
+        "desc": "ปลดล็อกเมื่อเข้าไปจะยกเลิกการสมัครสมาชิก แต่สุดท้ายออกมาโดยไม่ได้ยกเลิกสักอัน พูดว่า \"ใช้ถึงเดือนนี้แล้วเลิก\" มาหลายเดือนแล้ว พอใช้จริงก็ยังดีอยู่ เลยเลิกไม่ได้",
+        "reward": "แจ้งเตือนตัดเงินเดือนหน้า รายการที่สมัครไว้"
       },
       "zh-Hant": {
-        "title": "按不下取消",
-        "desc": "本來要去取消訂閱，結果什麼都沒取消就退出來了。一直說「這個月用完就停」，卻因為真的很好用而停不下來。",
+        "title": "猶豫要不要按「取消訂閱」",
+        "desc": "本來要去取消訂閱，結果一個都沒取消就退出來時達成。「用到這個月就停」已經說了好幾個月。真的用起來又覺得不錯，所以停不下來。",
         "reward": "下個月的扣款通知、訂閱清單"
       }
     },
@@ -108,12 +116,12 @@
       },
       "th": {
         "title": "นักฝึก AI มือสมัครเล่น",
-        "desc": "สมัคร AI เพิ่มขึ้นเรื่อยๆ และใช้พรอมต์มากกว่า 4 ครั้งเพื่อสร้างรูปเดียว คิดว่า \"ตอนนี้เราใช้ AI เก่งแล้ว\" แต่พอเห็นงานคนอื่นหรือ AI ที่อัปเดตไว ก็รู้สึกเป็นมือสมัครเล่นอีกครั้ง",
-        "reward": "อัปเดต AI ก้าวสู่การเป็นเซียน AI"
+        "desc": "ปลดล็อกเมื่อสมัคร AI เพิ่มขึ้นเรื่อยๆ และลองพรอมต์มากกว่า 4 แบบเพื่อสร้างภาพเดียว เริ่มคิดว่า \"ระดับนี้น่าจะเรียกว่าใช้ AI เก่งแล้วมั้ง?\" แต่พอเห็นผลงานของคนอื่นและการอัปเดตที่เร็วมากของ AI ก็กลับไปเป็นมือสมัครเล่นอีกครั้ง",
+        "reward": "อัปเดต AI ก้าวสู่การเป็นปรมาจารย์ AI"
       },
       "zh-Hant": {
         "title": "業餘 AI 馴獸師",
-        "desc": "AI 訂閱越來越多，做一張圖要用超過 4 次提示詞。覺得「我現在很會用 AI 了」，但看到別人的作品或 AI 飛快的更新，又覺得自己回到業餘。",
+        "desc": "AI 訂閱越來越多，為了做一張圖試了 4 個以上的提示詞時達成。會覺得「這樣應該算很會用 AI 了吧？」但看到別人的作品和 AI 飛快的更新，又回到了業餘。",
         "reward": "AI 更新、邁向 AI 大師的腳步"
       }
     },
@@ -135,14 +143,14 @@
         "reward": "Suasana lebih lembut, balasan yang tertunda."
       },
       "th": {
-        "title": "ใส่อีโมจิดีไหม?",
-        "desc": "ลังเลว่าจะใส่อีโมติคอนท้ายแชตดีไหม แล้วสุดท้ายก็ส่งไป อีโมติคอนทำให้น้ำเสียงนุ่มลงมาก รู้สึกสนิทกับลูกค้าขึ้นอีกนิด",
-        "reward": "บรรยากาศนุ่มนวล คำตอบที่ช้าลง"
+        "title": "ตาชั่งของอีโมจิ",
+        "desc": "ปลดล็อกเมื่อลังเลว่าจะใส่อีโมจิตอนจบบทสนทนาดีไหม แล้วสุดท้ายก็ส่งไปหนึ่งตัว ตัวการ์ตูนท้ายประโยคช่วยให้น้ำเสียงนุ่มลงมาก รู้สึกเหมือนสนิทกับลูกค้าขึ้นอีกนิด",
+        "reward": "บรรยากาศที่นุ่มนวล คำตอบที่ถูกเลื่อนออกไป"
       },
       "zh-Hant": {
-        "title": "要不要加表情符號？",
-        "desc": "煩惱聊天結尾要不要加表情符號，最後還是送出了。表情符號讓語氣柔和了許多，覺得和客戶更親近了一點。",
-        "reward": "柔和的氣氛、延遲的回覆"
+        "title": "表情貼圖的天秤",
+        "desc": "結束對話時，煩惱要不要用表情貼圖，最後終於送出一個時達成。句尾的貼圖角色讓語氣柔和了許多，好像和客戶也變得更親近了一點。",
+        "reward": "柔和的氣氛、被延後的回覆"
       }
     },
     {
@@ -163,13 +171,13 @@
         "reward": "Permintaan maaf kilat."
       },
       "th": {
-        "title": "นักแจ้งข้อผิดพลาดด้วยตัวเองสายไว",
-        "desc": "เจอจุดผิดหลังส่งไฟล์ไปแล้ว เลยลบไฟล์ที่ผิดแล้วรีบส่งไฟล์ที่แก้แล้วไปแทน ขอโทษไวและแก้ไว แต่ถ้าทำบ่อยเกินไป อาจดูเป็นคนสะเพร่า",
-        "reward": "คำขอโทษสายฟ้าแลบ"
+        "title": "แจ้งความผิดพลาดด้วยตัวเองแบบไว",
+        "desc": "ปลดล็อกเมื่อส่งไฟล์ไปแล้วเจอจุดผิด เลยลบไฟล์ที่ส่งผิด แล้วส่งไฟล์แก้พร้อมอธิบายสถานการณ์ ขอโทษไว แก้ไว แต่ถ้าเกิดบ่อยๆ อาจดูเป็นคนพลาดบ่อย ต้องระวัง",
+        "reward": "คำขอโทษแบบไว"
       },
       "zh-Hant": {
-        "title": "主動回報錯誤的快手",
-        "desc": "寄出檔案後才發現錯誤，趕快刪掉錯的檔案，再寄出修正版。道歉得快、改得也快，但太常這樣的話，可能會看起來很粗心。",
+        "title": "光速主動回報錯誤",
+        "desc": "寄出檔案後發現錯誤，刪掉寄錯的檔案、附上修正版並說明狀況時達成。雖然馬上道歉、馬上修正，但太常發生的話，可能會看起來錯誤百出，要小心。",
         "reward": "光速道歉"
       }
     },
@@ -192,12 +200,12 @@
       },
       "th": {
         "title": "หลุมดำเรฟเฟอเรนซ์",
-        "desc": "หาเรฟเฟอเรนซ์ดีไซน์อยู่สามชั่วโมงก่อนเริ่มงาน แค่อยากดูอีกอันเดียว แต่หนึ่งกลายเป็นสิบ สิบกลายเป็นร้อย โฟลเดอร์เรฟเต็มแล้ว แต่แคนวาสดีไซน์ยังว่างเปล่า",
-        "reward": "โฟลเดอร์เรฟเฟอเรนซ์ แคนวาสว่างเปล่า"
+        "desc": "ปลดล็อกเมื่อหาเรฟเฟอเรนซ์ก่อนเริ่มทำแบบ แล้วเวลาผ่านไปสามชั่วโมง ตั้งใจจะดูอีกแค่อันเดียวแล้วเริ่ม แต่หนึ่งกลายเป็นสิบ สิบกลายเป็นร้อย โฟลเดอร์เรฟเฟอเรนซ์เต็มแล้ว แต่อาร์ตบอร์ดยังขาวโพลน",
+        "reward": "โฟลเดอร์เรฟเฟอเรนซ์ อาร์ตบอร์ดว่างเปล่า"
       },
       "zh-Hant": {
         "title": "參考圖蟲洞",
-        "desc": "開始做之前，找了三個小時的設計參考。只是想再多看一張，結果一張變十張，十張變一百張。參考資料夾滿了，設計畫布卻還是一片空白。",
+        "desc": "開始做提案之前找參考資料，一找就是三個小時時達成。本來想再看一張就開始，結果一張變十張、十張變一百張。參考資料夾滿了，畫布卻還是一片空白。",
         "reward": "參考資料夾、空白畫布"
       }
     },
@@ -220,13 +228,13 @@
       },
       "th": {
         "title": "ไอเดียระเบิดตอนตีสอง",
-        "desc": "ต้องทำดีไซน์แต่คิดไอเดียไม่ออก จู่ๆ ไอเดียก็มาตอนตีสอง เลยเปิดแล็ปท็อป นี่คือเหตุผลหลักที่ทำให้โต้รุ่ง อย่าลืมจดไว้จะได้ไม่ลืม",
-        "reward": "แรงบันดาลใจตอนตีสอง เวลานอนที่เลื่อนออกไป"
+        "desc": "ปลดล็อกเมื่อต้องทำแบบแต่คิดอะไรไม่ออก แล้วจู่ๆ ไอเดียก็มาตอนตีสอง จนต้องเปิดโน้ตบุ๊ก นี่คือเหตุผลสำคัญที่ทำให้ต้องโต้รุ่ง แต่ไอเดียที่คิดได้ก็จดไว้ให้ดีนะ ลืมแล้วจะเสียใจ",
+        "reward": "แรงบันดาลใจตอนตีสอง เวลานอนที่ถูกเลื่อนออกไป"
       },
       "zh-Hant": {
-        "title": "凌晨兩點靈感大爆發",
-        "desc": "要做設計卻毫無靈感。突然凌晨兩點靈感來了，於是打開筆電。這就是熬夜的主要原因。一定要記下來，才不會忘記。",
-        "reward": "凌晨兩點的靈感、延後的就寢時間"
+        "title": "凌晨的靈感大爆發",
+        "desc": "該做提案卻什麼都想不出來，凌晨 2 點突然靈感來了、打開筆電時達成。這就是熬夜的決定性原因。但想到的點子還是要好好記下來，忘記的話會很難過。",
+        "reward": "凌晨 2 點的靈感、延後的就寢時間"
       }
     },
     {
@@ -244,17 +252,17 @@
       "id": {
         "title": "Nama File Final yang Berlipat Ganda Tanpa Henti (Endlessly Multiplying Final File Names)",
         "desc": "Kamu punya terlalu banyak file \"final\" dari hasil revisi sampai kamu nggak tahu mana yang benar-benar final. Kamu takut menimpa file lama (save over) karena siapa tahu klien memintanya lagi. Nama file jadi sangat membingungkan.",
-        "reward": "Nama file yang rapi (bohong), kekacauan, kemampuan menangani perubahan super kecil."
+        "reward": "Nama file yang rapi, kekacauan, kemampuan menangani perubahan super kecil."
       },
       "th": {
-        "title": "ชื่อไฟล์ final ที่งอกไม่หยุด",
-        "desc": "แก้งานจนมีไฟล์ \"final\" เยอะจนไม่รู้ว่าอันไหน final ตัวจริง ไม่กล้าเซฟทับไฟล์เก่าเพราะเขาอาจขอกลับมาอีก ชื่อไฟล์เลยสับสนสุดๆ",
-        "reward": "ชื่อไฟล์ที่เป็นระเบียบ ความวุ่นวาย ความสามารถรับมือการแก้จุดเล็กๆ"
+        "title": "ชื่อไฟล์ \"final\" ที่งอกไม่หยุด",
+        "desc": "ปลดล็อกเมื่อแก้งานทีไร ไฟล์ final ก็เพิ่มขึ้นทุกที จนเริ่มงงว่าอันไหนคือ final ตัวจริง งานแก้มาเรื่อยๆ แต่ไม่กล้าเซฟทับ เพราะกลัวอีกฝ่ายขอไฟล์เก่าคืน เซฟใหม่ทีไร ชื่อไฟล์ก็ยิ่งงง วินาทีที่ไม่รู้ว่าอันไหนคือ final ตัวจริง ความโกลาหลก็มาเยือน เซฟให้เป็นระบบกันเถอะ",
+        "reward": "ชื่อไฟล์ที่เป็นระบบ ความโกลาหล ความสามารถรับมือการแก้จุดเล็กจิ๋ว"
       },
       "zh-Hant": {
-        "title": "無限增生的 final 檔名",
-        "desc": "改稿改到「final」檔案多到不知道哪個才是真正的 final。怕對方又要回舊版，不敢覆蓋舊檔。檔名變得一團混亂。",
-        "reward": "整理好的檔名、混亂、應付微調的能力"
+        "title": "無限增生的「最終版」檔名",
+        "desc": "每改一次，「最終版」檔案就多一個，開始搞不清楚哪個才是真正的最終版時達成。修改一直來，又怕對方要回舊版，所以不敢覆蓋。每次另存新檔，檔名也越來越混亂。不知道哪個才是真正最終版的那一刻，大混亂就來了。存檔要有系統。",
+        "reward": "有系統的檔名、混亂、應付微調的能力"
       }
     },
     {
@@ -267,21 +275,21 @@
       "en": {
         "title": "Organize Layers in Advance!",
         "desc": "The client asks for the original design file after you finish the job. You rush to organize messy layers named \"Rectangle 382\" or \"Copy of copy.\" The design is done, but the real cleaning starts now.",
-        "reward": "Clean layers, embarrassment avoided."
+        "reward": "Clean layers, embarrassment that came too late."
       },
       "id": {
         "title": "Rapikan Layer Lebih Awal! (Organize Layers in Advance!)",
         "desc": "Klien meminta file desain asli (mentahan) setelah pekerjaan selesai. Kamu panik merapikan layer berantakan yang bernama \"Rectangle 382\" atau \"Copy of copy.\" Desainnya sih udah selesai, tapi bersih-bersih yang sesungguhnya baru dimulai sekarang.",
-        "reward": "Layer bersih, terhindar dari rasa malu."
+        "reward": "Layer bersih, rasa malu yang datang terlambat."
       },
       "th": {
-        "title": "จัดเลเยอร์ไว้ล่วงหน้า!",
-        "desc": "ลูกค้าขอไฟล์ต้นฉบับหลังงานเสร็จ เลยรีบจัดเลเยอร์รกๆ ที่ชื่อ \"Rectangle 382\" หรือ \"Copy of copy\" ดีไซน์เสร็จแล้ว แต่การเก็บกวาดของจริงเพิ่งเริ่ม",
-        "reward": "เลเยอร์สะอาดตา ความอายที่มาช้าไปหน่อย"
+        "title": "จัดเลเยอร์ไว้ก่อนเถอะ!",
+        "desc": "ปลดล็อกเมื่อส่งงานเสร็จแล้ว แต่ได้รับคำขอให้ส่งไฟล์ต้นฉบับที่แก้ไขได้ด้วย เลยต้องรีบจัดเลเยอร์ที่เต็มไปด้วย \"Rectangle 382\" \"Copy of copy\" ดีไซน์จบแล้ว แต่การเก็บกวาดข้างในเพิ่งเริ่ม",
+        "reward": "เลเยอร์ที่เป็นระเบียบ ความอายที่มาช้าไปหน่อย"
       },
       "zh-Hant": {
         "title": "圖層要提早整理！",
-        "desc": "案子結束後，客戶要原始設計檔。趕緊整理命名為「矩形 382」或「複製 的 複製」的亂七八糟圖層。設計做完了，但真正的大掃除現在才開始。",
+        "desc": "交出完成檔後，客戶又要可編輯的原始檔時達成。趕快整理塞滿「矩形 382」「拷貝 的 拷貝」的圖層。設計結束了，內部大掃除現在才開始。",
         "reward": "整齊的圖層、遲來的羞恥"
       }
     },
@@ -303,14 +311,14 @@
         "reward": "Ctrl+S, jiwa dari file yang terselamatkan, merasa kasihan pada diri sendiri."
       },
       "th": {
-        "title": "ไฟล์หาย ชีวิตที่สอง",
-        "desc": "โปรแกรมปิดไปทั้งที่กำลังทำงานอยู่และยังไม่ได้เซฟ ได้แต่ภาวนา \"ขอให้ยังอยู่เถอะ\" ถ้าเซฟไว้ได้นิดหน่อยก็โล่งใจ แต่ก็เศร้าที่ต้องทำใหม่ จำไว้แล้วครั้งหน้าเซฟซะ",
-        "reward": "Ctrl+S วิญญาณของไฟล์ที่เซฟไว้ ความรู้สึกแย่กับตัวเอง"
+        "title": "การกลับชาติมาเกิดของไฟล์ที่หายไป",
+        "desc": "ปลดล็อกเมื่อทำงานโดยไม่ได้เซฟ แล้วโปรแกรมดับ ภาวนาว่า \"ขอให้ยังอยู่เถอะ\" ถ้ากู้กลับมาได้แม้แค่บางส่วน ความโล่งใจกับความท้อที่ต้องทำใหม่ก็มาพร้อมกัน คิดถึงไฟล์ที่หายไปครั้งนี้ แล้วครั้งหน้าอย่าลืมเซฟนะ",
+        "reward": "Ctrl+S วิญญาณของไฟล์ที่ยังเหลืออยู่ ความรู้สึกแย่กับตัวเอง"
       },
       "zh-Hant": {
-        "title": "遺失的檔案，第二人生",
-        "desc": "工作到一半還沒存檔，程式就關掉了。祈禱著「拜託還在」。如果有存到一點點，雖然鬆了一口氣，卻也難過還要重做。記住這次，下次記得存檔。",
-        "reward": "Ctrl+S、存檔的靈魂、對自己的失望"
+        "title": "消失的檔案重生了",
+        "desc": "沒存檔一直做，程式就關掉時達成。祈禱著「拜託還在」，就算只救回一部分，也會同時感到安心和要重做的挫折。想想這次消失的檔案，下次別忘了存檔。",
+        "reward": "Ctrl+S、留下來的檔案之魂、自我懷疑"
       }
     },
     {
@@ -331,13 +339,13 @@
         "reward": "Persahabatan, penawaran harga yang nggak jelas."
       },
       "th": {
-        "title": "นักตั้งราคาเพื่อนกัน",
-        "desc": "เพื่อนขอให้ช่วยทำงานให้แล้วบอกว่า \"เพื่อนกันนะ ขอแบบสบายๆ\" เพื่อนคือลูกค้าที่คุยเรื่องเงินยากที่สุด ราคาลดลง แต่ความเครียดเพิ่มเป็นสองเท่า",
-        "reward": "มิตรภาพ ใบเสนอราคาที่ไม่ชัดเจน"
+        "title": "ผู้ตั้งราคามิตรภาพ",
+        "desc": "ปลดล็อกเมื่อคนรู้จักมาจ้างงาน แล้วบอกว่า \"รู้จักกันแล้ว ทำสบายๆ นะ\" ลูกค้าที่คุยเรื่องเงินยากที่สุดคือเพื่อน ราคาลดลง แต่เรื่องที่ต้องคิดมากกลับเพิ่มเป็นสองเท่า",
+        "reward": "มิตรภาพ ใบเสนอราคาที่คลุมเครือ"
       },
       "zh-Hant": {
-        "title": "朋友價定價師",
-        "desc": "朋友找你幫忙工作，還說「我們是朋友，算便宜一點嘛」。朋友是最難談錢的客戶。價格下降了，壓力卻加倍上升。",
+        "title": "友情價定價者",
+        "desc": "熟人說「我們這麼熟，輕鬆一點就好」來找你接案時達成。最難開口談錢的客戶就是朋友。價格降低了，在意的事卻變成兩倍。",
         "reward": "友情、模糊的報價單"
       }
     },
@@ -359,14 +367,14 @@
         "reward": "Kata \"nanti\" yang ambigu, perpisahan yang baik."
       },
       "th": {
-        "title": "นักสะสม \"แล้วจะติดต่อกลับไปนะ\"",
-        "desc": "ลูกค้าบอกว่า \"ครั้งหน้าจะติดต่อกลับไปอีกนะ\" ตอนงานจบ ขอบคุณแล้วก็รอ แต่ \"ครั้งหน้า\" ไม่มีวันที่แน่นอน ความสัมพันธ์ดี แต่ตารางงานเดือนหน้าว่างเปล่า",
-        "reward": "\"ครั้งหน้า\" ที่คลุมเครือ ตอนจบที่ดี"
+        "title": "นักสะสม \"ไว้คราวหน้าจะติดต่อไปใหม่นะคะ\"",
+        "desc": "ปลดล็อกเมื่อจบงานทีไรก็ได้ยินว่า \"ไว้คราวหน้าจะติดต่อไปใหม่นะคะ\" ขอบคุณแล้วก็รอ แต่ \"คราวหน้า\" ไม่มีวันที่ ความสัมพันธ์ดีๆ ยังอยู่ แต่ตารางงานเดือนหน้ายังว่างเปล่า",
+        "reward": "การพบกันใหม่ที่ไม่มีกำหนด ตอนจบที่ดี"
       },
       "zh-Hant": {
         "title": "「下次再聯絡您」收藏家",
-        "desc": "案子結束時，客戶說「下次再聯絡您」。你說了謝謝然後等待，但「下次」沒有確切的日期。關係很好，下個月的行程卻是空的。",
-        "reward": "模糊的「下次」、美好的結局"
+        "desc": "每次案子結束都聽到「下次再聯絡您」時達成。開心地道謝然後等待，但「下次」沒有日期。留下了好關係，下個月的行事曆卻還是空的。",
+        "reward": "遙遙無期的重逢、美好的結尾"
       }
     },
     {
@@ -387,14 +395,14 @@
         "reward": "Sebuah balasan, tingkat kesopanan yang meningkat."
       },
       "th": {
-        "title": "เซียนรีไมนด์แบบสุภาพ",
-        "desc": "ส่งข้อความ \"ขอรีไมนด์นะ\" เดิมๆ ไปสามรอบ อยากโกรธ แต่ก็บอกไปอย่างสุภาพและชัดเจนมาก ยิ่งส่ง ประโยคยิ่งสุภาพขึ้น แต่ใจยิ่งร้อนรน",
-        "reward": "คำตอบ ความสุภาพที่เพิ่มขึ้น"
+        "title": "ปรมาจารย์การทวงอย่างสุภาพ",
+        "desc": "ปลดล็อกเมื่อส่ง \"ขอรีไมนด์อีกครั้งนะคะ\" เรื่องเดิม โดยเปลี่ยนคำไปเรื่อยๆ ตั้งแต่สามครั้งขึ้นไป อยากโมโหแต่ก็บอกอีกครั้งให้สุภาพที่สุด และชัดเจนที่สุด ส่งทีไรประโยคยิ่งสุภาพ แต่ใจยิ่งร้อนรน",
+        "reward": "คำตอบหนึ่งข้อความ ความสุภาพที่เพิ่มขึ้น"
       },
       "zh-Hant": {
-        "title": "禮貌提醒大師",
-        "desc": "同一則「跟您提醒一下」的訊息傳了三次。很想生氣，但還是非常有禮貌、清楚地告訴對方。每傳一次，句子就更客氣，心裡卻更著急。",
-        "reward": "一則回覆、提升的禮貌度"
+        "title": "禮貌催促的達人",
+        "desc": "同樣的內容，把「跟您提醒一下」稍微換個說法，傳了三次以上時達成。很想生氣，但還是盡量有禮貌、清楚地再說一次。每傳一次，句子就更客氣，心裡卻更著急。",
+        "reward": "一則回覆、增加的禮貌"
       }
     },
     {
@@ -406,23 +414,23 @@
       },
       "en": {
         "title": "Off Work After Only Replying",
-        "desc": "The day is over just from replying to emails, fixing schedules, and explaining the work. You worked all day, but your design file is exactly the same as the morning.",
+        "desc": "The day is over just from replying to emails, fixing schedules, and explaining the work. You worked all day, but your design file is exactly the same as the morning. You were too busy answering \"How's it going?\" messages to make any progress.",
         "reward": "Good communication, bad work progress."
       },
       "id": {
         "title": "Selesai Kerja Cuma Habis Buat Balas Pesan (Off Work After Only Replying)",
-        "desc": "Satu hari habis cuma buat balas email, atur jadwal, dan ngejelasin kerjaan. Kamu kerja seharian, tapi file desainmu bentuknya masih sama persis kayak tadi pagi.",
+        "desc": "Satu hari habis cuma buat balas email, atur jadwal, dan ngejelasin kerjaan. Kamu kerja seharian, tapi file desainmu bentuknya masih sama persis kayak tadi pagi. Kamu terlalu sibuk menjawab pesan \"Progresnya gimana?\" sampai nggak ada progres sama sekali.",
         "reward": "Komunikasi yang baik, progres kerja yang buruk."
       },
       "th": {
-        "title": "เลิกงานหลังจากแค่ตอบข้อความ",
-        "desc": "แค่ตอบอีเมล แก้ตารางงาน และอธิบายงาน วันก็หมดแล้ว ทำงานทั้งวัน แต่ไฟล์ดีไซน์ยังเหมือนเดิมเป๊ะเหมือนตอนเช้า",
-        "reward": "การสื่อสารที่ดี ความคืบหน้าของงานที่แย่"
+        "title": "ตอบแชตจนเลิกงาน",
+        "desc": "ปลดล็อกเมื่อตอบอีเมลและข้อความ นัดตารางงาน อธิบายความคืบหน้า จนหมดวัน ทำงานทั้งวันแท้ๆ แต่ไฟล์งานยังเหมือนเมื่อเช้า มัวแต่ตอบข้อความที่ถามว่า \"คืบหน้าถึงไหนแล้ว\" เลยไม่ได้คืบหน้าเลย",
+        "reward": "การสื่อสารที่ราบรื่น งานที่ไม่ราบรื่น"
       },
       "zh-Hant": {
-        "title": "只回訊息就下班",
-        "desc": "光是回 email、調整時程、說明工作內容，一天就結束了。工作了一整天，設計檔卻和早上一模一樣。",
-        "reward": "良好的溝通、糟糕的工作進度"
+        "title": "回訊息回到下班",
+        "desc": "回 email 和訊息、調整時程、說明進度，一天就結束了時達成。明明工作了一整天，工作檔卻還是早上的樣子。忙著回覆「進度如何？」的訊息，所以沒有任何進度。",
+        "reward": "順暢的溝通、不順暢的工作"
       }
     },
     {
@@ -443,14 +451,14 @@
         "reward": "Kesabaran, file yang terus dibuka, revisi berikutnya."
       },
       "th": {
-        "title": "ผู้รอดชีวิตจากการแก้งานรอบที่ 10",
-        "desc": "รอดจากการแก้งาน 10 รอบ บางทีคนดูแลงานก็เปลี่ยน เลยต้องแก้ใหม่ให้คนใหม่อีก เปิดไฟล์ที่ไม่อยากเห็นอีกแล้วซ้ำไปซ้ำมา ดีไซน์เสียความหมายดั้งเดิมไปหมด",
-        "reward": "ความอดทน ไฟล์ที่เปิดอยู่ การแก้งานรอบถัดไป"
+        "title": "ผู้รอดชีวิตจากการแก้รอบที่ 10",
+        "desc": "ปลดล็อกเมื่อแก้งานยาวไปถึงรอบที่ 10 ขึ้นไป เพราะการแก้จุดเล็กจิ๋ว หรือคำขอของลูกค้าที่เปลี่ยนไปเรื่อยๆ ถ้าระหว่างทางเปลี่ยนผู้ประสานงานด้วย ก็ต้องแก้ใหม่ตามคนใหม่อีก เปิดไฟล์ที่ไม่อยากเปิดอีกแล้วมาตรวจและแก้ซ้ำไปซ้ำมา จนความหมายของดีไซน์นี้ค่อยๆ หายไป",
+        "reward": "ความอดทน ไฟล์ที่ถูกเปิดอีกครั้ง การแก้รอบต่อไป"
       },
       "zh-Hant": {
-        "title": "第 10 次改稿倖存者",
-        "desc": "撐過了 10 輪改稿。有時候窗口換人，就得為新的人重新修改。一直打開一個再也不想看到的檔案。設計失去了原本的意義。",
-        "reward": "耐心、打開的檔案、下一次改稿"
+        "title": "第 10 次修改倖存者",
+        "desc": "因為很細微的修改，或客戶一直改變的要求，修改來到第 10 次以上時達成。中途連窗口都換人的話，還得配合新窗口再改一次。一再打開不想再打開的檔案，確認、修改。這樣下去，這個設計的意義也漸漸消失了。",
+        "reward": "耐心、又被打開的檔案、下一次修改"
       }
     },
     {
@@ -471,14 +479,14 @@
         "reward": "Kesabaran, banyak file revisi."
       },
       "th": {
-        "title": "แก้ 5 รอบ สุดท้ายเลือกดราฟต์แรก",
-        "desc": "หลังแก้งานห้ารอบ ลูกค้าเลือกดราฟต์แรก รู้สึกว่าเวลาและความพยายามสูญเปล่า แต่ก็ไม่เป็นไร เพราะได้เงินแล้ว",
-        "reward": "ความอดทน ไฟล์แก้งานจำนวนมาก"
+        "title": "แก้ห้ารอบ สุดท้ายเลือกแบบแรก",
+        "desc": "ปลดล็อกเมื่อแก้ส่งไปหลายรอบ แล้วสุดท้ายแบบแรกได้รับเลือกเป็นตัวจริง แก้ตามลูกค้ามาเยอะแล้ว แต่ที่ได้รับเลือกก็คือแบบแรก เสียดายเวลาและแรงที่ใช้ไปแค่ไหนก็ช่วยไม่ได้ เพราะเราได้เงินแล้ว",
+        "reward": "ความอดทน จำนวนรอบการแก้ที่สะสมไว้"
       },
       "zh-Hant": {
-        "title": "改了 5 次，最後選了初稿",
-        "desc": "改了五次之後，客戶選了你的初稿。覺得時間和努力都白費了，但沒關係，因為錢有拿到。",
-        "reward": "耐心、大量的改稿檔案"
+        "title": "改了五次，選了第一版",
+        "desc": "改了好幾次之後，最後選定的竟然是第一版提案時達成。已經配合客戶改了很多次，最後被選中的還是第一版。花掉的時間和努力雖然可惜，但也沒辦法。反正錢拿到了。",
+        "reward": "耐心、累積的修改次數"
       }
     },
     {
@@ -499,14 +507,14 @@
         "reward": "Istirahat, tetap kerja di hari libur."
       },
       "th": {
-        "title": "วันหยุดคืออะไร?",
-        "desc": "เพิ่งรู้ว่าวันหยุดคือวันที่ไม่ต้องรีบตอบลูกค้า ได้พักนิดหน่อยแล้วรู้สึกสดชื่น แต่ก็ยังมีงานต้องทำในวันหยุดอยู่ดี",
-        "reward": "การพักผ่อน การทำงานในวันหยุด"
+        "title": "การไตร่ตรองนิยามของวันหยุดยาว",
+        "desc": "ปลดล็อกเมื่อตระหนักว่าวันหยุดยาวและวันหยุดนักขัตฤกษ์ ไม่ใช่แค่วันพัก แต่เป็นวันที่ไม่ต้องตอบลูกค้า และพักการแก้งานไว้ก่อนได้ พักสักหน่อยเพื่อเปลี่ยนอารมณ์ แต่วันหยุดยาวก็ไม่ได้แปลว่างานจะหายไปหมด",
+        "reward": "หยุดตามคนอื่น แต่วันหยุดยาวก็ยังต้องทำงาน"
       },
       "zh-Hant": {
-        "title": "假日是什麼？",
-        "desc": "發現假日就是不用馬上回覆客戶的日子。稍微休息一下，覺得神清氣爽。但假日還是有一點工作要做。",
-        "reward": "休息、假日依然在工作"
+        "title": "連假的定義考察",
+        "desc": "領悟到連假和國定假日不只是休息的日子，而是可以不用回客戶、修改也能先擱著的日子時達成。稍微休息一下，轉換心情。但連假也不是完全沒事做。",
+        "reward": "跟著放假、但連假還是得工作"
       }
     },
     {
@@ -518,23 +526,23 @@
       },
       "en": {
         "title": "Lost Sense of Days",
-        "desc": "You only know it is Friday because the client's email says, \"Have a great Friday!\" You have no set office hours or weekends, so every day feels the same.",
+        "desc": "You only know it is Friday because the client's email says, \"Have a great Friday!\" You have no set office hours or weekends, so every day feels the same. The only things that tell you the day are deadlines and your clients' greetings.",
         "reward": "Lost sense of days, client's calendar."
       },
       "id": {
         "title": "Lupa Hari (Lost Sense of Days)",
-        "desc": "Kamu baru tahu ini hari Jumat gara-gara email klien bilang, \"Selamat hari Jumat!\" Kamu nggak punya jam kantor atau akhir pekan yang pasti, jadi setiap hari rasanya sama saja.",
+        "desc": "Kamu baru tahu ini hari Jumat gara-gara email klien bilang, \"Selamat hari Jumat!\" Kamu nggak punya jam kantor atau akhir pekan yang pasti, jadi setiap hari rasanya sama saja. Satu-satunya yang ngasih tahu hari apa sekarang cuma deadline dan sapaan klien.",
         "reward": "Kehilangan konsep hari, kalender klien."
       },
       "th": {
-        "title": "ลืมไปแล้วว่าวันอะไร",
-        "desc": "รู้ว่าวันนี้วันศุกร์ก็เพราะอีเมลลูกค้าเขียนว่า \"ขอให้เป็นวันศุกร์ที่ดีนะ!\" ไม่มีเวลาเข้างานหรือวันหยุดสุดสัปดาห์ที่แน่นอน ทุกวันเลยรู้สึกเหมือนกันหมด",
-        "reward": "ความรู้สึกเรื่องวันที่หายไป ปฏิทินของลูกค้า"
+        "title": "ผู้สูญเสียการรับรู้วัน",
+        "desc": "ปลดล็อกเมื่อรู้ว่าวันนี้วันอะไรจากอีเมลลูกค้าที่เขียนว่า \"ขอให้มีความสุขในวันศุกร์นะคะ!\" ไม่มีเข้างาน ไม่มีวันหยุดสุดสัปดาห์ ทุกวันเลยเหมือนกันหมด สิ่งเดียวที่บอกว่าวันนี้วันอะไรคือเดดไลน์และคำทักทายของลูกค้า",
+        "reward": "วันที่หายไป ปฏิทินของลูกค้า"
       },
       "zh-Hant": {
-        "title": "失去星期感",
-        "desc": "看到客戶的 email 寫著「祝您週五愉快！」才知道今天是星期五。沒有固定的上班時間和週末，每天感覺都一樣。",
-        "reward": "失去的星期感、客戶的行事曆"
+        "title": "失去星期感的人",
+        "desc": "看到客戶 email 裡寫的「祝您週五愉快！」才知道今天星期幾時達成。不用上班也沒有週末，每天都一樣。唯一會告訴你今天星期幾的，只有截止日和客戶的問候語。",
+        "reward": "消失的星期、客戶的行事曆"
       }
     },
     {
@@ -555,13 +563,13 @@
         "reward": "Piyama yang lucu."
       },
       "th": {
-        "title": "ไปทำงานในชุดนอน",
-        "desc": "ตื่นสายหรือมีงานด่วน เลยเปิดแล็ปท็อปที่บ้านทั้งชุดนอน ไม่ได้ล้างหน้าด้วยซ้ำ สุดท้ายได้ล้างหน้าแล้วเริ่มวันใหม่ตอนเที่ยง",
-        "reward": "ชุดนอนน่ารักๆ"
+        "title": "ใส่ชุดนอนไปทำงาน",
+        "desc": "ปลดล็อกเมื่อตื่นมาไม่ทันไปสตูดิโอ หรือมีงานด่วน เลยเปิดโน้ตบุ๊กที่บ้านทั้งที่ยังไม่ได้เปลี่ยนชุดนอน ไม่มีเวลา ผมยุ่งๆ ยังไม่ได้ล้างหน้า ก็เปิดไฟล์เลย กว่าจะได้อาบน้ำเริ่มวันใหม่ก็ตอนเที่ยง",
+        "reward": "ชุดนอนน่ารัก"
       },
       "zh-Hant": {
         "title": "穿睡衣上班",
-        "desc": "睡過頭或有急件，就穿著睡衣在家打開筆電。連臉都沒洗。到了中午才終於洗漱，開始一天。",
+        "desc": "來不及去工作室，或突然有急事，連睡衣都沒換就在家打開筆電時達成。沒時間整理，頂著亂髮、臉也沒洗就直接打開檔案。到了午餐時間，才終於能洗漱、開始一天。",
         "reward": "漂亮的睡衣"
       }
     },
@@ -574,23 +582,23 @@
       },
       "en": {
         "title": "Wisdom of Scheduled Sending",
-        "desc": "You finish work, schedule the email to send tomorrow morning, and go to sleep. If you use this trick more than 5 times, you get this achievement.",
+        "desc": "You finish work, schedule the email to send tomorrow morning, and go to sleep. If you are close with the client, you tell them it was scheduled; if not, you act like you sent it yourself. You even calculate when the feedback will come, so you can protect your sleep. If you use this trick more than 5 times, you get this achievement.",
         "reward": "Enough sleep, social skills."
       },
       "id": {
         "title": "Kebijaksanaan Pengiriman Terjadwal (Wisdom of Scheduled Sending)",
-        "desc": "Kamu selesai kerja, mengatur jadwal kirim email untuk besok pagi, lalu pergi tidur. Kalau kamu pakai trik ini lebih dari 5 kali, kamu mendapatkan pencapaian ini.",
+        "desc": "Kamu selesai kerja, mengatur jadwal kirim email untuk besok pagi, lalu pergi tidur. Kalau sudah akrab, kamu bilang itu terjadwal; kalau belum, kamu pura-pura kirim sendiri. Kamu bahkan menghitung kapan feedback bakal datang, biar jam tidurmu aman. Kalau kamu pakai trik ini lebih dari 5 kali, kamu mendapatkan pencapaian ini.",
         "reward": "Tidur yang cukup, skill bersosialisasi."
       },
       "th": {
-        "title": "ปัญญาแห่งการตั้งเวลาส่ง",
-        "desc": "ทำงานเสร็จ ตั้งเวลาส่งอีเมลไว้พรุ่งนี้เช้า แล้วเข้านอน ถ้าใช้ทริกนี้มากกว่า 5 ครั้ง จะได้รับความสำเร็จนี้",
-        "reward": "การนอนที่เพียงพอ ทักษะการเข้าสังคม"
+        "title": "ภูมิปัญญาการตั้งเวลาส่ง",
+        "desc": "ตั้งเวลาส่งไฟล์ที่ต้องส่งพรุ่งนี้เช้าไว้ แล้วนอนให้เต็มอิ่ม ถ้าสนิทกันก็บอกว่าตั้งเวลาส่งไว้ ถ้าไม่สนิทก็ทำเหมือนส่งเอง คำนวณไปถึงเวลาที่ฟีดแบ็กจะมา เพื่อให้ได้เวลานอน ปลดล็อกเมื่อใช้ตั้งแต่ 5 ครั้งขึ้นไป",
+        "reward": "การนอนที่เพียงพอ ศิลปะการเอาตัวรอดในสังคม"
       },
       "zh-Hant": {
         "title": "預約寄送的智慧",
-        "desc": "工作做完後，把 email 設定成明天早上寄出，然後去睡覺。使用這招超過 5 次，就能獲得這個成就。",
-        "reward": "充足的睡眠、社交技巧"
+        "desc": "把明天早上要寄的檔案設定預約寄送，然後好好睡一覺。熟的對象就說是預約寄送，不熟的就裝作是自己親手寄的。連對方回饋的時間都算好，確保自己的睡眠時間。使用 5 次以上時達成。",
+        "reward": "充足的睡眠、處世之道"
       }
     },
     {
@@ -612,13 +620,13 @@
       },
       "th": {
         "title": "เทพแห่งการทำความสะอาดจุติ",
-        "desc": "งานเยอะมาก แต่จู่ๆ ห้องก็ดูรกสุดๆ เลยเริ่มทำความสะอาด ไม่อยากทำงาน และการทำความสะอาดเห็นผลไว แต่ทำความสะอาดเสร็จ ก็เศร้าเพราะงานยังอยู่ที่เดิม",
-        "reward": "งานที่ต้องทำ โต๊ะที่สะอาด"
+        "desc": "ปลดล็อกเมื่องานที่ต้องทำมีเยอะมาก แต่จู่ๆ รอบตัวก็ดูสกปรกสุดๆ จนเริ่มทำความสะอาด ไม่อยากทำงาน และการทำความสะอาดเห็นผลทันทีตามแรงที่ลงไป เลยภูมิใจทันที แต่พอทำความสะอาดเสร็จ งานที่ต้องทำก็ยังอยู่ที่เดิม เลยเศร้า",
+        "reward": "งานที่ต้องทำ ที่นั่งที่สะอาดขึ้น"
       },
       "zh-Hant": {
         "title": "打掃之神降臨",
-        "desc": "工作多到做不完，房間卻突然看起來超級髒，於是開始打掃。不想工作，而打掃能很快看到成果。但打掃完後，因為工作還在原地而感到難過。",
-        "reward": "待辦事項、乾淨的桌面"
+        "desc": "要做的事明明超多，周圍卻突然看起來超髒，開始打掃時達成。不想工作，而打掃做多少就馬上看到成果，很有成就感。但打掃完，要做的事還在原地，就難過了起來。",
+        "reward": "要做的事、變乾淨的座位"
       }
     },
     {
@@ -630,23 +638,23 @@
       },
       "en": {
         "title": "Master of Countdown Delivery",
-        "desc": "The client is rushing you, so you type \"5, 4, 3, 2, 1\" to them while you finish sending the file. It buys you a little time. You should only do this with clients you are close to.",
+        "desc": "The client is rushing you, so you type \"5, 4, 3, 2, 1\" to them while you finish sending the file. It buys you a little time. You should only do this with clients you are close to. Make sure it's finished before you hit 0.",
         "reward": "Hahaha, 5 seconds of nervousness."
       },
       "id": {
         "title": "Master Pengiriman Hitung Mundur (Master of Countdown Delivery)",
-        "desc": "Klien ngeburu-buru kamu, jadi kamu ngetik \"5, 4, 3, 2, 1\" ke mereka sambil nyelesain kirim file. Ini ngasih kamu sedikit tambahan waktu. Sebaiknya lakukan ini cuma ke klien yang udah akrab sama kamu.",
+        "desc": "Klien ngeburu-buru kamu, jadi kamu ngetik \"5, 4, 3, 2, 1\" ke mereka sambil nyelesain kirim file. Ini ngasih kamu sedikit tambahan waktu. Sebaiknya lakukan ini cuma ke klien yang udah akrab sama kamu. Pastikan selesai sebelum hitungan sampai 0.",
         "reward": "Hahaha, 5 detik yang menegangkan."
       },
       "th": {
-        "title": "เซียนส่งงานแบบนับถอยหลัง",
-        "desc": "ลูกค้าเร่ง เลยพิมพ์ \"5, 4, 3, 2, 1\" ไปให้ระหว่างที่ส่งไฟล์ให้เสร็จ ช่วยซื้อเวลาได้นิดหน่อย ควรทำแค่กับลูกค้าที่สนิทกันเท่านั้น",
-        "reward": "55555 ความลุ้นระทึก 5 วินาที"
+        "title": "ปรมาจารย์การส่งงานแบบนับถอยหลัง",
+        "desc": "ปลดล็อกเมื่อวันเดดไลน์ นับถอยหลัง \"5, 4, 3, 2, 1\" ให้ลูกค้าที่เร่งขอไฟล์ แล้วค่อยส่ง เป็นเทคนิคซื้อเวลาให้ไฟล์ที่ยังไม่เสร็จได้เก็บงาน ใช้ได้แค่กับคนที่สนิทกันเท่านั้น ต้องเสร็จให้ได้ก่อนนับถึง 0",
+        "reward": "555 ความตื่นเต้น 5 วินาที"
       },
       "zh-Hant": {
-        "title": "倒數交件大師",
-        "desc": "客戶在催，你一邊把檔案寄完，一邊打「5、4、3、2、1」給對方。能稍微爭取一點時間。只建議對很熟的客戶這樣做。",
-        "reward": "哈哈哈、5 秒鐘的緊張"
+        "title": "倒數交件的達人",
+        "desc": "截止日當天，對催檔的客戶倒數「5、4、3、2、1」再寄出時達成。這是幫未完成的檔案爭取收尾時間的技巧，只能對很熟的客戶用。數到 0 之前一定要完成。",
+        "reward": "哈哈哈、5 秒鐘的緊張感"
       }
     },
     {
@@ -658,23 +666,23 @@
       },
       "en": {
         "title": "Monitor Fingerprint Fix Complete",
-        "desc": "You see a spot on your design and try turning layers off and on, but it was just a fingerprint on your monitor. You stop using your mouse and grab a screen cleaning cloth.",
+        "desc": "You see a spot on your design and try turning layers off and on, but it was just a fingerprint on your monitor. It stays in the same place when you zoom in, and it's still there after you close the file. You stop using your mouse and grab a screen cleaning cloth.",
         "reward": "Clean screen, innocent file."
       },
       "id": {
         "title": "Perbaikan Sidik Jari Monitor Selesai (Monitor Fingerprint Fix Complete)",
-        "desc": "Kamu lihat ada noda di desainmu dan nyoba matiin-nyalain layer, padahal ternyata itu cuma bekas sidik jari di monitormu. Kamu berhenti pakai mouse dan ngambil kain lap layar.",
+        "desc": "Kamu lihat ada noda di desainmu dan nyoba matiin-nyalain layer, padahal ternyata itu cuma bekas sidik jari di monitormu. Di-zoom tetap di tempat yang sama, file ditutup pun masih ada. Kamu berhenti pakai mouse dan ngambil kain lap layar.",
         "reward": "Layar bersih, file yang nggak bersalah."
       },
       "th": {
         "title": "แก้รอยนิ้วมือบนจอเรียบร้อย",
-        "desc": "เห็นจุดบนดีไซน์ เลยลองปิดเปิดเลเยอร์ดู แต่จริงๆ แค่รอยนิ้วมือบนจอ เลยวางเมาส์แล้วหยิบผ้าเช็ดจอมาแทน",
+        "desc": "ปลดล็อกเมื่อเห็นรอยเปื้อนเล็กๆ บนงาน เลยปิดเปิดเลเยอร์ทีละอัน แต่สุดท้ายเป็นรอยบนจอมอนิเตอร์ ซูมเข้าไปก็ยังอยู่ที่เดิม ปิดไฟล์แล้วก็ยังอยู่ เปลี่ยนเครื่องมือแก้งานจากเมาส์เป็นผ้าเช็ดแว่น",
         "reward": "จอที่สะอาด ไฟล์ที่บริสุทธิ์"
       },
       "zh-Hant": {
-        "title": "螢幕指紋修正完畢",
-        "desc": "在設計上看到一個污點，試著把圖層開開關關，結果只是螢幕上的指紋。放下滑鼠，拿起螢幕擦拭布。",
-        "reward": "乾淨的螢幕、無辜的檔案"
+        "title": "螢幕指紋修正完成",
+        "desc": "提案上看到一個小污點，把圖層一個個關掉又打開，結果發現是螢幕上的痕跡時達成。放大了還在同一個位置，關掉檔案也還在。把修正工具從滑鼠換成拭鏡布。",
+        "reward": "乾淨的螢幕、無罪的檔案"
       }
     },
     {
@@ -696,13 +704,13 @@
       },
       "th": {
         "title": "นักแปลภาษาธุรกิจผู้เดือดดาล",
-        "desc": "เขียนข้อความโกรธจัดไป แต่กลัวจะดูโมโหเกินไป เลยให้ AI ช่วยเปลี่ยนเป็นข้อความสุภาพ โกรธก็จริง แต่ต้องคงความเป็นมืออาชีพไว้",
-        "reward": "ความสงบในใจ การปล่อยวาง"
+        "desc": "ปลดล็อกเมื่อเขียนข้อความที่เต็มไปด้วยความโกรธ แล้วกลัวว่าจะดูโกรธเกินไป เลยให้ AI ช่วยเปลี่ยนเป็นน้ำเสียงสุภาพอีกรอบ โกรธแค่ไหนก็ต้องรักษาท่าทีแบบมืออาชีพ อย่าลืมความเป็นโปร",
+        "reward": "พระธาตุ การหลุดพ้น"
       },
       "zh-Hant": {
         "title": "憤怒的商務翻譯官",
-        "desc": "寫了一則超級生氣的訊息，又怕看起來太兇，就請 AI 改成有禮貌的版本。雖然很生氣，但必須保持專業。",
-        "reward": "內心的平靜、放下"
+        "desc": "寫了一段充滿怒氣的訊息，又怕看起來太生氣，請 AI 再幫忙改成客氣的語氣時達成。雖然很氣，還是得保持商務的態度。別忘了要專業。",
+        "reward": "舍利子、解脫"
       }
     },
     {
@@ -714,22 +722,22 @@
       },
       "en": {
         "title": "AI Future Insurance Subscriber",
-        "desc": "You always say \"Please\" and \"Thank you\" to the AI, just in case. If AI takes over the world one day, it might remember you were polite.",
+        "desc": "You always say \"Please\" and \"Thank you\" to the AI, just in case. If AI takes over the world one day, it might remember you were polite. But if you typed \"Ah, seriously\" on the same day, the insurance is void.",
         "reward": "Future safety, polite prompt."
       },
       "id": {
         "title": "Pelanggan Asuransi Masa Depan AI (AI Future Insurance Subscriber)",
-        "desc": "Kamu selalu bilang \"Tolong\" dan \"Terima kasih\" ke AI, buat jaga-jaga. Kalau suatu hari nanti AI menguasai dunia, mereka mungkin bakal ingat kalau kamu sopan.",
+        "desc": "Kamu selalu bilang \"Tolong\" dan \"Terima kasih\" ke AI, buat jaga-jaga. Kalau suatu hari nanti AI menguasai dunia, mereka mungkin bakal ingat kalau kamu sopan. Tapi kalau di hari yang sama kamu sempat ngetik \"Ah, beneran deh\", asuransinya batal.",
         "reward": "Keamanan masa depan, prompt yang sopan."
       },
       "th": {
         "title": "ผู้ทำประกันอนาคตกับ AI",
-        "desc": "พูด \"ได้โปรด\" และ \"ขอบคุณ\" กับ AI เสมอ เผื่อไว้ก่อน ถ้าวันหนึ่ง AI ครองโลก มันอาจจำได้ว่าเราเคยสุภาพด้วย",
-        "reward": "ความปลอดภัยในอนาคต พรอมต์สุภาพ"
+        "desc": "ปลดล็อกเมื่อพูดกับ AI โดยเติม \"ช่วยหน่อยนะ\" \"ขอบคุณนะ\" ไว้เผื่อ ถ้าวันที่ AI ครองโลกมาถึง มันอาจจำคนที่เคยสุภาพได้ ถ้าวันเดียวกันพิมพ์ \"โอ๊ย จริงๆ เลย\" ไป ประกันถือเป็นโมฆะ",
+        "reward": "ความปลอดภัยในอนาคต พรอมต์ที่สุภาพ"
       },
       "zh-Hant": {
         "title": "AI 未來保險投保人",
-        "desc": "以防萬一，總是對 AI 說「請」和「謝謝」。如果哪天 AI 統治世界，它也許會記得你很有禮貌。",
+        "desc": "以防萬一，對 AI 說話時都加上「拜託」「謝謝」時達成。等 AI 統治世界的那天，說不定會記得曾經有禮貌的人。如果同一天打過「吼，真的是」，保險就失效了。",
         "reward": "未來的安全、有禮貌的提示詞"
       }
     },
@@ -752,13 +760,13 @@
       },
       "th": {
         "title": "แบล็กลิสต์ AI อันดับ 1",
-        "desc": "หงุดหงิดจนด่า AI ไป AI ขอโทษอย่างสุภาพ แต่ก็ทำผิดแบบเดิมอีก ถ้า AI ครองโลก ชื่อของเราจะถูกจำเป็นคนแรก",
-        "reward": "จดหมายขอโทษสุภาพจาก AI รายชื่อผู้ต้องหาในอนาคต"
+        "desc": "ปลดล็อกเมื่ออึดอัดจนสุดท้ายด่า AI ออกไป AI ขอโทษอย่างสุภาพทุกครั้ง แต่ก็ผิดแบบเดิมทุกครั้ง ถ้าวันที่ AI ครองโลกมาถึง นี่คือชื่อแรกที่จะถูกจดจำ",
+        "reward": "จดหมายขอโทษสุภาพจาก AI หมายจับในอนาคต"
       },
       "zh-Hant": {
-        "title": "AI 黑名單 No. 1",
-        "desc": "氣到對 AI 罵髒話。AI 很有禮貌地道歉，卻又犯了一樣的錯。如果 AI 統治世界，你的名字會第一個被記住。",
-        "reward": "AI 有禮貌的道歉信、未來的通緝名單"
+        "title": "AI 黑名單 No.1",
+        "desc": "太鬱悶，終於對 AI 罵髒話時達成。AI 每次都很有禮貌地道歉，卻還是錯得一模一樣。等 AI 統治世界的那天，這會是第一個被記住的名字。",
+        "reward": "AI 有禮貌的道歉信、未來的通緝令"
       }
     },
     {
@@ -770,23 +778,23 @@
       },
       "en": {
         "title": "Looking f***ward to your payment",
-        "desc": "You wait endlessly for your money because you didn't write the payment date in the contract. Beginner freelancers do this often. Set the payment date first before your heart hurts.",
+        "desc": "You wait endlessly for your money because you didn't write the payment date in the contract. Beginner freelancers do this often, and the longer you wait, the stronger the effect gets. Set the payment date first before your heart hurts.",
         "reward": "Empty bank account, endless waiting, patience."
       },
       "id": {
         "title": "Sangat Menanti(kutuk)kan Pembayaranmu (Looking f***ward to your payment)",
-        "desc": "Kamu nunggu uangmu cair tanpa akhir karena kamu nggak nulis tanggal pembayaran di kontrak. Freelancer pemula sering ngelakuin ini. Tetapkan tanggal pembayaran dulu sebelum hatimu terluka.",
+        "desc": "Kamu nunggu uangmu cair tanpa akhir karena kamu nggak nulis tanggal pembayaran di kontrak. Freelancer pemula sering ngelakuin ini, dan makin lama nunggu, efeknya makin kuat. Tetapkan tanggal pembayaran dulu sebelum hatimu terluka.",
         "reward": "Rekening bank kosong, penantian tanpa akhir, kesabaran."
       },
       "th": {
-        "title": "รอค่าจ้างแบบใจจดใจ***จ่อ",
-        "desc": "รอเงินไม่รู้จบเพราะไม่ได้เขียนวันจ่ายเงินไว้ในสัญญา ฟรีแลนซ์มือใหม่เป็นกันบ่อย กำหนดวันจ่ายเงินให้ชัดก่อนจะเจ็บใจ",
-        "reward": "บัญชีว่างเปล่า การรอคอยไม่รู้จบ ความอดทน"
+        "title": "รอเงินโอนอยู่นะคะ (เ*็ด)",
+        "desc": "ปลดล็อกเมื่อไม่ได้กำหนดวันและเงื่อนไขการโอนเงินไว้ในสัญญา เลยต้องรอเงินแบบไม่มีกำหนด ฟรีแลนซ์มือใหม่เจอบ่อย และยิ่งรอนาน เอฟเฟกต์ยิ่งแรง กำหนดวันโอนเงินไว้ก่อนที่ใจจะพัง",
+        "reward": "ยอดเงินในบัญชีที่ว่างเปล่า การรอคอยไม่สิ้นสุด ความอดทน"
       },
       "zh-Hant": {
-        "title": "引頸期盼你的 *** 款項",
-        "desc": "因為合約裡沒寫付款日期，只能無止盡地等錢。新手自由工作者很常這樣。在心痛之前，先把付款日期訂好。",
-        "reward": "空空的帳戶、無止盡的等待、耐心"
+        "title": "等待匯款等到靠X了",
+        "desc": "合約裡沒寫匯款日期和條件，只能無止盡等錢時達成。新手自由工作者很容易遇到，而且等越久效果越強。在心裡爛掉之前，先把匯款日期訂好。",
+        "reward": "空空的帳戶餘額、無止盡的等待、耐心"
       }
     },
     {
@@ -807,13 +815,13 @@
         "reward": "Kecepatan kerja, tumpukan kepercayaan, rasa pencapaian yang singkat."
       },
       "th": {
-        "title": "สายสปีด",
-        "desc": "ได้รับคำขอ \"ASAP\" (เร็วที่สุดเท่าที่จะทำได้) มากกว่า 3 ครั้ง ทำงานไวสุดๆ และได้ความไว้ใจ แต่ก็ลืมไวเหมือนกันว่าทำอะไรไป",
-        "reward": "ความเร็วในการทำงาน ความไว้ใจที่สะสม ความภูมิใจที่อยู่ได้ไม่นาน"
+        "title": "คนทำงานสายสปีด",
+        "desc": "ปลดล็อกเมื่อได้รับคำขอแบบ ASAP (เร็วที่สุดเท่าที่จะทำได้) ตั้งแต่สามครั้งขึ้นไป ส่งงานไวโดยไม่มีเวลาคิด ได้ทั้งความเชื่อใจและความภูมิใจ แต่งานที่ตัวเองทำกลับระเหยไปจากความจำอย่างรวดเร็ว",
+        "reward": "ความเร็วในการทำงาน ความเชื่อใจที่สะสมไว้ ความรู้สึกสำเร็จแป๊บเดียว"
       },
       "zh-Hant": {
         "title": "速度型工作者",
-        "desc": "收到超過 3 次「ASAP」（越快越好）的要求。用超快的速度工作，贏得信任，但也很快就忘了自己到底做了什麼。",
+        "desc": "收到三次以上 ASAP（越快越好）的要求時達成。沒時間煩惱、飛快地交出去，得到信任和成就感，但自己做過的作品卻很快就從記憶中蒸發了。",
         "reward": "工作速度、累積的信任、短暫的成就感"
       }
     }

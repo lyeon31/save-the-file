@@ -26,18 +26,18 @@
       "Ini adalah catatan tersimpan pertama saya—sesuatu untuk dibandingkan dengan yang berikutnya."
     ],
     "th": [
-      "ตั้งแต่เป็นฟรีแลนซ์ เราเริ่มสังเกตว่ามีคำและวลีบางอย่างที่เราใช้บ่อยเวลาคุยกับคนอื่น",
-      "แค่คำเดียวก็อาจมีความหมายมากกว่าที่คิด",
-      "เราเลยรวบรวมวลีติดปากของตัวเองและสำนวนที่เจอในแชตตลอดหนึ่งปี แล้วลองค้นดูความหมายที่ซ่อนอยู่ข้างใน บางคนอาจรู้สึกอิน บางคนอาจตีความต่างออกไป",
-      "เวลาผ่านไป ความหมายของคำเหล่านี้สำหรับเราก็อาจเปลี่ยนไปเหมือนกัน ถึงอย่างนั้น เราก็อยากเซฟคำที่ใช้บ่อยเอาไว้",
-      "นี่คือบันทึกเซฟแรกของเรา ไว้เทียบกับครั้งต่อไป"
+      "พอเป็นฟรีแลนซ์และได้คุยกับคนมากมาย เราก็เริ่มมีคำที่พูดบ่อยๆ",
+      "แค่คำเดียวแท้ๆ แต่ข้างในกลับซ่อนความหมายไว้มากกว่าที่คิด",
+      "เราเลยรวบรวมคำติดปากของตัวเองและคำที่เจอในแชตตลอดหนึ่งปี แล้วลองสรุปความหมายที่อยู่ข้างใน บางคนอาจรู้สึกอิน บางคนอาจอ่านแล้วตีความต่างออกไป",
+      "เมื่อเวลาผ่านไป ความหมายของคำเหล่านี้สำหรับเราก็คงเปลี่ยนไป ถึงอย่างนั้น เราก็อยากเซฟคำที่ใช้บ่อยเอาไว้",
+      "นี่คือการเซฟครั้งแรก ไว้เทียบกับบันทึกครั้งต่อไป"
     ],
     "zh-Hant": [
-      "成為自由工作者之後，我發現跟別人聊天時，有些詞和句子特別常用。",
-      "就算只是一個詞，背後的意思也可能比想像中還多。",
-      "我收集了這一年來自己的口頭禪，還有在聊天中遇到的說法，試著挖出藏在裡面的意思。有些人可能會很有共鳴，也有些人可能會有不同的解讀。",
-      "隨著時間過去，這些詞對我來說的意思也許也會改變。即使如此，我還是想把常用的詞先存檔起來。",
-      "這是我的第一份存檔紀錄，留著和下一份比較。"
+      "成為自由工作者、和很多人聊天之後，我開始有了一些常講的話。",
+      "明明只是一個詞，裡面卻藏著比想像中更多的意思。",
+      "我把這一年來自己的口頭禪，和在聊天中遇到的話收集起來，整理出它們背後的意思。有人可能會很有共鳴，也有人可能會有不同的解讀。",
+      "隨著時間過去，這些話對我來說的意思也會改變。即使如此，我還是想把常用的話存檔起來。",
+      "這是第一份存檔，留著和下一次的紀錄比較。"
     ]
   },
   "items": [
@@ -77,7 +77,7 @@
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"Can you finish this today?\" → Yep!\" (I don't know, but I'll try)"
+          "\"Can you finish this today?\" → \"Yep!\" (I don't know, but I'll try)"
         ],
         "original": "넵!"
       },
@@ -86,55 +86,55 @@
         "category": "Ungkapan Bertahan Hidup Serbaguna",
         "meaning": "Kata bertahan hidup paling mutakhir untuk desainer. Maknanya berubah tergantung situasi. Sangat berguna saat kamu harus menjawab lebih cepat daripada kemampuanmu mencerna informasi.",
         "list": [
-          "Siap — Kelihatan agak marah..",
+          "Ya. — Kelihatan agak marah..",
           "Siapp — Kalau kamu kurang akrab dengan orangnya, kamu kehilangan 100 poin kepercayaan.",
-          "Siap siap — Disimpan untuk saat kamu sudah terlalu sering pakai \"Siap!\".",
-          "Siap (typo misal: Sipa) — Typo."
+          "Iya iya — Disimpan untuk saat kamu sudah terlalu sering pakai \"Siap!\".",
+          "Siao — Typo karena buru-buru."
         ],
         "hidden": [],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"Bisa selesai hari ini?\" → Siap!\" (Nggak tahu sih, tapi kucoba)"
+          "\"Bisa selesai hari ini?\" → \"Siap!\" (Nggak tahu sih, tapi kucoba)"
         ],
         "original": "넵!"
       },
       "th": {
-        "title": "รับทราบ",
+        "title": "รับทราบ!",
         "category": "สำนวนเอาตัวรอดสารพัดประโยชน์",
-        "meaning": "คำเอาตัวรอดขั้นสุดของดีไซเนอร์ ความหมายเปลี่ยนไปตามสถานการณ์ ใช้ได้ดีมากตอนที่ต้องตอบให้ไวกว่าความเร็วในการทำความเข้าใจ",
+        "meaning": "คำตอบรับที่ดีไซเนอร์ใช้เพื่อเอาตัวรอดในการทำงาน ความหมายเปลี่ยนไปตามสถานการณ์ และบางทีก็มีความหมายเพิ่มขึ้นมาอีก ใช้ได้ดีเป็นพิเศษตอนที่ต้อง \"ตอบ\" ให้เร็วกว่า \"เข้าใจ\"",
         "list": [
-          "ทราบ — ดูโกรธนิดๆ..",
-          "รับทราบบบ — ถ้าไม่สนิทกัน ความน่าเชื่อถือลด 100 แต้ม",
-          "รับทราบๆ — เก็บไว้ใช้ตอนที่พิมพ์ \"รับทราบ!\" ไปเยอะเกินแล้ว",
-          "รับทาบ — พิมพ์ผิด"
+          "ค่ะ/ครับ — ดูเหมือนโกรธ",
+          "รับทราบน้าาา — ถ้าใช้กับคนไม่สนิท ความน่าเชื่อถือ -100",
+          "ได้ๆ — เก็บไว้ใช้ตอนที่พิมพ์ \"รับทราบ!\" บ่อยเกินไปแล้ว",
+          "รับทาบ — พิมพ์ผิดเพราะรีบ"
         ],
         "hidden": [],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"วันนี้ทำเสร็จไหม?\" → \"รับทราบ!\" (ไม่รู้เหมือนกัน แต่จะพยายาม)"
+          "\"วันนี้ทันไหมคะ?\" → \"รับทราบ!\" (ยังไม่แน่ใจ แต่ทำไปก่อน)"
         ],
         "original": "넵!"
       },
       "zh-Hant": {
-        "title": "收到",
+        "title": "收到！",
         "category": "萬用求生用語",
-        "meaning": "設計師的終極求生用語。意思會隨情況改變。需要比理解速度更快回覆的時候，非常好用。",
+        "meaning": "設計師為了在職場生存而用的反射回應。意思會隨情況改變，有時還會多出新的意思。在「回覆」必須比「理解」更快的時候特別好用。",
         "list": [
-          "好。 — 看起來有點生氣..",
-          "收到到到 — 如果跟對方不熟，信任度扣 100 點。",
-          "收到收到 — 「收到！」用太多次的時候備用。",
-          "收道 — 打錯字。"
+          "好。 — 看起來像在生氣。",
+          "好喔～ — 跟不熟的人用的話，信任度 -100。",
+          "好好好 — 「收到！」用太多次時，留著備用。",
+          "收道 — 手滑打錯字。"
         ],
         "hidden": [],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「今天可以做完嗎？」→「收到！」（不知道，但我會努力）"
+          "「今天之內可以嗎？」→「收到！」（其實不確定，先做再說）"
         ],
         "original": "넵!"
       }
@@ -164,7 +164,10 @@
         "meaning": "A phrase to say your schedule is fine because getting the job is the most important thing. You answer with 100% positivity, but once you start, you don't have enough time.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "I can meet the schedule",
+          "That's totally doable"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -178,7 +181,10 @@
         "meaning": "Frasa untuk mengatakan jadwalmu aman karena mendapatkan proyek adalah hal yang paling penting. Kamu menjawab dengan 100% kepositifan, tapi begitu mulai, waktumu nggak pernah cukup.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Jadwalnya bisa dikejar",
+          "Sangat bisa"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -187,30 +193,36 @@
         "original": "네 지금 시간 괜찮아요"
       },
       "th": {
-        "title": "ตอนนี้ว่างค่ะ/ครับ!",
+        "title": "ได้เลย ตอนนี้ว่างค่ะ/ครับ!",
         "category": "สำนวนคิดบวกไม่สิ้นสุด",
-        "meaning": "ประโยคที่บอกว่าตารางงานโอเค เพราะการได้งานสำคัญที่สุด ตอบด้วยความคิดบวก 100% แต่พอเริ่มทำจริง เวลากลับไม่พอ",
+        "meaning": "เพราะการรับงานไว้ก่อนสำคัญที่สุด เลยบอกไปก่อนว่าเวลาโอเค ตอนตอบคือคิดบวกสุดๆ แต่พอเริ่มทำจริง เวลากลับไม่พอ",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ทำทันตามกำหนดค่ะ/ครับ",
+          "ได้สบายมาก"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ตอนนี้ว่างค่ะ/ครับ!\" (โต้รุ่งแน่นอน)"
+          "\"ได้เลย ตอนนี้ว่างค่ะ/ครับ!\" (โต้รุ่งแน่นอน)"
         ],
         "original": "네 지금 시간 괜찮아요"
       },
       "zh-Hant": {
-        "title": "好的，我現在有空！",
+        "title": "好的，我現在時間 OK！",
         "category": "無限正能量用語",
-        "meaning": "因為接到案子最重要，所以先說時間沒問題。用 100% 的正能量回答，但真的開始做之後，時間永遠不夠。",
+        "meaning": "因為先把案子接下來最重要，所以先說時間沒問題。回答的時候正能量滿滿，真的開始做之後，才發現時間根本不夠。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "時程可以配合",
+          "完全沒問題"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「好的，我現在有空！」（保證熬夜）"
+          "「好的，我現在時間 OK！」（確定要熬夜了）"
         ],
         "original": "네 지금 시간 괜찮아요"
       }
@@ -247,7 +259,9 @@
           "\"Please cut me some slack.\"",
           "\"Please just say yes.\""
         ],
-        "synonyms": [],
+        "synonyms": [
+          "Would that be possible?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -265,7 +279,9 @@
           "\"Tolong kasih aku kelonggaran.\"",
           "\"Tolong bilang aja iya.\""
         ],
-        "synonyms": [],
+        "synonyms": [
+          "Kira-kira bisa nggak?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -274,38 +290,42 @@
         "original": "괜찮으실까요?"
       },
       "th": {
-        "title": "แบบนี้จะโอเคไหมคะ/ครับ?",
-        "category": "สำนวนขอคำยืนยันอย่างสิ้นหวัง",
-        "meaning": "การขอความเห็นชอบจากอีกฝ่ายตอนเสนอตารางงานหรือไอเดียของตัวเอง ให้ตัวเลือกเขาก็จริง แต่ในใจรู้อยู่แล้วว่าอยากได้คำตอบแบบไหน",
+        "title": "แบบนี้จะสะดวกไหมคะ/ครับ?",
+        "category": "สำนวนขอคำยืนยันแบบลุ้นสุดใจ",
+        "meaning": "คำที่ใช้ขอความเห็นชอบตอนเสนอตารางงานหรือไอเดียของตัวเอง ดูเหมือนยื่นทางเลือกให้อีกฝ่าย แต่ในใจมีคำตอบที่อยากได้อยู่แล้ว",
         "list": [],
         "hidden": [
-          "\"เราโอเค แล้วคุณโอเคไหม?\"",
-          "\"ขอผ่อนผันหน่อยนะ\"",
-          "\"ตอบว่าได้เถอะ\""
+          "เราโอเคนะ แล้วคุณโอเคไหม?",
+          "ช่วยเห็นใจสถานการณ์ของเราหน่อยนะ",
+          "ได้โปรดตอบว่าโอเคเถอะ"
         ],
-        "synonyms": [],
+        "synonyms": [
+          "พอจะได้ไหมคะ/ครับ?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ตอนนี้กำลังทำอีกโปรเจกต์อยู่ ขอเริ่มหลังจากงานนั้นเสร็จจะโอเคไหมคะ/ครับ?\" (ตอบว่าได้เถอะ)"
+          "\"ตอนนี้มีโปรเจกต์อื่นที่ทำอยู่ ขอเริ่มหลังจากงานนั้นเสร็จ จะสะดวกไหมคะ/ครับ?\" (ได้โปรดตอบว่าได้)"
         ],
         "original": "괜찮으실까요?"
       },
       "zh-Hant": {
         "title": "這樣可以嗎？",
         "category": "卑微確認用語",
-        "meaning": "提出自己的時程或想法時，徵求對方同意。表面上給對方選擇，其實心裡早就知道自己想要的答案。",
+        "meaning": "提出自己的時程或提案時，徵求對方同意的一句話。表面上把選擇權交給對方，心裡其實早就有想要的答案。",
         "list": [],
         "hidden": [
-          "「我可以，你可以嗎？」",
-          "「請通融一下。」",
-          "「拜託說好。」"
+          "我是可以啦，你也可以嗎？",
+          "請體諒一下我的狀況。",
+          "拜託說可以。"
         ],
-        "synonyms": [],
+        "synonyms": [
+          "方便嗎？"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「我現在正在做另一個案子，等那邊結束後再開始，這樣可以嗎？」（拜託說好）"
+          "「我手上還有一個進行中的案子，等那邊結束後再開始，這樣可以嗎？」（拜託說好）"
         ],
         "original": "괜찮으실까요?"
       }
@@ -335,7 +355,10 @@
         "meaning": "A phrase clients use to make the work seem small and easy. It sounds simple, but once you start, it takes a lot of effort. It is a sign that your definition of \"simple\" might be different from theirs.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "It'll only take you a moment",
+          "Could you just take a quick look?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -349,7 +372,10 @@
         "meaning": "Frasa yang digunakan klien untuk membuat pekerjaan terlihat kecil dan mudah. Kedengarannya simpel, tapi begitu dikerjakan, butuh banyak tenaga. Ini pertanda bahwa definisimu tentang \"simpel\" mungkin berbeda dengan mereka.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Pasti cepat kok",
+          "Tolong lihat sebentar aja"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -359,29 +385,35 @@
       },
       "th": {
         "title": "งานง่ายๆ เองค่ะ/ครับ",
-        "category": "ภาษาลูกค้า / สำนวนประเมินงานต่ำเกินจริง",
-        "meaning": "ประโยคที่ลูกค้าใช้ทำให้งานดูเล็กและง่าย ฟังดูง่าย แต่พอเริ่มทำจริงกลับใช้แรงเยอะมาก เป็นสัญญาณว่าคำว่า \"ง่าย\" ของเรากับของเขาอาจไม่เหมือนกัน",
+        "category": "ภาษาลูกค้า / สำนวนประเมินต่ำ",
+        "meaning": "คำที่ทำให้ความยากและปริมาณงานฟังดูเล็กน้อย ฟังดูง่าย แต่พอเริ่มทำจริงกลับใช้แรงเยอะกว่าที่คิด เป็นสัญญาณว่า \"ง่าย\" ของแต่ละฝ่ายอาจไม่เท่ากัน",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "แป๊บเดียวก็เสร็จ",
+          "ช่วยดูให้หน่อยแป๊บนึง"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"งานง่ายๆ เองค่ะ/ครับ\" (ไม่ง่าย)"
+          "\"งานง่ายๆ เองค่ะ/ครับ\" (ไม่ง่ายเลย)"
         ],
         "original": "간단한 작업이에요"
       },
       "zh-Hant": {
         "title": "很簡單的工作啦",
-        "category": "客戶語言 / 低估用語",
-        "meaning": "客戶用來讓工作聽起來又小又簡單的一句話。聽起來很簡單，但真的開始做就會花很多力氣。這是一個訊號：你對「簡單」的定義，可能跟他們的不一樣。",
+        "category": "客戶用語 / 低估型用語",
+        "meaning": "讓工作的難度和份量聽起來很小的一句話。聽起來很簡單，真的開始做才發現很花工夫。這是一個訊號：雙方對「簡單」的標準可能不一樣。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "你應該很快就能做完",
+          "幫我看一下就好"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「很簡單的工作啦。」（一點也不簡單）"
+          "「很簡單的工作啦。」（一點都不簡單）"
         ],
         "original": "간단한 작업이에요"
       }
@@ -412,10 +444,13 @@
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "~"
+        ],
         "caution": "If you use it all the time and then suddenly stop, you look angry.",
         "examples": [
-          "\"Hello! I look forward to working with you!\" (Looks like you are working hard)"
+          "\"Hello! I look forward to working with you!\" (Looks like you are working hard)",
+          "\"Hello. I look forward to working with you.\" (Stiff, looks a little angry)"
         ],
         "original": "!"
       },
@@ -426,38 +461,47 @@
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "~"
+        ],
         "caution": "Kalau kamu selalu memakainya lalu tiba-tiba berhenti, kamu kelihatan marah.",
         "examples": [
-          "\"Halo! Saya tak sabar bekerja sama dengan Anda!\" (Kelihatan seperti kamu bekerja keras)"
+          "\"Halo! Saya tak sabar bekerja sama dengan Anda!\" (Kelihatan seperti kamu bekerja keras)",
+          "\"Halo. Saya tak sabar bekerja sama dengan Anda.\" (Kaku, kelihatan agak marah)"
         ],
         "original": "!"
       },
       "th": {
         "title": "!",
         "category": "เครื่องหมายใส่น้ำเสียง",
-        "meaning": "เครื่องหมายที่ใช้เติมอารมณ์ในแชต ใช้ตอนที่จุด (.) ธรรมดาดูเย็นชาเกินไป ช่วยเน้นคำและทำให้ดูเหมือนตั้งใจฟังสุดๆ แต่ถ้าใช้เยอะเกินไปอาจดูกดดันได้",
+        "meaning": "เครื่องหมายที่ใส่น้ำเสียงลงในแชต ใช้ตอนที่จบด้วยจุดเฉยๆ แล้วดูแข็งเกินไป นอกจากเน้นคำแล้ว ยังทำให้ดูเหมือนตั้งใจฟังอยู่ แต่ถ้าใช้มากไปอาจดูกดดัน",
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
-        "caution": "ถ้าใช้ตลอดแล้วจู่ๆ หยุดใช้ จะดูเหมือนโกรธอยู่",
+        "symbols": [
+          "~"
+        ],
+        "caution": "ถ้าใช้บ่อยเกินไป วันไหนไม่ใส่จะดูเหมือนโกรธ",
         "examples": [
-          "\"สวัสดีค่ะ/ครับ! ฝากเนื้อฝากตัวด้วยนะคะ/ครับ!\" (ดูตั้งใจทำงานมาก)"
+          "\"สวัสดีค่ะ! ฝากด้วยนะคะ!\" (ดูกระตือรือร้น)",
+          "\"สวัสดีค่ะ ฝากด้วยนะคะ\" (ดูแข็ง เหมือนโกรธนิดๆ)"
         ],
         "original": "!"
       },
       "zh-Hant": {
         "title": "！",
         "category": "語氣符號",
-        "meaning": "在聊天中加入情緒的符號。用在只打句號（。）看起來太冷淡的時候。可以表示強調，也讓人覺得你很認真在聽。但用太多會讓人有壓力。",
+        "meaning": "在聊天中加入語氣的符號。只用句號看起來太冷淡時使用。除了強調，也能讓人覺得你很認真在聽。但用太多會讓人有壓力。",
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
-        "caution": "平常一直用，突然不用的話，看起來會像在生氣。",
+        "symbols": [
+          "～"
+        ],
+        "caution": "平常用太多次，哪天沒用就會看起來像在生氣。",
         "examples": [
-          "「您好！很期待與您合作！」（看起來很認真）"
+          "「您好！請多多指教！」（看起來很有幹勁）",
+          "「您好。請多多指教。」（很生硬，有點像在生氣）"
         ],
         "original": "!"
       }
@@ -487,7 +531,9 @@
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "!, hehe"
+        ],
         "caution": "If you use it too much, it sounds like you are singing.",
         "examples": [
           "\"Hello~ I look forward to working with you!\" (Soft and polite)"
@@ -501,7 +547,9 @@
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "!, hehe"
+        ],
         "caution": "Kalau dipakai berlebihan, kamu kedengaran kayak lagi nyanyi.",
         "examples": [
           "\"Halo~ Saya tak sabar bekerja sama dengan Anda!\" (Lembut dan sopan)"
@@ -511,28 +559,32 @@
       "th": {
         "title": "~",
         "category": "เครื่องหมายกันกระแทก",
-        "meaning": "มักใช้คู่กับเครื่องหมายตกใจ (!) ช่วยให้คำพูดนุ่มนวลและลื่นไหลขึ้น ช็อกมากตอนได้ยินว่าการใช้ \"~\" ทำให้ดูแก่",
+        "meaning": "เครื่องหมายที่มักใช้คู่กับเครื่องหมายตกใจ เป็นตัวกันกระแทกที่ทำให้คำพูดนุ่มนวลขึ้น เคยมีคนบอกว่าใช้ ~ แล้วดูแก่ เราช็อกมาก",
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
-        "caution": "ถ้าใช้เยอะเกินไป จะฟังดูเหมือนกำลังร้องเพลง",
+        "symbols": [
+          "!, 555"
+        ],
+        "caution": "ถ้าใช้เยอะไป จะรู้สึกเหมือนกำลังร้องเพลง",
         "examples": [
-          "\"สวัสดีค่ะ/ครับ~ ฝากเนื้อฝากตัวด้วยนะคะ/ครับ!\" (นุ่มนวลและสุภาพ)"
+          "\"สวัสดีค่ะ~ ฝากด้วยนะคะ!\" (ผสม ! กับ ~ ดูนุ่มนวล)"
         ],
         "original": "~"
       },
       "zh-Hant": {
         "title": "～",
         "category": "緩衝符號",
-        "meaning": "常和驚嘆號（！）一起使用。讓說話變得更柔和、更順。聽到有人說用「～」會顯老，我大受打擊。",
+        "meaning": "常和驚嘆號一起用的符號，是讓說話變得柔和的緩衝材。聽到有人說用波浪號很「老人」，我大受打擊。",
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
-        "caution": "用太多的話，聽起來會像在唱歌。",
+        "symbols": [
+          "！、嘿嘿"
+        ],
+        "caution": "用太多的話，會有在唱歌的感覺。",
         "examples": [
-          "「您好～很期待與您合作！」（柔和又有禮貌）"
+          "「您好～請多多指教！」（混用！和～，看起來很溫和）"
         ],
         "original": "~"
       }
@@ -561,7 +613,9 @@
         "meaning": "A laugh used to get past awkward moments smoothly, or to make your tone sweeter. Even a cold sentence looks softer if you add \"hehe\" at the end. You don't only use it when something is actually funny.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "~"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -575,7 +629,9 @@
         "meaning": "Tawa yang digunakan untuk melewati momen canggung dengan mulus, atau untuk membuat nadamu lebih manis. Bahkan kalimat dingin pun terlihat lebih lembut kalau ditambah \"hehe\" di akhir. Kamu tidak cuma memakainya saat ada sesuatu yang benar-benar lucu.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "~"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -584,30 +640,34 @@
         "original": "ㅎㅎ"
       },
       "th": {
-        "title": "อิอิ",
-        "category": "เครื่องหมายลดความแข็ง",
-        "meaning": "เสียงหัวเราะที่ใช้ผ่านช่วงเวลาอึดอัดไปอย่างนุ่มนวล หรือทำให้น้ำเสียงดูหวานขึ้น ประโยคที่ดูเย็นชาก็ดูนุ่มลงถ้าเติม \"อิอิ\" ไว้ท้าย ไม่ได้ใช้เฉพาะตอนที่มีอะไรตลกจริงๆ",
+        "title": "555",
+        "category": "เครื่องหมายกลบเกลื่อน",
+        "meaning": "เสียงหัวเราะที่ใช้ผ่านช่วงเวลาอึดอัดไปแบบนุ่มๆ หรือทำให้น้ำเสียงดูใจดีขึ้น ประโยคที่ดูแข็ง ถ้าเติม \"555\" ท้ายประโยคก็จะดูสบายๆ ขึ้น ไม่จำเป็นต้องขำจริงถึงจะใช้",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "~"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"อ๊ะ สงสัยจะพลาดตรงนั้นไป อิอิ\" (จริงๆ เหงื่อตกอยู่)"
+          "\"อ๋อ ตรงนั้นเราพลาดไปเองค่ะ 555\" (จริงๆ เหงื่อตก)"
         ],
         "original": "ㅎㅎ"
       },
       "zh-Hant": {
         "title": "嘿嘿",
         "category": "圓場符號",
-        "meaning": "用來帶過尷尬時刻，或讓語氣變甜一點的笑聲。冷冰冰的句子，句尾加個「嘿嘿」也會變柔和。不是只有真的好笑的時候才用。",
+        "meaning": "想帶過尷尬的時刻，或想讓語氣更親切時用的笑聲。看起來很生硬的句子，句尾加個「嘿嘿」就會輕鬆一點。不一定是因為好笑才用的。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "～"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「啊，那個部分我好像漏掉了嘿嘿」（其實在冒冷汗）"
+          "「啊，那個部分是我漏掉了嘿嘿」（其實在冒冷汗）"
         ],
         "original": "ㅎㅎ"
       }
@@ -637,7 +697,9 @@
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "hehe"
+        ],
         "caution": "",
         "examples": [
           "\"By any chance... how about we try doing it this way...?\" (I actually think this is the right way)"
@@ -651,7 +713,9 @@
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "hehe"
+        ],
         "caution": "",
         "examples": [
           "\"Kalau boleh tahu... bagaimana kalau kita coba cara ini...?\" (Sebenarnya aku yakin ini cara yang benar)"
@@ -660,29 +724,33 @@
       },
       "th": {
         "title": "...",
-        "category": "เครื่องหมายระมัดระวัง",
-        "meaning": "เครื่องหมายที่เติมความระมัดระวังและความลังเลระหว่างคำ ใช้ตอนที่มีเรื่องพูดยากแต่จำเป็นต้องพูด",
+        "category": "เครื่องหมายระวังตัว",
+        "meaning": "เครื่องหมายที่ใส่ความระมัดระวังและความลังเลไว้ระหว่างคำ ใช้ตอนที่มีเรื่องพูดยาก แต่อยากพูดให้ชัด",
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "555"
+        ],
         "caution": "",
         "examples": [
-          "\"ไม่ทราบว่า... ถ้าลองทำแบบนี้ดูล่ะ...?\" (จริงๆ คิดว่าแบบนี้แหละถูก)"
+          "\"ไม่ทราบว่า... ลองทำแบบนี้ดูไหมคะ...?\" (จริงๆ คิดว่าแบบนี้ถูกแล้ว)"
         ],
         "original": "..."
       },
       "zh-Hant": {
-        "title": "...",
+        "title": "…",
         "category": "謹慎符號",
-        "meaning": "在字與字之間加入小心和猶豫的符號。用在有難以開口、但又非說不可的事情時。",
+        "meaning": "在話與話之間放進小心和猶豫的符號。有些話很難開口，但又想說清楚的時候使用。",
         "list": [],
         "hidden": [],
         "synonyms": [],
-        "symbols": [],
+        "symbols": [
+          "嘿嘿"
+        ],
         "caution": "",
         "examples": [
-          "「請問...要不要試試看這樣做呢...？」（其實我覺得這樣才是對的）"
+          "「請問…要不要試試看用這種方式進行呢…？」（其實我覺得這樣才對）"
         ],
         "original": "..."
       }
@@ -711,7 +779,9 @@
         "meaning": "A word you put at the front when you don't know how to start a sentence. If it feels too heavy to just ask a question or a favor, this makes it sound more careful. You say \"by any chance,\" but you already know exactly what you want to say.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Just in case / I'm reaching out because"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -725,39 +795,45 @@
         "meaning": "Kata yang kamu taruh di depan saat kamu tidak tahu cara memulai kalimat. Kalau terasa terlalu berat untuk langsung bertanya atau minta tolong, ini membuatnya terdengar lebih hati-hati. Kamu bilang \"kalau boleh tahu\", tapi kamu sudah tahu persis apa yang mau diomongin.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Kalau boleh / Begini, mau tanya"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"Kalau boleh tahu... kapan saya bisa dapat revisinya?\" (Aku udah nunggu seminggu nih)"
+          "\"Kalau boleh tahu... kapan saya bisa dapat feedback-nya?\" (Aku udah nunggu seminggu nih)"
         ],
         "original": "혹시"
       },
       "th": {
-        "title": "ไม่ทราบว่า...",
-        "category": "คำเปิดบทสนทนา",
-        "meaning": "คำที่ใส่ไว้หน้าประโยคตอนไม่รู้จะเริ่มยังไง ถ้าการถามหรือขอร้องตรงๆ ดูหนักเกินไป คำนี้ช่วยให้ฟังดูระมัดระวังขึ้น พูดว่า \"ไม่ทราบว่า\" แต่จริงๆ รู้อยู่แล้วว่าจะพูดอะไร",
+        "title": "ไม่ทราบว่า",
+        "category": "คำเปิดประโยค",
+        "meaning": "คำที่ใส่ไว้หน้าประโยคตอนลังเลว่าจะเริ่มพูดยังไง ถ้าขอร้องหรือถามตรงๆ แล้วรู้สึกกดดัน การใส่คำนี้จะฟังดูสุภาพขึ้น เริ่มด้วย \"ไม่ทราบว่า\" แต่สิ่งที่จะพูดต่อนั้นคิดไว้แล้ว",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ขอสอบถามหน่อยค่ะ / ขอรบกวนนิดนึงค่ะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ไม่ทราบว่า... จะได้ฟีดแบ็กเมื่อไหร่คะ/ครับ?\" (รอมาหนึ่งอาทิตย์แล้ว)"
+          "\"ไม่ทราบว่า... ฟีดแบ็กงานนี้จะได้ประมาณเมื่อไหร่คะ?\" (รอมาอาทิตย์นึงแล้ว)"
         ],
         "original": "혹시"
       },
       "zh-Hant": {
-        "title": "請問...",
+        "title": "請問",
         "category": "開場用語",
-        "meaning": "不知道句子怎麼開頭時，放在最前面的詞。直接問問題或拜託別人感覺太沉重時，加上它聽起來會更小心。嘴上說「請問」，其實早就很清楚自己要說什麼。",
+        "meaning": "不知道該怎麼開口時，放在句子前面的詞。直接提出請求或問題覺得有壓力時，加上它聽起來比較客氣。用「請問」開頭，但後面要說的話其實早就想好了。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "想請問一下 / 不好意思打擾一下"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「請問...什麼時候會收到回饋呢？」（已經等了一個禮拜）"
+          "「請問…這個的回饋大概什麼時候會好呢？」（已經等了一個禮拜）"
         ],
         "original": "혹시"
       }
@@ -786,7 +862,9 @@
         "meaning": "A shield you put up before someone judges your work. You act like you don't expect much, but you actually care a lot about their reaction.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Kind of a vague vibe? / It's still rough, but / Just look at the feel"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -800,7 +878,9 @@
         "meaning": "Tameng yang kamu pasang sebelum seseorang menilai karyamu. Kamu bersikap seolah tidak berharap banyak, tapi sebenarnya kamu sangat peduli dengan reaksi mereka.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Kurang lebih kayak gini? / Masih kasar sih / Lihat feel-nya aja dulu"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -809,30 +889,34 @@
         "original": "일단 던지는 건데"
       },
       "th": {
-        "title": "แค่โยนไอเดียไว้ก่อนนะ...",
-        "category": "สำนวนตั้งการ์ด",
-        "meaning": "โล่ที่ยกขึ้นก่อนมีคนตัดสินงานของเรา ทำเป็นไม่ได้คาดหวังอะไรมาก แต่จริงๆ แคร์ปฏิกิริยาของเขามาก",
+        "title": "ขอโยนไอเดียไว้ก่อนนะ",
+        "category": "สำนวนป้องกันตัว",
+        "meaning": "คำที่ใช้กางโล่ไว้ก่อนถูกประเมิน ทำเป็นว่า \"ไม่ต้องคาดหวังนะ\" แต่จริงๆ แคร์ปฏิกิริยาของอีกฝ่ายมาก",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ประมาณนี้มั้ง? / ยังหยาบๆ อยู่นะ / ดูแค่ฟีลก่อนนะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"แค่โยนไอเดียไว้ก่อนนะ...\" (คิดมาเยอะมาก แต่ทำเป็นว่าเพิ่งนึกออก)"
+          "\"ขอโยนไอเดียไว้ก่อนนะคะ~\" (คิดมาแล้ว แต่ทำเหมือนเพิ่งนึกออก)"
         ],
         "original": "일단 던지는 건데"
       },
       "zh-Hant": {
-        "title": "我先隨便丟一下喔...",
-        "category": "防禦用語",
-        "meaning": "在別人評價你的作品之前先舉起的盾牌。裝作沒有很期待，其實非常在意對方的反應。",
+        "title": "我先隨便丟一個想法喔",
+        "category": "防禦型用語",
+        "meaning": "在被評價之前先架起防護罩的話。假裝「不用太期待」，其實非常在意對方的反應。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "大概是這種感覺？ / 雖然還很粗略 / 先看個感覺就好"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「我先隨便丟一下喔...」（其實想了很久，卻裝作是突然想到的）"
+          "「我先隨便丟一個想法喔～」（其實早就想好了，卻裝作突然想到）"
         ],
         "original": "일단 던지는 건데"
       }
@@ -861,7 +945,9 @@
         "meaning": "You have a feeling in your head, but you haven't organized it into words yet. If the client uses this word, it is a sign that revisions are coming.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Somehow / Somewhere"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -875,7 +961,9 @@
         "meaning": "Kamu punya firasat/ide di kepala, tapi belum menyusunnya jadi kata-kata. Kalau klien pakai kata ini, itu pertanda revisi akan datang.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Entah kenapa / Ada yang"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -886,28 +974,32 @@
       "th": {
         "title": "แบบว่า...",
         "category": "สำนวนยังไม่ชัดเจน",
-        "meaning": "ในหัวมีความรู้สึกบางอย่าง แต่ยังเรียบเรียงเป็นคำพูดไม่ได้ ถ้าลูกค้าใช้คำนี้ เป็นสัญญาณว่างานแก้กำลังมา",
+        "meaning": "สภาพที่ในหัวมีความรู้สึกอยู่ แต่ยังเรียบเรียงเป็นคำพูดไม่ได้ ถ้าลูกค้าพูดคำนี้ แปลว่าการแก้งานกำลังจะเริ่ม",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ไม่รู้สิ / ตรงไหนสักที่"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"แบบว่า... มันน่าจะเพิ่มอะไรอีกนิดดีไหม??\""
+          "\"แบบว่า... เพิ่มอะไรอีกนิดน่าจะดีขึ้นไหมคะ??\""
         ],
         "original": "뭔가"
       },
       "zh-Hant": {
-        "title": "就是...",
+        "title": "就是…",
         "category": "未確定用語",
-        "meaning": "腦中有某種感覺，但還沒整理成語言。如果客戶用了這個詞，就是要改稿的訊號。",
+        "meaning": "腦中有感覺，但還沒整理成語言的狀態。如果是客戶說出這個詞，修改很可能就要開始了。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "總覺得 / 好像哪裡"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「你不覺得它就是...還少了點什麼嗎？？」"
+          "「就是…感覺再加點什麼會比較好吧？？」"
         ],
         "original": "뭔가"
       }
@@ -936,7 +1028,9 @@
         "meaning": "A cushion word used when it's hard to make a firm decision. Even if there are a lot of things to fix, putting \"a little bit\" in front makes it sound like a small favor. It makes the words feel lighter, but it doesn't make the actual work lighter.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Slightly / A bit"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -950,7 +1044,9 @@
         "meaning": "Kata bantalan yang digunakan saat sulit membuat keputusan tegas. Meskipun ada banyak hal yang harus diperbaiki, menaruh kata \"sedikit\" di depan membuatnya terdengar seperti permintaan kecil. Bikin kata-katanya terasa lebih ringan, tapi nggak bikin kerjaan aslinya jadi ringan.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Dikit / Sedikit"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -959,30 +1055,34 @@
         "original": "약간"
       },
       "th": {
-        "title": "นิดนึง",
+        "title": "นิดหน่อย",
         "category": "หน่วยกันกระแทก",
-        "meaning": "คำรองรับแรงกระแทกที่ใช้ตอนตัดสินใจเด็ดขาดได้ยาก ต่อให้ต้องแก้เยอะแค่ไหน ใส่คำว่า \"นิดนึง\" ไว้ข้างหน้าก็ฟังเหมือนขอร้องเรื่องเล็กๆ ทำให้คำพูดดูเบาลง แต่ไม่ได้ทำให้งานจริงเบาลงเลย",
+        "meaning": "คำกันกระแทกที่วางไว้ข้างหน้าตอนไม่กล้าตัดสินใจเด็ดขาด ต่อให้ต้องแก้เยอะ แค่ใส่ \"นิดหน่อย\" ไว้ข้างหน้าก็ฟังเหมือนขอเล็กๆ น้อยๆ ทำให้คำพูดเบาลง แต่ไม่ได้ทำให้งานจริงเบาลงด้วย",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "นิดนึง / เล็กน้อย"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"น่าจะแค่ต้องเปลี่ยนนิดนึง\" (ต้องทำใหม่ทั้งหมด)"
+          "\"น่าจะแก้นิดหน่อยก็พอค่ะ\" (สุดท้ายทำใหม่หมด)"
         ],
         "original": "약간"
       },
       "zh-Hant": {
-        "title": "一點點",
+        "title": "稍微",
         "category": "緩衝單位",
-        "meaning": "很難果斷決定時使用的緩衝詞。就算要改的地方很多，前面加個「一點點」，聽起來就像只是小小的請求。讓話聽起來比較輕，但實際的工作量並不會變輕。",
+        "meaning": "不好意思直接下決定時，先墊在前面的緩衝詞。就算要改的地方很多，前面加個「稍微」，聽起來就像小小的請求。它能讓話聽起來輕一點，但實際的工作量不會跟著變少。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "一點點 / 小小"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「我覺得只要改一點點就好。」（要全部重做）"
+          "「應該只要稍微改一下就好。」（結果全部重做）"
         ],
         "original": "약간"
       }
@@ -1011,7 +1111,9 @@
         "meaning": "A careful way to recommend your choice when someone asks for your opinion. \"I have this opinion, and I am going to push for the design I like, but I respect your choice.\"",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Personally / In my opinion"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1025,7 +1127,9 @@
         "meaning": "Cara hati-hati untuk merekomendasikan pilihanmu saat seseorang meminta pendapat. \"Aku punya pendapat ini, dan aku akan mendorong desain yang kusuka, tapi aku menghargai pilihanmu.\"",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Secara pribadi / Menurut saya"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1034,30 +1138,34 @@
         "original": "제가 봤을 때는"
       },
       "th": {
-        "title": "ในมุมของเรานะ...",
+        "title": "ส่วนตัวมองว่า",
         "category": "สำนวนแนะนำแบบเนียนๆ",
-        "meaning": "วิธีแนะนำตัวเลือกของตัวเองอย่างระมัดระวังเวลามีคนถามความเห็น \"เรามีความเห็นแบบนี้ และจะดันดีไซน์ที่ชอบ แต่ก็เคารพการตัดสินใจของคุณนะ\"",
+        "meaning": "คำที่ใช้แนะนำตัวเลือกของตัวเองอย่างระมัดระวังตอนถูกถามความเห็น ประมาณว่า \"เรามีความเห็นแบบนี้ และจะดันแบบที่เราชอบ แต่ก็เคารพการตัดสินใจของคุณนะ\"",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "โดยส่วนตัว / ความคิดของเราคือ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ในมุมของเรานะ ดีไซน์นี้ดูดีกว่านิดนึง~\" (ในใจเลือกอันนี้เป็นอันดับ 1 ไปแล้ว)"
+          "\"ส่วนตัวมองว่าแบบนี้ดูดีกว่านิดนึงค่ะ~\" (ในใจเลือกเป็นอันดับหนึ่งไปแล้ว)"
         ],
         "original": "제가 봤을 때는"
       },
       "zh-Hant": {
-        "title": "我自己看的話...",
+        "title": "我個人看的話",
         "category": "委婉推薦用語",
-        "meaning": "被問到意見時，小心推薦自己選擇的說法。「我有這個意見，也會推我喜歡的設計，但我尊重你的選擇。」",
+        "meaning": "被問到意見時，小心推薦自己選擇的說法。意思是：「我有自己的看法，其實也會推我心中的那一版，但我尊重你的選擇。」",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "我個人覺得 / 我的想法是"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「我自己看的話，這個設計好像好一點～」（心裡早就選它當第一名了）"
+          "「我個人看的話，這一版好像好一點～」（心中早就排第一了）"
         ],
         "original": "제가 봤을 때는"
       }
@@ -1094,7 +1202,9 @@
           "I have a different idea, but I accept this for now. I will try to persuade you with two designs later.",
           "I am going to fix this really fast so I can get the next feedback."
         ],
-        "synonyms": [],
+        "synonyms": [
+          "Noted / I'll apply that"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1112,7 +1222,9 @@
           "Aku punya ide berbeda, tapi aku terima ini dulu. Aku akan coba meyakinkanmu pakai dua desain nanti.",
           "Aku bakal benerin ini cepet banget biar bisa dapet feedback selanjutnya."
         ],
-        "synonyms": [],
+        "synonyms": [
+          "Sudah saya cek / Akan saya terapkan"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1121,34 +1233,38 @@
         "original": "알겠습니다"
       },
       "th": {
-        "title": "เข้าใจแล้วค่ะ/ครับ",
-        "category": "คำยอมรับหลายความหมาย",
-        "meaning": "ประโยคที่บอกว่าเข้าใจและยอมรับคำขอของอีกฝ่าย คำตอบเหมือนกัน แต่ระดับความเห็นด้วยและสิ่งที่จะทำต่อไปอาจไม่เหมือนกัน",
+        "title": "รับทราบค่ะ/ครับ",
+        "category": "คำตอบรับหลายความหมาย",
+        "meaning": "คำที่บอกว่าเข้าใจและยอมรับคำพูดหรือคำขอของอีกฝ่ายแล้ว ต่อให้ตอบเหมือนกัน ระดับความเห็นด้วยและสิ่งที่จะทำต่อไปก็อาจไม่เหมือนกัน",
         "list": [],
         "hidden": [
-          "เข้าใจและเห็นด้วยกับความเห็นของคุณทุกอย่าง",
-          "มีไอเดียอื่นอยู่ แต่ตอนนี้ยอมรับไปก่อน เดี๋ยวจะโน้มน้าวด้วยดีไซน์สองแบบทีหลัง",
-          "จะรีบแก้ให้ไวที่สุด จะได้ฟีดแบ็กรอบถัดไป"
+          "เข้าใจจริงๆ และเห็นด้วยกับความเห็นนี้",
+          "มีความคิดอื่นอยู่ แต่รับไว้ก่อน แล้วจะทำมาสองแบบเพื่อโน้มน้าวอีกที",
+          "จะแก้ให้เร็วที่สุด จะได้รับฟีดแบ็กรอบต่อไป"
         ],
-        "synonyms": [],
+        "synonyms": [
+          "ตรวจสอบแล้วค่ะ / จะแก้ตามนี้ค่ะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"รับทราบ! เข้าใจแล้วค่ะ/ครับ\" (เริ่มแก้ไปแล้ว)"
+          "\"ได้เลยค่ะ! รับทราบค่ะ\" (เริ่มแก้ไปแล้ว)"
         ],
         "original": "알겠습니다"
       },
       "zh-Hant": {
-        "title": "了解",
+        "title": "好的，了解",
         "category": "多重意義的接受用語",
-        "meaning": "表示理解並接受對方要求的一句話。回答一樣，但同意的程度和接下來的行動可能不一樣。",
+        "meaning": "表示已經理解、接受對方的話或要求。就算回答一樣，同意的程度和接下來的行動也可能不同。",
         "list": [],
         "hidden": [
-          "我完全理解，也同意您的意見。",
-          "我有不同的想法，但先接受。之後再用兩個設計方案說服你。",
-          "我會用最快的速度改好，才能拿到下一輪回饋。"
+          "真的理解了，也同意你的意見。",
+          "我有不同的想法，但先接受。之後再用兩個版本說服你。",
+          "想趕快改完，拿到下一輪回饋。"
         ],
-        "synonyms": [],
+        "synonyms": [
+          "確認了 / 我會修改進去"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1181,7 +1297,9 @@
         "meaning": "It sounds like a final decision, but it leaves room to change. A skill used to just make a decision because it is too hard to think anymore.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Let's go this direction first / I'll proceed with this / I'll pick this for now"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1195,7 +1313,9 @@
         "meaning": "Kedengarannya seperti keputusan final, tapi menyisakan ruang untuk berubah. Skill yang dipakai buat sekadar ambil keputusan karena udah terlalu capek mikir.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Arah ini dulu / Kita jalan pakai ini dulu / Pilih ini dulu"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1204,30 +1324,34 @@
         "original": "일단 이걸로 갈게요"
       },
       "th": {
-        "title": "เอาอันนี้ไปก่อนแล้วกัน",
-        "category": "สำนวนยืนยันชั่วคราว",
-        "meaning": "ฟังดูเหมือนตัดสินใจขั้นสุดท้าย แต่ยังเว้นที่ไว้ให้เปลี่ยน เป็นสกิลที่ใช้ตัดสินใจไปก่อนเพราะคิดต่อไม่ไหวแล้ว",
+        "title": "เอาอันนี้ไปก่อนนะ",
+        "category": "สำนวนสรุปชั่วคราว",
+        "meaning": "ฟังเหมือนตัดสินใจเด็ดขาดแล้ว แต่ยังเหลือช่องให้เปลี่ยนได้ เป็นเทคนิคตัดสินใจไว้ก่อน เพราะคิดต่อไม่ไหวแล้ว",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ไปทางนี้ก่อน / ลองใช้แบบนี้ไปก่อน / ขอเลือกอันนี้ก่อน"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"เอาอันนี้ไปก่อนแล้วกัน!\" (พรุ่งนี้เปลี่ยนอีก)"
+          "\"เอาอันนี้ไปก่อนนะคะ!\" (พรุ่งนี้เปลี่ยนอีก)"
         ],
         "original": "일단 이걸로 갈게요"
       },
       "zh-Hant": {
         "title": "先用這個吧",
-        "category": "暫時確認用語",
-        "meaning": "聽起來像是最終決定，但其實還留有改變的空間。因為已經想不動了，先做個決定的技能。",
+        "category": "暫時定案用語",
+        "meaning": "聽起來像定案，但其實還留有改變的空間。因為已經想不動了，先做個決定的技巧。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "先往這個方向 / 先用這版進行看看 / 先選這個"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「先用這個吧！」（明天又會改）"
+          "「先用這個吧！」（明天又改了）"
         ],
         "original": "일단 이걸로 갈게요"
       }
@@ -1256,7 +1380,9 @@
         "meaning": "When the client just calls your name and says nothing else. You get tense because you don't know what they will say next. The longer they take to type the next message, the bigger your fear grows.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Are you available for a call right now? / Designer, one moment"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1270,7 +1396,9 @@
         "meaning": "Saat klien cuma memanggil namamu tanpa ngomong apa-apa lagi. Kamu jadi tegang karena nggak tahu apa yang bakal mereka omongin selanjutnya. Semakin lama mereka mengetik pesan berikutnya, semakin besar rasa takutmu.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Bisa telepon sekarang? / Mas/Mbak desainer, sebentar"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1279,30 +1407,34 @@
         "original": "OO님."
       },
       "th": {
-        "title": "คุณ[ชื่อ]",
-        "category": "ภาษาลูกค้า / คำเรียกตัว / คำแห่งความกลัว",
-        "meaning": "ตอนที่ลูกค้าเรียกชื่อเราเฉยๆ แล้วไม่พูดอะไรต่อ เกร็งไปหมดเพราะไม่รู้ว่าเขาจะพูดอะไรต่อ ยิ่งพิมพ์ข้อความถัดไปนานเท่าไหร่ ความกลัวก็ยิ่งโตขึ้นเท่านั้น",
+        "title": "คุณ...",
+        "category": "ภาษาลูกค้า / คำเรียก / คำแห่งความกลัว",
+        "meaning": "คำที่ลูกค้าเรียกชื่อเราขึ้นมาก่อนแค่นั้น ไม่รู้ว่าข้อความถัดไปจะเป็นอะไรเลยเกร็ง ยิ่งอีกฝ่าย \"กำลังพิมพ์...\" นานเท่าไหร่ ก็ยิ่งกังวล",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ตอนนี้สะดวกคุยโทรศัพท์ไหมคะ? / คุณดีไซเนอร์ รอแป๊บนะคะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"คุณคิม\" (แล้วก็ขึ้นว่ากำลังพิมพ์อยู่ 3 นาที...)"
+          "\"คุณคิม\" (แล้วก็ \"กำลังพิมพ์...\" อยู่ 3 นาที)"
         ],
         "original": "OO님."
       },
       "zh-Hant": {
-        "title": "○○先生/小姐。",
-        "category": "客戶語言 / 召喚用語 / 恐懼用語",
-        "meaning": "客戶只叫了你的名字，然後什麼都沒說。因為不知道接下來會說什麼而緊張起來。對方打下一則訊息的時間越久，恐懼就越大。",
+        "title": "〇〇。",
+        "category": "客戶用語 / 召喚用語 / 恐懼用語",
+        "meaning": "客戶只先叫了你的名字。不知道接下來會說什麼，所以緊張起來。對方「輸入中」的時間越久，不安就越大。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "請問現在方便通話嗎？ / 設計師，等一下"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「金先生。」（然後顯示輸入中 3 分鐘...）"
+          "「金小姐。」（然後「輸入中…」持續 3 分鐘）"
         ],
         "original": "OO님."
       }
@@ -1331,7 +1463,9 @@
         "meaning": "A phrase you say while entering a state of tension, hoping nothing is wrong. You answer calmly like you can fix anything, but inside you are freaking out.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Yes, go ahead! / Yes, feel free to tell me"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1345,7 +1479,9 @@
         "meaning": "Frasa yang kamu ucapkan saat memasuki kondisi tegang, berharap tidak ada yang salah. Kamu menjawab dengan tenang seolah bisa memperbaiki apa saja, padahal di dalam hati panik.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Ya, silakan! / Ya, bilang aja"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1354,30 +1490,34 @@
         "original": "네, 무슨 일일까요?"
       },
       "th": {
-        "title": "ค่ะ/ครับ มีอะไรเหรอคะ/ครับ?",
+        "title": "ค่ะ มีอะไรหรือเปล่าคะ?",
         "category": "สำนวนเข้าสู่โหมดตึงเครียด",
-        "meaning": "ประโยคที่พูดตอนกำลังเข้าสู่ความตึงเครียด พร้อมภาวนาว่าอย่ามีอะไรผิดพลาด ตอบอย่างใจเย็นเหมือนแก้ได้ทุกอย่าง แต่ข้างในตื่นตระหนกสุดๆ",
+        "meaning": "คำที่พูดตอนเข้าสู่โหมดตึงเครียด พร้อมภาวนาว่าอย่ามีอะไรเลย ตอบใจเย็นเหมือนแก้ได้ทุกเรื่อง แต่ข้างในพังไปแล้ว",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ค่ะ ว่ามาได้เลย! / ค่ะ บอกได้เลยนะคะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"คุณคิม\" → \"ค่ะ/ครับ มีอะไรเหรอคะ/ครับ?\" (เปิดโหมดแพนิก)"
+          "\"คุณคิม\" → \"ค่ะ มีอะไรหรือเปล่าคะ?\" (ข้างในพังยับ)"
         ],
         "original": "네, 무슨 일일까요?"
       },
       "zh-Hant": {
         "title": "是，請問有什麼事嗎？",
         "category": "進入緊張狀態用語",
-        "meaning": "一邊進入緊張狀態，一邊祈禱千萬別出事時說的話。冷靜地回答，好像什麼都能解決，但內心其實已經慌成一團。",
+        "meaning": "一邊祈禱什麼事都沒有，一邊進入緊張狀態的一句話。表面上冷靜得好像什麼都能解決，內心其實已經崩潰了。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "是，請說！ / 好的，您直接說沒關係"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「金先生。」→「是，請問有什麼事嗎？」（恐慌模式啟動）"
+          "「金小姐。」→「是，請問有什麼事嗎？」（內心崩潰中）"
         ],
         "original": "네, 무슨 일일까요?"
       }
@@ -1406,7 +1546,9 @@
         "meaning": "A word that pops out before you can even think when you are surprised or panicked. Sometimes you use it because you are truly surprised, but it is also a signal that you noticed your mistake and will fix it fast.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Oops!"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1420,7 +1562,9 @@
         "meaning": "Kata yang meluncur keluar sebelum sempat berpikir saat kamu kaget atau panik. Kadang dipakai karena kamu benar-benar kaget, tapi ini juga sinyal kalau kamu menyadari kesalahanmu dan akan segera memperbaikinya.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Ups!"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1430,29 +1574,33 @@
       },
       "th": {
         "title": "เฮือก!",
-        "category": "คำตอบสนองตามสัญชาตญาณ",
-        "meaning": "คำที่หลุดออกมาก่อนจะทันได้คิดตอนตกใจหรือแพนิก บางทีก็ใช้เพราะตกใจจริงๆ แต่ก็เป็นสัญญาณว่ารู้ตัวแล้วว่าพลาด และจะรีบแก้ให้",
+        "category": "คำตอบสนองอัตโนมัติ",
+        "meaning": "คำที่หลุดออกมาก่อนจะทันคิดตอนตกใจหรือลนลาน บางทีก็ตกใจจริง แต่ก็เป็นสัญญาณว่ารับรู้แล้วว่าพลาด และกำลังเริ่มแก้ไขทันที",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "อุ๊ย!"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"เฮือก! ขอโทษจริงๆ ค่ะ/ครับ T_T\" (สกิลขอโทษไว)"
+          "\"เฮือก! ขอโทษจริงๆ ค่ะ TT\" (วิชาขอโทษไว)"
         ],
         "original": "헉!"
       },
       "zh-Hant": {
         "title": "啊！",
         "category": "反射回應用語",
-        "meaning": "驚訝或慌張時，還來不及思考就脫口而出的詞。有時是真的嚇到，但也是一個訊號：發現自己出錯了，會馬上修正。",
+        "meaning": "嚇到或慌張時，比思考更早脫口而出的話。有時是真的被嚇到，但也是被指出錯誤時，馬上回應並開始補救的訊號。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "糟了！"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「啊！真的非常抱歉 T_T」（快速道歉技能）"
+          "「啊！真的很抱歉 QQ」（光速道歉術）"
         ],
         "original": "헉!"
       }
@@ -1487,7 +1635,9 @@
           "I will figure out what happened.",
           "I will figure out whose fault it is."
         ],
-        "synonyms": [],
+        "synonyms": [
+          "I'll check and get right back to you"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1504,7 +1654,9 @@
           "Aku akan cari tahu apa yang terjadi.",
           "Aku akan cari tahu ini salah siapa."
         ],
-        "synonyms": [],
+        "synonyms": [
+          "Saya cek dan segera kabari"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1513,36 +1665,40 @@
         "original": "확인해 보겠습니다"
       },
       "th": {
-        "title": "ขอเช็กก่อนนะคะ/ครับ",
+        "title": "ขอตรวจสอบก่อนนะคะ/ครับ",
         "category": "คำป้องกันตัว / คำตามหาคนผิด",
-        "meaning": "พอมีปัญหาเกิดขึ้น ก็ตอบไปว่าจะขอดูสถานการณ์ก่อน มีแค่คนพูดเท่านั้นที่รู้ว่ากำลังเช็กอะไรอยู่จริงๆ",
+        "meaning": "คำที่ตอบเมื่อเกิดปัญหาว่าขอดูสถานการณ์ก่อน แต่จะตรวจสอบอะไร มีแค่คนพูดที่รู้",
         "list": [],
         "hidden": [
-          "จะหาว่าเกิดอะไรขึ้น",
-          "จะหาว่าใครเป็นคนผิด"
+          "จะไปหาว่าเกิดอะไรขึ้น",
+          "จะไปดูว่าใครผิด"
         ],
-        "synonyms": [],
+        "synonyms": [
+          "ตรวจสอบแล้วจะรีบติดต่อกลับค่ะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ขอเช็กก่อนนะคะ/ครับ!\" (เริ่มไล่หาต้นตอปัญหา)"
+          "\"ขอตรวจสอบก่อนนะคะ!\" (เริ่มสืบหาต้นเหตุ)"
         ],
         "original": "확인해 보겠습니다"
       },
       "zh-Hant": {
         "title": "我確認一下",
         "category": "防禦用語 / 追責用語",
-        "meaning": "出問題時，先回答會去了解狀況。實際上在確認什麼，只有說的人自己知道。",
+        "meaning": "出問題時，先回答會去了解狀況。到底要確認什麼，只有說的人自己知道。",
         "list": [],
         "hidden": [
           "我會搞清楚發生了什麼事。",
-          "我會搞清楚是誰的錯。"
+          "我會查清楚是誰的錯。"
         ],
-        "synonyms": [],
+        "synonyms": [
+          "確認後馬上回覆您"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「我確認一下！」（開始追查問題）"
+          "「我確認一下！」（開始調查問題）"
         ],
         "original": "확인해 보겠습니다"
       }
@@ -1571,7 +1727,9 @@
         "meaning": "A reaction when you can't believe what is happening or it is too ridiculous. Like the moment your design app crashes before you saved. You doubt reality before you look for a way to fix it.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Insane"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1585,7 +1743,9 @@
         "meaning": "Reaksi saat kamu tidak percaya dengan apa yang terjadi atau saat situasinya terlalu konyol. Seperti momen saat aplikasi desainmu nge-crash sebelum di-save. Kamu meragukan realita sebelum mencari cara memperbaikinya.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Gila"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1594,30 +1754,34 @@
         "original": "엥?"
       },
       "th": {
-        "title": "ห๊ะ?",
+        "title": "หา?",
         "category": "คำปฏิเสธความจริง",
-        "meaning": "ปฏิกิริยาตอนไม่อยากเชื่อว่าเกิดอะไรขึ้น หรือเรื่องมันไร้สาระเกินไป เหมือนตอนที่โปรแกรมออกแบบเด้งก่อนจะเซฟ สงสัยในความจริงก่อนจะหาทางแก้",
+        "meaning": "ปฏิกิริยาตอนที่ไม่อยากเชื่อสิ่งที่เห็น หรือมันไร้สาระเกินไป เหมือนตอนที่โปรแกรม Adobe ดับไปก่อนจะได้เซฟ ใช้ตอนที่ยังรับเรื่องที่เกิดขึ้นไม่ได้ ก่อนจะหาทางแก้ ขอสงสัยความจริงไว้ก่อน",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "บ้าไปแล้ว"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ห๊ะ? จริงดิ??\" (Adobe ปิดไปเองเฉยเลย)"
+          "\"หา? จริงดิ??\" (Adobe ปิดไปเอง)"
         ],
         "original": "엥?"
       },
       "zh-Hant": {
         "title": "蛤？",
         "category": "否認現實用語",
-        "meaning": "不敢相信發生的事，或事情太荒謬時的反應。就像還沒存檔，設計軟體就當掉的那一刻。在找解決辦法之前，先懷疑現實。",
+        "meaning": "眼前的狀況讓人不敢相信，或太荒謬時的反應。就像還沒存檔、Adobe 就突然關掉的那一刻，一時無法接受發生的事時使用。在找解決辦法之前，先懷疑現實。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "瘋了吧"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「蛤？真的假的？？」（Adobe 自己關掉了）"
+          "「蛤？真的假的？？」（Adobe 突然關閉）"
         ],
         "original": "엥?"
       }
@@ -1646,7 +1810,9 @@
         "meaning": "A sentence to calm the other person down and buy a little more time. It is a hope circuit for the person saying it, too. Not even the speaker knows how much \"almost\" really means.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "I'll send it soon / It's nearly finished / I think it'll be possible today"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1660,7 +1826,9 @@
         "meaning": "Kalimat untuk menenangkan lawan bicara dan mengulur sedikit waktu. Ini juga jadi harapan (hope circuit) bagi orang yang mengucapkannya. Bahkan si pembicara pun nggak tahu seberapa \"hampir\" sebenarnya.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Segera saya kirim / Hampir beres / Kayaknya hari ini bisa"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1670,29 +1838,33 @@
       },
       "th": {
         "title": "ใกล้เสร็จแล้วค่ะ/ครับ",
-        "category": "สำนวน / คำอันตราย",
-        "meaning": "ประโยคที่ใช้ทำให้อีกฝ่ายใจเย็นลงและซื้อเวลาเพิ่มอีกหน่อย เป็นวงจรแห่งความหวังของคนพูดเองด้วย ขนาดคนพูดยังไม่รู้เลยว่า \"ใกล้\" นี่ใกล้แค่ไหน",
+        "category": "สำนวนติดปาก / คำอันตราย",
+        "meaning": "ประโยคที่ใช้ให้อีกฝ่ายสบายใจและซื้อเวลาเพิ่มอีกนิด เป็นวงจรแห่งความหวังที่คนพูดเองก็อยากเชื่อ \"ใกล้\" นี่เหลืออีกแค่ไหน คนพูดก็ไม่รู้",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "เดี๋ยวส่งให้นะคะ / เกือบเสร็จแล้วค่ะ / น่าจะได้ภายในวันนี้ค่ะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"น่าจะได้วันนี้ค่ะ/ครับ\" (ส่งตีสี่ของอีกวัน)"
+          "\"น่าจะได้ภายในวันนี้ค่ะ\" (ส่งตอนตีสี่ของอีกวัน)"
         ],
         "original": "거의 다 됐어요"
       },
       "zh-Hant": {
         "title": "快好了",
         "category": "慣用語 / 危險用語",
-        "meaning": "用來安撫對方、再多爭取一點時間的一句話。對說的人來說，也是一條希望迴路。「快」到底有多快，連說的人自己都不知道。",
+        "meaning": "為了讓對方安心、再多爭取一點時間的一句話。也是說的人自己想相信的希望迴路。「快」到底還差多少，連本人都不知道。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "馬上傳給您 / 差不多完成了 / 今天應該可以"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「今天應該可以喔。」（隔天凌晨 4 點才寄出）"
+          "「今天之內應該可以喔。」（隔天凌晨 4 點才交）"
         ],
         "original": "거의 다 됐어요"
       }
@@ -1711,7 +1883,7 @@
         "symbols": [],
         "caution": "",
         "examples": [
-          "계약서의 이 부분 확인 부탁드려도 될까요?\" (여기 틀렸어요)"
+          "\"계약서의 이 부분 확인 부탁드려도 될까요?\" (여기 틀렸어요)"
         ],
         "roman": "Hwagin Butakdeuryeodo Doelkkayo?"
       },
@@ -1721,7 +1893,9 @@
         "meaning": "Used when you want the other person to look at a wrong or unclear part again. It is a burden to point it out directly, so you ask them to \"check\" it instead. You ask politely, but you already know exactly what part they need to look at.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Could you take a look? / Please check"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1735,7 +1909,9 @@
         "meaning": "Digunakan saat kamu ingin orang lain melihat lagi bagian yang salah atau kurang jelas. Kalau ditunjuk langsung kesannya berat, jadi kamu meminta mereka untuk \"mengeceknya\". Kamu bertanya dengan sopan, tapi kamu sudah tahu persis bagian mana yang harus mereka lihat.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Bisa tolong dilihat? / Mohon dicek"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1744,30 +1920,34 @@
         "original": "확인 부탁드려도 될까요?"
       },
       "th": {
-        "title": "รบกวนช่วยเช็กให้หน่อยได้ไหมคะ/ครับ?",
-        "category": "สำนวนชี้จุดผิดแบบอ้อมๆ",
-        "meaning": "ใช้ตอนอยากให้อีกฝ่ายดูส่วนที่ผิดหรือไม่ชัดเจนอีกครั้ง การชี้ตรงๆ มันกดดัน เลยขอให้เขา \"เช็ก\" แทน ถามอย่างสุภาพ แต่จริงๆ รู้อยู่แล้วว่าเขาต้องดูตรงไหน",
+        "title": "รบกวนช่วยตรวจสอบได้ไหมคะ/ครับ?",
+        "category": "สำนวนทักท้วงแบบอ้อมๆ",
+        "meaning": "คำที่ใช้เมื่ออยากให้อีกฝ่ายกลับไปดูส่วนที่ผิดหรือไม่ชัดเจนอีกครั้ง ทักตรงๆ แล้วรู้สึกกดดัน เลยพูดอ้อมเป็นการขอให้ \"ตรวจสอบ\" ถามอย่างสุภาพ แต่จริงๆ รู้อยู่แล้วว่าต้องดูตรงไหน",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ช่วยดูให้หน่อยได้ไหมคะ? / รบกวนเช็กด้วยค่ะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"รบกวนช่วยเช็กสัญญาตรงส่วนนี้ให้หน่อยได้ไหมคะ/ครับ?\" (ตรงนี้ผิด)"
+          "\"ตรงนี้ในสัญญา รบกวนช่วยตรวจสอบได้ไหมคะ?\" (ตรงนี้ผิดค่ะ)"
         ],
         "original": "확인 부탁드려도 될까요?"
       },
       "zh-Hant": {
         "title": "可以麻煩您確認一下嗎？",
         "category": "間接指正用語",
-        "meaning": "希望對方再看一次錯誤或不清楚的地方時使用。直接指出來很有壓力，所以改成請對方「確認」。問得很客氣，但其實早就知道對方該看哪裡。",
+        "meaning": "希望對方再看一次錯誤或不清楚的地方時使用。直接指出來有壓力，所以改成請對方「確認」。問得很客氣，但其實早就知道對方該看哪裡。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "可以幫我看一下嗎？ / 麻煩您檢查一下"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「可以麻煩您確認一下合約的這個部分嗎？」（這裡寫錯了）"
+          "「合約的這個部分，可以麻煩您確認一下嗎？」（這裡寫錯了）"
         ],
         "original": "확인 부탁드려도 될까요?"
       }
@@ -1796,7 +1976,9 @@
         "meaning": "Asking for an answer or confirmation about something you already sent. It looks like you are just helping them remember, but inside you are waiting for a fast answer. A very useful polite way to rush someone when you need a reason to contact them again.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Did you get a chance to check? / Just mentioning it once more"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1810,7 +1992,9 @@
         "meaning": "Meminta jawaban atau konfirmasi tentang sesuatu yang sudah kamu kirim. Kelihatannya kamu cuma membantu mereka ingat, padahal di dalam hati kamu menunggu balasan cepat. Cara sopan yang sangat berguna untuk mendesak seseorang saat kamu butuh alasan untuk menghubungi mereka lagi.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Apakah sudah sempat dicek? / Saya sampaikan sekali lagi"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1819,26 +2003,30 @@
         "original": "리마인드 드립니다"
       },
       "th": {
-        "title": "ขอรีไมนด์นะคะ/ครับ",
-        "category": "คำเร่งแบบสุภาพ",
-        "meaning": "การขอคำตอบหรือคำยืนยันเรื่องที่ส่งไปแล้ว ดูเหมือนแค่ช่วยเตือนความจำ แต่ข้างในรอคำตอบไวๆ อยู่ เป็นวิธีเร่งแบบสุภาพที่มีประโยชน์มากเวลาต้องการเหตุผลในการทักไปอีกรอบ",
+        "title": "ขอรีไมนด์อีกครั้งนะคะ/ครับ",
+        "category": "คำทวงอย่างสุภาพ",
+        "meaning": "คำที่หยิบเรื่องที่ส่งไปแล้วขึ้นมาอีกครั้ง เพื่อขอคำยืนยันหรือคำตอบ ดูเหมือนแค่เตือนเผื่อลืม แต่ในใจรอคำตอบไวๆ อยู่ เป็นการทวงแบบสุภาพที่ใช้ได้ดีตอนต้องการเหตุผลจะติดต่อไปอีกรอบ",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ไม่ทราบว่าได้ดูหรือยังคะ? / ขอแจ้งอีกครั้งนะคะ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ขอรีไมนด์ไว้เผื่อๆ นะคะ/ครับ!\" (ช่วยเช็กไวๆ ที)"
+          "\"เผื่อไว้ ขอรีไมนด์อีกครั้งนะคะ!\" (ช่วยดูไวๆ หน่อยค่ะ)"
         ],
         "original": "리마인드 드립니다"
       },
       "zh-Hant": {
         "title": "跟您提醒一下",
         "category": "禮貌催促用語",
-        "meaning": "針對已經寄出的東西，請對方回覆或確認。看起來只是幫忙提醒，內心其實在等快點回覆。需要再聯絡對方的理由時，非常好用的禮貌催促法。",
+        "meaning": "重提已經傳過的內容，請對方確認或回覆。看起來是怕對方忘記，內心其實在等快點回覆。需要再聯絡一次的理由時，很好用的禮貌催促法。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "請問您確認了嗎？ / 再跟您說一次"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1904,38 +2092,38 @@
         "original": "흠"
       },
       "th": {
-        "title": "อืม",
+        "title": "อืม...",
         "category": "เสียงโหลดความคิด / คำสั่ง AI",
-        "meaning": "เสียงที่ออกมาก่อนคำพูดตอนกำลังเรียบเรียงความคิด อาจแค่คิดแป๊บเดียว แต่ก็เป็นเสียงเตือนว่าความเห็นที่ต่างออกไปกำลังจะตามมา",
+        "meaning": "เสียงที่ออกมาก่อนคำพูดตอนกำลังเรียบเรียงความคิด อาจแค่คิดอยู่แป๊บเดียว แต่ก็อาจเป็นเสียงเตือนว่าความเห็นที่ต่างออกไปกำลังจะมา",
         "list": [],
         "hidden": [
           "ยังคิดอยู่",
-          "ไม่ชอบ แต่อธิบายยากว่าทำไม",
-          "กำลังจะแสดงความเห็นแย้งแล้วนะ"
+          "ไม่ชอบ แต่อธิบายเหตุผลยาก",
+          "กำลังจะพูดความเห็นแย้งแล้ว"
         ],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"อืม... ลองใหม่อีกที\" (ไม่ชอบไปแล้ว)"
+          "\"อืม... ลองใหม่\" (ไม่ชอบไปแล้ว)"
         ],
         "original": "흠"
       },
       "zh-Hant": {
-        "title": "嗯...",
+        "title": "嗯…",
         "category": "思考載入音 / AI 指令",
-        "meaning": "整理思緒時，比話語先冒出來的聲音。可能只是想一下，但也是不同意見即將到來的警告音。",
+        "meaning": "整理思緒時，比話語先冒出來的聲音。可能只是想一下，但也可能是「不同意見要來了」的預告音。",
         "list": [],
         "hidden": [
-          "我還在想。",
+          "還在想。",
           "不喜歡，但很難說明為什麼。",
-          "我現在要提出反對意見了。"
+          "現在要提出反對意見了。"
         ],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「嗯...再試一次。」（已經不喜歡了）"
+          "「嗯…再試一次。」（已經不喜歡了）"
         ],
         "original": "흠"
       }
@@ -1964,7 +2152,9 @@
         "meaning": "A phrase used often while struggling with AI. You can't exactly point out what is wrong, but you want it to look less like AI made it. But sometimes, the more you fix it, the weirder it gets.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Less AI-like / Like a human made it"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1978,7 +2168,9 @@
         "meaning": "Frasa yang sering dipakai saat kesulitan pakai AI. Kamu tidak bisa menunjuk dengan pasti apa yang salah, tapi kamu ingin itu tidak terlalu kelihatan buatan AI. Tapi kadang, makin direvisi, malah makin aneh.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Jangan terlalu AI / Kayak buatan manusia"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -1987,30 +2179,34 @@
         "original": "조금 더 자연스럽게"
       },
       "th": {
-        "title": "ทำให้เป็นธรรมชาติขึ้นอีกนิด",
+        "title": "ขอธรรมชาติกว่านี้อีกนิด",
         "category": "คำสั่ง AI",
-        "meaning": "ประโยคที่ใช้บ่อยตอนกำลังปล้ำกับ AI ชี้ไม่ได้ชัดๆ ว่าผิดตรงไหน แต่อยากให้ดูไม่เหมือน AI ทำ แต่บางที ยิ่งแก้ยิ่งแปลก",
+        "meaning": "คำที่พูดบ่อยตอนสู้กับ AI บอกไม่ได้ชัดๆ ว่าตรงไหนมีปัญหา แต่อยากให้ดูไม่เหมือน AI ทำมากเท่านี้ แต่บางทียิ่งแก้ยิ่งแปลก",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "ให้ดู AI น้อยลง / เหมือนคนทำ"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ทำตรงนี้ให้เป็นธรรมชาติขึ้นอีกนิดพอ\" (ยิ่งแปลกกว่าเดิม)"
+          "\"ทำตรงนี้ให้ธรรมชาติกว่านี้อีกนิด\" (แปลกกว่าเดิม)"
         ],
         "original": "조금 더 자연스럽게"
       },
       "zh-Hant": {
         "title": "再自然一點",
         "category": "AI 指令",
-        "meaning": "和 AI 奮鬥時很常用的一句話。說不出具體哪裡不對，但希望它看起來不要那麼像 AI 做的。不過有時候，越改越奇怪。",
+        "meaning": "和 AI 奮鬥時常說的話。說不出具體哪裡有問題，但希望它看起來別那麼像 AI 做的。不過有時越改越奇怪。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "不要那麼 AI / 像人做的一樣"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「這裡再自然一點就好。」（變得更奇怪）"
+          "「這裡再自然一點就好。」（變得更奇怪了）"
         ],
         "original": "조금 더 자연스럽게"
       }
@@ -2039,7 +2235,9 @@
         "meaning": "Used when the AI gives you a different result than you asked for, or it gets weirder as you fix it. You want to swear at it, but you hold back just in case AI takes over the world one day. But nothing changes, so you just open a new chat window.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Ugh... / No, that's not it"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -2053,7 +2251,9 @@
         "meaning": "Digunakan saat AI memberi hasil yang berbeda dari yang diminta, atau malah jadi makin aneh pas direvisi. Bawaannya pengen maki-maki, tapi kamu tahan buat jaga-jaga kalau suatu hari AI menguasai dunia. Tapi nggak ada yang berubah, jadi akhirnya kamu buka chat baru.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Haah... / Bukan, bukan gitu"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -2064,28 +2264,32 @@
       "th": {
         "title": "โอ๊ย จริงๆ เลย",
         "category": "คำสั่ง AI / สำนวนโมโห AI",
-        "meaning": "ใช้ตอนที่ AI ให้ผลลัพธ์ไม่ตรงกับที่ขอ หรือยิ่งแก้ยิ่งแปลก อยากจะด่าแต่ก็อดไว้ เผื่อวันหนึ่ง AI ครองโลก แต่ไม่มีอะไรเปลี่ยน สุดท้ายก็เปิดแชตใหม่",
+        "meaning": "คำที่พูดบ่อยตอนสู้กับ AI ใช้ตอนที่ผลลัพธ์ไม่ตรงกับที่ขอ หรือยิ่งแก้ยิ่งแปลก อยากด่าแต่กลัวว่าวันหนึ่ง AI จะครองโลก เลยอดทนไว้แค่นี้ แต่ก็ไม่มีอะไรเปลี่ยน สุดท้ายเลยเปิดแชตใหม่",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "เฮ้อ... / ไม่ใช่ ไม่ใช่แบบนั้น"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"โอ๊ย จริงๆ เลย แก้สิ แก้ตรงนี้\" (สุดท้ายก็เปิดแชตใหม่)"
+          "\"โอ๊ย จริงๆ เลย เปลี่ยนสิ บอกให้เปลี่ยนตรงนี้\" (สุดท้ายเปิดแชตใหม่)"
         ],
         "original": "아오 진짜"
       },
       "zh-Hant": {
-        "title": "啊真的是",
+        "title": "吼，真的是",
         "category": "AI 指令 / 對 AI 生氣用語",
-        "meaning": "AI 給的結果跟要求的不一樣，或越改越奇怪時使用。很想罵它，但想到萬一哪天 AI 統治世界，還是忍住了。但什麼都沒改變，最後只好開一個新的聊天視窗。",
+        "meaning": "和 AI 奮鬥時常說的話。結果跟要求的不一樣，或越改越奇怪時使用。很想罵它，但怕哪天 AI 統治世界，只好忍到這種程度。但什麼都沒改變，最後還是開了新的聊天視窗。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "唉… / 不是啦，不是那樣"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「啊真的是，改啦。改這裡。」（最後開了新聊天）"
+          "「吼，真的是，給我改啦。叫你改這裡。」（最後開了新視窗）"
         ],
         "original": "아오 진짜"
       }
@@ -2114,7 +2318,9 @@
         "meaning": "A small verbal rebellion before you start working. You say you hate it, but you know you have to do it anyway. Your mouth refuses, but your hands start working.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "I want to go home / When can I go home?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -2128,7 +2334,9 @@
         "meaning": "Pemberontakan verbal kecil sebelum kamu mulai bekerja. Kamu bilang kamu benci melakukannya, tapi kamu tahu kamu tetap harus mengerjakannya. Mulutmu menolak, tapi tanganmu mulai bekerja.",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "Pengen pulang / Kapan pulangnya?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -2137,26 +2345,30 @@
         "original": "아, 하기 싫어"
       },
       "th": {
-        "title": "อ่า ไม่อยากทำเลย",
-        "category": "คำต่อต้านแบบรู้ตัว",
-        "meaning": "การต่อต้านเล็กๆ ด้วยคำพูดก่อนเริ่มทำงาน ปากบอกเกลียด แต่รู้ว่ายังไงก็ต้องทำ ปากปฏิเสธ แต่มือเริ่มทำงานแล้ว",
+        "title": "อ่า ไม่อยากทำ",
+        "category": "คำต่อต้านอย่างรู้ตัว",
+        "meaning": "การต่อต้านเล็กๆ ด้วยคำพูด ก่อนเริ่มงานที่ต้องทำ ปากบอกไม่อยากทำ แต่ก็รู้ว่ายังไงก็ต้องทำ ปากปฏิเสธ แต่มือเริ่มทำงานแล้ว",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "อยากกลับบ้าน / เมื่อไหร่จะได้กลับบ้าน?"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"อ่า~~ ไม่อยากทำเลย~~\" (แล้วก็เริ่มทำทันที)"
+          "\"อ่า~~ ไม่อยากทำ~~\" (แล้วก็เริ่มทำงานทันที)"
         ],
         "original": "아, 하기 싫어"
       },
       "zh-Hant": {
         "title": "啊，不想做",
         "category": "有意識的反抗用語",
-        "meaning": "開始工作前，嘴上的小小反抗。說很討厭，但也知道反正還是得做。嘴巴在拒絕，手已經開始動了。",
+        "meaning": "面對該做的事時，用嘴巴做的小小反抗。嘴上說不想做，但也知道還是得做。嘴巴在拒絕，手已經開始工作了。",
         "list": [],
         "hidden": [],
-        "synonyms": [],
+        "synonyms": [
+          "好想回家 / 什麼時候才能回家？"
+        ],
         "symbols": [],
         "caution": "",
         "examples": [
@@ -2222,38 +2434,38 @@
         "original": "아니"
       },
       "th": {
-        "title": "ไม่ใช่ แบบ...",
-        "category": "คำเติมที่ไม่ได้แปลว่าปฏิเสธ",
-        "meaning": "คำที่ใช้ตอนไม่เห็นด้วยกับใครสักคน แต่ก็ใช้แค่ตอนเริ่มประโยคของตัวเองด้วย ความหมายเปลี่ยนไปตามคำที่ตามมา ฟังแค่คำนี้คำเดียวเลยบอกไม่ได้ว่าเห็นด้วยหรือไม่เห็นด้วย",
+        "title": "ไม่ใช่...",
+        "category": "คำปฏิเสธที่ไม่ได้ปฏิเสธ / คำติดปาก",
+        "meaning": "คำที่ใช้ทั้งตอนแย้งอีกฝ่าย และตอนเริ่มพูดเรื่องของตัวเอง ความหมายขึ้นอยู่กับประโยคที่ตามมา ฟังแค่ \"ไม่ใช่...\" จึงบอกไม่ได้ว่าแย้งหรือเห็นด้วย",
         "list": [],
         "hidden": [
-          "หมายถึง \"ไม่\" จริงๆ",
-          "ไม่ได้ไม่เห็นด้วย แต่ฟังเราพูดบ้างนะ",
-          "คำติดปากที่พูดก่อนจะเห็นด้วยกับใครสักคน"
+          "ไม่ใช่จริงๆ",
+          "ไม่ได้แย้งนะ แต่ฟังเราบ้าง",
+          "คำติดปากที่พูดก่อนจะบอกว่าเห็นด้วย"
         ],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "\"ไม่ใช่ แบบ... อันนั้นดีมากเลยนะ?\" (หมายความว่าเห็นด้วย)"
+          "\"ไม่ใช่ อันนั้นดีมากเลยนะ?\" (หมายถึงเห็นด้วย)"
         ],
         "original": "아니"
       },
       "zh-Hant": {
         "title": "不是啊",
-        "category": "非否定的發語詞",
-        "meaning": "不同意別人時會用，但單純開始講自己的話時也會用。意思取決於後面接的話，所以光聽這個詞，無法判斷對方是同意還是反對。",
+        "category": "不是否定的否定詞・口頭禪",
+        "meaning": "反駁對方時會用，開始講自己的話時也會用。意思取決於後面接什麼，所以光聽到「不是啊」，分不出是反對還是同意。",
         "list": [],
         "hidden": [
           "真的是「不」的意思。",
-          "不是反對，但也請聽聽我的話。",
-          "同意別人之前習慣先說的口頭禪。"
+          "不是反對，但也聽聽我的話。",
+          "要表示同意之前，也習慣先加上的口頭禪。"
         ],
         "synonyms": [],
         "symbols": [],
         "caution": "",
         "examples": [
-          "「不是啊，那個真的超棒的耶？」（意思是同意）"
+          "「不是啊，那個很好欸？」（意思是同意）"
         ],
         "original": "아니"
       }

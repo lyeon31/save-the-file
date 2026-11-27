@@ -91,8 +91,8 @@ def strip_marker(ln, markers):
 KW_HEAD = {
     "의미": "meaning", "Meaning": "meaning", "Makna": "meaning", "ความหมาย": "meaning", "意思": "meaning",
     "속뜻": "hidden", "Hidden Meanings": "hidden", "Makna Tersembunyi": "hidden", "ความหมายแฝง": "hidden", "言外之意": "hidden",
-    "유의어": "synonyms",
-    "같이 쓰는 기호": "symbols",
+    "유의어": "synonyms", "Similar Words": "synonyms", "Sinonim": "synonyms", "คำที่คล้ายกัน": "synonyms", "近義詞": "synonyms",
+    "같이 쓰는 기호": "symbols", "Used With": "symbols", "Dipakai Bersama": "symbols", "ใช้คู่กับ": "symbols", "常搭配": "symbols",
     "주의": "caution", "Warning": "caution", "Peringatan": "caution", "คำเตือน": "caution", "注意": "caution",
     "예시": "examples", "EX.": "examples", "ตัวอย่าง": "examples", "例句": "examples",
 }
